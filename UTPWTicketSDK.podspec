@@ -11,7 +11,8 @@ Pod::Spec.new do |s|
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'lupeihan' => 'lupeihan@ut.cn' }
   s.source           = { :git => 'https://github.com/lupeihan/UTPWTicketSDK.git', :tag => s.version.to_s }
-
+#  s.source = { :git => 'shturl.cc/uQlKzCrxIf54hPd3Rlb8FszIlgBu2jtkZy', :tag => s.version.to_s }
+#  s.source           = { :path => '.' }
   s.ios.deployment_target = '15.6'
 
   s.source_files = 'UTPWTicketSDK/Classes/**/*', 'UTPWTicketSDK/BLESDK/**/*.{h,m}'
