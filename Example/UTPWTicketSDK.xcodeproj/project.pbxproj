@@ -6,6 +6,22 @@
 	objectVersion = 46;
 	objects = {
 
+/* Begin PBXAggregateTarget section */
+		517106A32FFB8AF10038A37A /* UTPWTicketSDK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 517106A62FFB8AF10038A37A /* Build configuration list for PBXAggregateTarget "UTPWTicketSDK" */;
+			buildPhases = (
+				517106A72FFB8B010038A37A /* ShellScript */,
+			);
+			dependencies = (
+			);
+			name = UTPWTicketSDK;
+			packageProductDependencies = (
+			);
+			productName = UTPWTicketSDK;
+		};
+/* End PBXAggregateTarget section */
+
 /* Begin PBXBuildFile section */
 		51C046368FCF3B8866D33D66 /* Pods_UTPWTicketSDK_Example.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 80CA49B7EBC6F97CE37717CB /* Pods_UTPWTicketSDK_Example.framework */; };
 		6003F58E195388D20070C39A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6003F58D195388D20070C39A /* Foundation.framework */; };
@@ -37,7 +53,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		3905EC995C8960753EB8F736 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; name = README.md; path = ../README.md; sourceTree = "<group>"; };
+		3905EC995C8960753EB8F736 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = ../README.md; sourceTree = "<group>"; };
 		45D3AC3FFC470DD3D9EF22BF /* Pods-UTPWTicketSDK_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UTPWTicketSDK_Example.debug.xcconfig"; path = "Target Support Files/Pods-UTPWTicketSDK_Example/Pods-UTPWTicketSDK_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		6003F58A195388D20070C39A /* UTPWTicketSDK_Example.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UTPWTicketSDK_Example.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		6003F58D195388D20070C39A /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
@@ -65,8 +81,8 @@
 		873B8AEA1B1F5CCA007FD442 /* Main.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = Main.storyboard; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		9B0421C393091AC58FDA63F3 /* Pods_UTPWTicketSDK_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_UTPWTicketSDK_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		BF78A4606DB254ED160E1738 /* Pods-UTPWTicketSDK_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UTPWTicketSDK_Example.release.xcconfig"; path = "Target Support Files/Pods-UTPWTicketSDK_Example/Pods-UTPWTicketSDK_Example.release.xcconfig"; sourceTree = "<group>"; };
-		F0EA1F77FC23805CD6B53F16 /* UTPWTicketSDK.podspec */ = {isa = PBXFileReference; includeInIndex = 1; name = UTPWTicketSDK.podspec; path = ../UTPWTicketSDK.podspec; sourceTree = "<group>"; };
-		FDA7B464158390349B4283E4 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
+		F0EA1F77FC23805CD6B53F16 /* UTPWTicketSDK.podspec */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = UTPWTicketSDK.podspec; path = ../UTPWTicketSDK.podspec; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		FDA7B464158390349B4283E4 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -103,7 +119,6 @@
 				7BFADB03D9D8846B379550AC /* Pods-UTPWTicketSDK_Tests.debug.xcconfig */,
 				7E13E2E082BA3941EC69DD31 /* Pods-UTPWTicketSDK_Tests.release.xcconfig */,
 			);
-			name = Pods;
 			path = Pods;
 			sourceTree = "<group>";
 		};
@@ -248,6 +263,14 @@
 				LastUpgradeCheck = 0720;
 				ORGANIZATIONNAME = "lu peihan";
 				TargetAttributes = {
+					517106A32FFB8AF10038A37A = {
+						CreatedOnToolsVersion = 26.3;
+						DevelopmentTeam = 6352WV278L;
+						ProvisioningStyle = Automatic;
+					};
+					6003F589195388D20070C39A = {
+						DevelopmentTeam = 6352WV278L;
+					};
 					6003F5AD195388D20070C39A = {
 						TestTargetID = 6003F589195388D20070C39A;
 					};
@@ -258,6 +281,7 @@
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				English,
 				en,
 				Base,
 			);
@@ -268,6 +292,7 @@
 			targets = (
 				6003F589195388D20070C39A /* UTPWTicketSDK_Example */,
 				6003F5AD195388D20070C39A /* UTPWTicketSDK_Tests */,
+				517106A32FFB8AF10038A37A /* UTPWTicketSDK */,
 			);
 		};
 /* End PBXProject section */
@@ -317,18 +342,32 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
+		517106A72FFB8B010038A37A /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "#!/bin/sh\n# 输出目录\nOUTPUT_DIR=\"${SRCROOT}/../Output\"\n# 组件名\nLIB_NAME=\"UTPWTicketSDK\"\n# 清理旧文件\nrm -rf \"${OUTPUT_DIR}\"\nmkdir -p \"${OUTPUT_DIR}/Headers\"\nmkdir -p \"${OUTPUT_DIR}/Resources\"\n\n# 1. 编译模拟器架构 x86_64 arm64\nxcodebuild -workspace \"${SRCROOT}/${LIB_NAME}.xcworkspace\" \\\n-scheme ${LIB_NAME} \\\n-configuration Release \\\n-sdk iphonesimulator \\\nBUILD_DIR=\"${OUTPUT_DIR}/sim\" clean build\n\n# 2. 编译真机架构 arm64\nxcodebuild -workspace \"${SRCROOT}/${LIB_NAME}.xcworkspace\" \\\n-scheme ${LIB_NAME} \\\n-configuration Release \\\n-sdk iphoneos \\\nBUILD_DIR=\"${OUTPUT_DIR}/ios\" clean build\n\n# 3. 合并成通用fat静态库（模拟器+真机通用）\nlipo -create \\\n\"${OUTPUT_DIR}/sim/Release-iphonesimulator/lib${LIB_NAME}.a\" \\\n\"${OUTPUT_DIR}/ios/Release-iphoneos/lib${LIB_NAME}.a\" \\\n-output \"${OUTPUT_DIR}/lib${LIB_NAME}.a\"\n\n# 4. 复制所有公开头文件\ncp -r \"${SRCROOT}/../${LIB_NAME}/${LIB_NAME}/\"*.h \"${OUTPUT_DIR}/Headers/\"\ncp -r \"${SRCROOT}/../${LIB_NAME}/${LIB_NAME}/BLESDK/\"*.h \"${OUTPUT_DIR}/Headers/\"\n\n# 5. 复制资源bundle（xib、图片）\ncp -r \"${OUTPUT_DIR}/ios/Release-iphoneos/${LIB_NAME}.bundle\" \"${OUTPUT_DIR}/Resources/\"\n\necho \"✅ 静态库生成完成，输出目录：${OUTPUT_DIR}\"\nopen \"${OUTPUT_DIR}\"\n";
+		};
 		B9D142E1C6E14E94003352C3 /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-UTPWTicketSDK_Example/Pods-UTPWTicketSDK_Example-frameworks.sh",
-				"${BUILT_PRODUCTS_DIR}/UTPWTicketSDK/UTPWTicketSDK.framework",
 			);
 			name = "[CP] Embed Pods Frameworks";
 			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/UTPWTicketSDK.framework",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -416,6 +455,24 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
+		517106A42FFB8AF10038A37A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 6352WV278L;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		517106A52FFB8AF10038A37A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 6352WV278L;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
 		6003F5BD195388D20070C39A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -494,6 +551,7 @@
 			baseConfigurationReference = 45D3AC3FFC470DD3D9EF22BF /* Pods-UTPWTicketSDK_Example.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = 6352WV278L;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "UTPWTicketSDK/UTPWTicketSDK-Prefix.pch";
 				INFOPLIST_FILE = "UTPWTicketSDK/UTPWTicketSDK-Info.plist";
@@ -510,6 +568,7 @@
 			baseConfigurationReference = BF78A4606DB254ED160E1738 /* Pods-UTPWTicketSDK_Example.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = 6352WV278L;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "UTPWTicketSDK/UTPWTicketSDK-Prefix.pch";
 				INFOPLIST_FILE = "UTPWTicketSDK/UTPWTicketSDK-Info.plist";
@@ -570,6 +629,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		517106A62FFB8AF10038A37A /* Build configuration list for PBXAggregateTarget "UTPWTicketSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				517106A42FFB8AF10038A37A /* Debug */,
+				517106A52FFB8AF10038A37A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		6003F585195388D10070C39A /* Build configuration list for PBXProject "UTPWTicketSDK" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

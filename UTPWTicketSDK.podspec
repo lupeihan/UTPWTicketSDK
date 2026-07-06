@@ -9,7 +9,7 @@
 Pod::Spec.new do |s|
   s.name             = 'UTPWTicketSDK'
   s.version          = '0.1.0'
-  s.summary          = 'A short description of UTPWTicketSDK.'
+  s.summary          = '配网蓝牙SDK'
 
 # This description is used to generate tags and improve search results.
 #   * Think: What does it do? Why did you write it? What is the focus?
@@ -21,22 +21,41 @@ Pod::Spec.new do |s|
 TODO: Add long description of the pod here.
                        DESC
 
-  s.homepage         = 'https://github.com/lu peihan/UTPWTicketSDK'
+  s.homepage         = 'https://github.com/lupeihan/UTPWTicketSDK'
   # s.screenshots     = 'www.example.com/screenshots_1', 'www.example.com/screenshots_2'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
-  s.author           = { 'lu peihan' => 'lupeihan@ut.cn' }
-  s.source           = { :git => 'https://github.com/lu peihan/UTPWTicketSDK.git', :tag => s.version.to_s }
+  s.author           = { 'lupeihan' => 'lupeihan@ut.cn' }
+  # 注释本地path
+  # s.source           = { :path => './UTPWTicketSDK' }
+  s.source           = { :git => 'https://github.com/lupeihan/UTPWTicketSDK.git', :tag => s.version.to_s }
+  
   # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
 
-  s.ios.deployment_target = '10.0'
+  s.ios.deployment_target = '15.6'
 
-  s.source_files = 'UTPWTicketSDK/Classes/**/*'
-  
-  # s.resource_bundles = {
-  #   'UTPWTicketSDK' => ['UTPWTicketSDK/Assets/*.png']
-  # }
-
+#  s.source_files = 'UTPWTicketSDK/Classes/**/*'
+  s.source_files = 'UTPWTicketSDK/Classes/**/*', 'UTPWTicketSDK/BLESDK/**/*.{h,m}', 'UTPWTicketSDK/Picture/**/*.{png}'
+  s.public_header_files = "UTPWTicketSDK/**/*.{h}"
   # s.public_header_files = 'Pod/Classes/**/*.h'
-  # s.frameworks = 'UIKit', 'MapKit'
-  # s.dependency 'AFNetworking', '~> 2.3'
+  s.frameworks = 'UIKit', 'Foundation', 'CoreBluetooth'
+
+  s.dependency 'JSONModel', '~> 1.0.2'
+  s.dependency 'Masonry'
+  s.dependency 'FMDB', '~> 2.5'
+  s.dependency 'AFNetworking'
+  
+  s.requires_arc = true
+#   s.resource_bundles = {
+#     'UTPWTicketSDK' => ['UTPWTicketSDK/Resource/*.png']
+#     
+#   }
+   s.resource_bundles = {
+     'UTPWTicketSDK' => [
+       'UTPWTicketSDK/Picture/*',
+       'UTPWTicketSDK/BLESDK/**/*.xib'
+     ]
+   }
+
+
+
 end

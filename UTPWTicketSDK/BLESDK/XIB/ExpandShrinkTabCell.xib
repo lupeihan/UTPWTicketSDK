@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19455" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19454"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="51" id="KGk-i7-Jjw" customClass="ExpandShrinkTabCell">
+            <rect key="frame" x="0.0" y="0.0" width="633" height="51"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="633" height="51"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="序号" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cZh-vt-kga">
+                        <rect key="frame" x="1" y="0.0" width="68" height="51"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="68" id="FfS-CF-ItB"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="操作内容" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UYb-3z-VDw">
+                        <rect key="frame" x="69" y="0.0" width="563" height="51"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="UYb-3z-VDw" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="0fY-hH-mGe"/>
+                    <constraint firstAttribute="trailing" secondItem="UYb-3z-VDw" secondAttribute="trailing" constant="1" id="52y-oH-Q5Q"/>
+                    <constraint firstItem="cZh-vt-kga" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="1" id="NqE-ol-xMO"/>
+                    <constraint firstAttribute="bottom" secondItem="UYb-3z-VDw" secondAttribute="bottom" id="Wcu-NV-478"/>
+                    <constraint firstAttribute="bottom" secondItem="cZh-vt-kga" secondAttribute="bottom" id="gi6-ei-AlY"/>
+                    <constraint firstItem="UYb-3z-VDw" firstAttribute="leading" secondItem="cZh-vt-kga" secondAttribute="trailing" id="run-2R-l5s"/>
+                    <constraint firstItem="cZh-vt-kga" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="wEx-8K-sZa"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <connections>
+                <outlet property="lblNO" destination="cZh-vt-kga" id="4nW-gO-5z1"/>
+                <outlet property="lblNOWidth" destination="FfS-CF-ItB" id="duY-OQ-GkZ"/>
+                <outlet property="lblSBBH" destination="UYb-3z-VDw" id="MRx-6a-ki8"/>
+            </connections>
+            <point key="canvasLocation" x="358.69565217391306" y="134.26339285714286"/>
+        </tableViewCell>
+    </objects>
+</document>

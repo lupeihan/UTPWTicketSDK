@@ -1,0 +1,868 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/lupeihan/Desktop/UTPWTicketSDK/Output/sim/Release-iphonesimulator/AFNetworking/AFNetworking.framework/AFNetworking'
+relocations:
+  - { offset: 0xA7559, size: 0x8, addend: 0x0, symName: _AFNetworkingVersionString, symObjAddr: 0x0, symBinAddr: 0x20A60, symSize: 0x0 }
+  - { offset: 0xA758E, size: 0x8, addend: 0x0, symName: _AFNetworkingVersionNumber, symObjAddr: 0x30, symBinAddr: 0x20A90, symSize: 0x0 }
+  - { offset: 0xA75CB, size: 0x8, addend: 0x0, symName: '-[AFCachedImage initWithImage:identifier:]', symObjAddr: 0x0, symBinAddr: 0xF58, symSize: 0xF4 }
+  - { offset: 0xA772E, size: 0x8, addend: 0x0, symName: '-[AFCachedImage initWithImage:identifier:]', symObjAddr: 0x0, symBinAddr: 0xF58, symSize: 0xF4 }
+  - { offset: 0xA77C4, size: 0x8, addend: 0x0, symName: '-[AFCachedImage accessImage]', symObjAddr: 0xF4, symBinAddr: 0x104C, symSize: 0x4C }
+  - { offset: 0xA77FB, size: 0x8, addend: 0x0, symName: '-[AFCachedImage description]', symObjAddr: 0x140, symBinAddr: 0x1098, symSize: 0x8C }
+  - { offset: 0xA7842, size: 0x8, addend: 0x0, symName: '-[AFCachedImage image]', symObjAddr: 0x1CC, symBinAddr: 0x1124, symSize: 0x8 }
+  - { offset: 0xA7879, size: 0x8, addend: 0x0, symName: '-[AFCachedImage setImage:]', symObjAddr: 0x1D4, symBinAddr: 0x112C, symSize: 0xC }
+  - { offset: 0xA78BA, size: 0x8, addend: 0x0, symName: '-[AFCachedImage identifier]', symObjAddr: 0x1E0, symBinAddr: 0x1138, symSize: 0x8 }
+  - { offset: 0xA78F1, size: 0x8, addend: 0x0, symName: '-[AFCachedImage setIdentifier:]', symObjAddr: 0x1E8, symBinAddr: 0x1140, symSize: 0x8 }
+  - { offset: 0xA7930, size: 0x8, addend: 0x0, symName: '-[AFCachedImage totalBytes]', symObjAddr: 0x1F0, symBinAddr: 0x1148, symSize: 0x8 }
+  - { offset: 0xA7967, size: 0x8, addend: 0x0, symName: '-[AFCachedImage setTotalBytes:]', symObjAddr: 0x1F8, symBinAddr: 0x1150, symSize: 0x8 }
+  - { offset: 0xA79A4, size: 0x8, addend: 0x0, symName: '-[AFCachedImage lastAccessDate]', symObjAddr: 0x200, symBinAddr: 0x1158, symSize: 0x8 }
+  - { offset: 0xA79DB, size: 0x8, addend: 0x0, symName: '-[AFCachedImage setLastAccessDate:]', symObjAddr: 0x208, symBinAddr: 0x1160, symSize: 0xC }
+  - { offset: 0xA7A1C, size: 0x8, addend: 0x0, symName: '-[AFCachedImage currentMemoryUsage]', symObjAddr: 0x214, symBinAddr: 0x116C, symSize: 0x8 }
+  - { offset: 0xA7A53, size: 0x8, addend: 0x0, symName: '-[AFCachedImage setCurrentMemoryUsage:]', symObjAddr: 0x21C, symBinAddr: 0x1174, symSize: 0x8 }
+  - { offset: 0xA7A90, size: 0x8, addend: 0x0, symName: '-[AFCachedImage .cxx_destruct]', symObjAddr: 0x224, symBinAddr: 0x117C, symSize: 0x3C }
+  - { offset: 0xA7AC3, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache init]', symObjAddr: 0x260, symBinAddr: 0x11B8, symSize: 0xC }
+  - { offset: 0xA7AF8, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache initWithMemoryCapacity:preferredMemoryCapacity:]', symObjAddr: 0x26C, symBinAddr: 0x11C4, symSize: 0x170 }
+  - { offset: 0xA7BA5, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache dealloc]', symObjAddr: 0x3DC, symBinAddr: 0x1334, symSize: 0x68 }
+  - { offset: 0xA7BD8, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache memoryUsage]', symObjAddr: 0x444, symBinAddr: 0x139C, symSize: 0xC4 }
+  - { offset: 0xA7C61, size: 0x8, addend: 0x0, symName: '___38-[AFAutoPurgingImageCache memoryUsage]_block_invoke', symObjAddr: 0x508, symBinAddr: 0x1460, symSize: 0x30 }
+  - { offset: 0xA7CB0, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40r, symObjAddr: 0x538, symBinAddr: 0x1490, symSize: 0x34 }
+  - { offset: 0xA7CD9, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40r, symObjAddr: 0x56C, symBinAddr: 0x14C4, symSize: 0x2C }
+  - { offset: 0xA7CF8, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache addImage:withIdentifier:]', symObjAddr: 0x598, symBinAddr: 0x14F0, symSize: 0x130 }
+  - { offset: 0xA7D92, size: 0x8, addend: 0x0, symName: '___51-[AFAutoPurgingImageCache addImage:withIdentifier:]_block_invoke', symObjAddr: 0x6C8, symBinAddr: 0x1620, symSize: 0xF4 }
+  - { offset: 0xA7E20, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s, symObjAddr: 0x7BC, symBinAddr: 0x1714, symSize: 0x30 }
+  - { offset: 0xA7E49, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s, symObjAddr: 0x7EC, symBinAddr: 0x1744, symSize: 0x30 }
+  - { offset: 0xA7E68, size: 0x8, addend: 0x0, symName: '___51-[AFAutoPurgingImageCache addImage:withIdentifier:]_block_invoke.51', symObjAddr: 0x81C, symBinAddr: 0x1774, symSize: 0x26C }
+  - { offset: 0xA7F15, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0xA88, symBinAddr: 0x19E0, symSize: 0x8 }
+  - { offset: 0xA7F3C, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0xA90, symBinAddr: 0x19E8, symSize: 0x8 }
+  - { offset: 0xA7F5B, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache removeImageWithIdentifier:]', symObjAddr: 0xA98, symBinAddr: 0x19F0, symSize: 0xF8 }
+  - { offset: 0xA7FE8, size: 0x8, addend: 0x0, symName: '___53-[AFAutoPurgingImageCache removeImageWithIdentifier:]_block_invoke', symObjAddr: 0xB90, symBinAddr: 0x1AE8, symSize: 0xB4 }
+  - { offset: 0xA8066, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48r, symObjAddr: 0xC44, symBinAddr: 0x1B9C, symSize: 0x3C }
+  - { offset: 0xA808F, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48r, symObjAddr: 0xC80, symBinAddr: 0x1BD8, symSize: 0x34 }
+  - { offset: 0xA80AE, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache removeAllImages]', symObjAddr: 0xCB4, symBinAddr: 0x1C0C, symSize: 0xC4 }
+  - { offset: 0xA810F, size: 0x8, addend: 0x0, symName: '___42-[AFAutoPurgingImageCache removeAllImages]_block_invoke', symObjAddr: 0xD78, symBinAddr: 0x1CD0, symSize: 0x88 }
+  - { offset: 0xA815E, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache imageWithIdentifier:]', symObjAddr: 0xE00, symBinAddr: 0x1D58, symSize: 0x11C }
+  - { offset: 0xA81D7, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0xF1C, symBinAddr: 0x1E74, symSize: 0x10 }
+  - { offset: 0xA81FC, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0xF2C, symBinAddr: 0x1E84, symSize: 0x8 }
+  - { offset: 0xA821B, size: 0x8, addend: 0x0, symName: '___47-[AFAutoPurgingImageCache imageWithIdentifier:]_block_invoke', symObjAddr: 0xF34, symBinAddr: 0x1E8C, symSize: 0x80 }
+  - { offset: 0xA8299, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache addImage:forRequest:withAdditionalIdentifier:]', symObjAddr: 0xFB4, symBinAddr: 0x1F0C, symSize: 0x70 }
+  - { offset: 0xA82FC, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache removeImageforRequest:withAdditionalIdentifier:]', symObjAddr: 0x1024, symBinAddr: 0x1F7C, symSize: 0x48 }
+  - { offset: 0xA8353, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache imageforRequest:withAdditionalIdentifier:]', symObjAddr: 0x106C, symBinAddr: 0x1FC4, symSize: 0x50 }
+  - { offset: 0xA83AA, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache imageCacheKeyFromURLRequest:withAdditionalIdentifier:]', symObjAddr: 0x10BC, symBinAddr: 0x2014, symSize: 0x90 }
+  - { offset: 0xA840D, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache shouldCacheImage:forRequest:withAdditionalIdentifier:]', symObjAddr: 0x114C, symBinAddr: 0x20A4, symSize: 0x8 }
+  - { offset: 0xA8464, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache memoryCapacity]', symObjAddr: 0x1154, symBinAddr: 0x20AC, symSize: 0x8 }
+  - { offset: 0xA849B, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache setMemoryCapacity:]', symObjAddr: 0x115C, symBinAddr: 0x20B4, symSize: 0x8 }
+  - { offset: 0xA84D8, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache preferredMemoryUsageAfterPurge]', symObjAddr: 0x1164, symBinAddr: 0x20BC, symSize: 0x8 }
+  - { offset: 0xA850F, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache setPreferredMemoryUsageAfterPurge:]', symObjAddr: 0x116C, symBinAddr: 0x20C4, symSize: 0x8 }
+  - { offset: 0xA854C, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache cachedImages]', symObjAddr: 0x1174, symBinAddr: 0x20CC, symSize: 0x8 }
+  - { offset: 0xA8583, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache setCachedImages:]', symObjAddr: 0x117C, symBinAddr: 0x20D4, symSize: 0xC }
+  - { offset: 0xA85C4, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache currentMemoryUsage]', symObjAddr: 0x1188, symBinAddr: 0x20E0, symSize: 0x8 }
+  - { offset: 0xA85FB, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache setCurrentMemoryUsage:]', symObjAddr: 0x1190, symBinAddr: 0x20E8, symSize: 0x8 }
+  - { offset: 0xA8638, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache synchronizationQueue]', symObjAddr: 0x1198, symBinAddr: 0x20F0, symSize: 0x8 }
+  - { offset: 0xA866F, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache setSynchronizationQueue:]', symObjAddr: 0x11A0, symBinAddr: 0x20F8, symSize: 0xC }
+  - { offset: 0xA86B0, size: 0x8, addend: 0x0, symName: '-[AFAutoPurgingImageCache .cxx_destruct]', symObjAddr: 0x11AC, symBinAddr: 0x2104, symSize: 0x30 }
+  - { offset: 0xA8B31, size: 0x8, addend: 0x0, symName: '+[AFHTTPSessionManager manager]', symObjAddr: 0x0, symBinAddr: 0x2134, symSize: 0x20 }
+  - { offset: 0xA8E59, size: 0x8, addend: 0x0, symName: '+[AFHTTPSessionManager manager]', symObjAddr: 0x0, symBinAddr: 0x2134, symSize: 0x20 }
+  - { offset: 0xA8E90, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager init]', symObjAddr: 0x20, symBinAddr: 0x2154, symSize: 0x8 }
+  - { offset: 0xA8EC5, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager initWithBaseURL:]', symObjAddr: 0x28, symBinAddr: 0x215C, symSize: 0x8 }
+  - { offset: 0xA8F08, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager initWithSessionConfiguration:]', symObjAddr: 0x30, symBinAddr: 0x2164, symSize: 0xC }
+  - { offset: 0xA8F4F, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager initWithBaseURL:sessionConfiguration:]', symObjAddr: 0x3C, symBinAddr: 0x2170, symSize: 0x168 }
+  - { offset: 0xA8FA6, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager setRequestSerializer:]', symObjAddr: 0x1A4, symBinAddr: 0x22D8, symSize: 0x14 }
+  - { offset: 0xA8FE9, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager setResponseSerializer:]', symObjAddr: 0x1B8, symBinAddr: 0x22EC, symSize: 0x34 }
+  - { offset: 0xA902C, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager setSecurityPolicy:]', symObjAddr: 0x1EC, symBinAddr: 0x2320, symSize: 0x12C }
+  - { offset: 0xA909E, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager GET:parameters:headers:progress:success:failure:]', symObjAddr: 0x318, symBinAddr: 0x244C, symSize: 0x5C }
+  - { offset: 0xA9145, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager HEAD:parameters:headers:success:failure:]', symObjAddr: 0x374, symBinAddr: 0x24A8, symSize: 0xD4 }
+  - { offset: 0xA91DC, size: 0x8, addend: 0x0, symName: '___64-[AFHTTPSessionManager HEAD:parameters:headers:success:failure:]_block_invoke', symObjAddr: 0x448, symBinAddr: 0x257C, symSize: 0x14 }
+  - { offset: 0xA923D, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b, symObjAddr: 0x45C, symBinAddr: 0x2590, symSize: 0x10 }
+  - { offset: 0xA9266, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager POST:parameters:headers:progress:success:failure:]', symObjAddr: 0x474, symBinAddr: 0x25A0, symSize: 0x5C }
+  - { offset: 0xA931B, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager POST:parameters:headers:constructingBodyWithBlock:progress:success:failure:]', symObjAddr: 0x4D0, symBinAddr: 0x25FC, symSize: 0x464 }
+  - { offset: 0xA9462, size: 0x8, addend: 0x0, symName: '___99-[AFHTTPSessionManager POST:parameters:headers:constructingBodyWithBlock:progress:success:failure:]_block_invoke', symObjAddr: 0x934, symBinAddr: 0x2A60, symSize: 0x14 }
+  - { offset: 0xA94C0, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b, symObjAddr: 0x948, symBinAddr: 0x2A74, symSize: 0x34 }
+  - { offset: 0xA94E9, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0x97C, symBinAddr: 0x2AA8, symSize: 0x28 }
+  - { offset: 0xA9508, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0x9A4, symBinAddr: 0x2AD0, symSize: 0x10 }
+  - { offset: 0xA952D, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0x9B4, symBinAddr: 0x2AE0, symSize: 0x8 }
+  - { offset: 0xA954C, size: 0x8, addend: 0x0, symName: '___99-[AFHTTPSessionManager POST:parameters:headers:constructingBodyWithBlock:progress:success:failure:]_block_invoke.33', symObjAddr: 0x9BC, symBinAddr: 0x2AE8, symSize: 0xA8 }
+  - { offset: 0xA95E3, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b40b48r, symObjAddr: 0xA64, symBinAddr: 0x2B90, symSize: 0x4C }
+  - { offset: 0xA960C, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager PUT:parameters:headers:success:failure:]', symObjAddr: 0xAE4, symBinAddr: 0x2BDC, symSize: 0x5C }
+  - { offset: 0xA96A3, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager PATCH:parameters:headers:success:failure:]', symObjAddr: 0xB40, symBinAddr: 0x2C38, symSize: 0x5C }
+  - { offset: 0xA973A, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager DELETE:parameters:headers:success:failure:]', symObjAddr: 0xB9C, symBinAddr: 0x2C94, symSize: 0x5C }
+  - { offset: 0xA97D1, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager dataTaskWithHTTPMethod:URLString:parameters:headers:uploadProgress:downloadProgress:success:failure:]', symObjAddr: 0xBF8, symBinAddr: 0x2CF0, symSize: 0x460 }
+  - { offset: 0xA9910, size: 0x8, addend: 0x0, symName: '___124-[AFHTTPSessionManager dataTaskWithHTTPMethod:URLString:parameters:headers:uploadProgress:downloadProgress:success:failure:]_block_invoke', symObjAddr: 0x1058, symBinAddr: 0x3150, symSize: 0x14 }
+  - { offset: 0xA9972, size: 0x8, addend: 0x0, symName: '___124-[AFHTTPSessionManager dataTaskWithHTTPMethod:URLString:parameters:headers:uploadProgress:downloadProgress:success:failure:]_block_invoke_2', symObjAddr: 0x106C, symBinAddr: 0x3164, symSize: 0xA8 }
+  - { offset: 0xA9A11, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager description]', symObjAddr: 0x1114, symBinAddr: 0x320C, symSize: 0xF8 }
+  - { offset: 0xA9A78, size: 0x8, addend: 0x0, symName: '+[AFHTTPSessionManager supportsSecureCoding]', symObjAddr: 0x120C, symBinAddr: 0x3304, symSize: 0x8 }
+  - { offset: 0xA9AAC, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager initWithCoder:]', symObjAddr: 0x1214, symBinAddr: 0x330C, symSize: 0x274 }
+  - { offset: 0xA9BA6, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager encodeWithCoder:]', symObjAddr: 0x1488, symBinAddr: 0x3580, symSize: 0x25C }
+  - { offset: 0xA9C23, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager copyWithZone:]', symObjAddr: 0x16E4, symBinAddr: 0x37DC, symSize: 0x15C }
+  - { offset: 0xA9C7D, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager baseURL]', symObjAddr: 0x1840, symBinAddr: 0x3938, symSize: 0x10 }
+  - { offset: 0xA9CB4, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager setBaseURL:]', symObjAddr: 0x1850, symBinAddr: 0x3948, symSize: 0x14 }
+  - { offset: 0xA9CF5, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager requestSerializer]', symObjAddr: 0x1864, symBinAddr: 0x395C, symSize: 0x10 }
+  - { offset: 0xA9D2C, size: 0x8, addend: 0x0, symName: '-[AFHTTPSessionManager .cxx_destruct]', symObjAddr: 0x1874, symBinAddr: 0x396C, symSize: 0x40 }
+  - { offset: 0xAA2D3, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderResponseHandler initWithUUID:success:failure:]', symObjAddr: 0x0, symBinAddr: 0x39AC, symSize: 0xA8 }
+  - { offset: 0xAA2E1, size: 0x8, addend: 0x0, symName: '+[AFImageDownloader defaultInstance]', symObjAddr: 0x938, symBinAddr: 0x42E4, symSize: 0x74 }
+  - { offset: 0xAA30B, size: 0x8, addend: 0x0, symName: _defaultInstance.sharedInstance, symObjAddr: 0x11E10, symBinAddr: 0x36090, symSize: 0x0 }
+  - { offset: 0xAA321, size: 0x8, addend: 0x0, symName: _defaultInstance.onceToken, symObjAddr: 0x11E18, symBinAddr: 0x36098, symSize: 0x0 }
+  - { offset: 0xAA9E6, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderResponseHandler initWithUUID:success:failure:]', symObjAddr: 0x0, symBinAddr: 0x39AC, symSize: 0xA8 }
+  - { offset: 0xAAA4D, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderResponseHandler description]', symObjAddr: 0xA8, symBinAddr: 0x3A54, symSize: 0x84 }
+  - { offset: 0xAAA84, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderResponseHandler uuid]', symObjAddr: 0x12C, symBinAddr: 0x3AD8, symSize: 0x8 }
+  - { offset: 0xAAABB, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderResponseHandler setUuid:]', symObjAddr: 0x134, symBinAddr: 0x3AE0, symSize: 0xC }
+  - { offset: 0xAAAFC, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderResponseHandler successBlock]', symObjAddr: 0x140, symBinAddr: 0x3AEC, symSize: 0x8 }
+  - { offset: 0xAAB33, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderResponseHandler setSuccessBlock:]', symObjAddr: 0x148, symBinAddr: 0x3AF4, symSize: 0x8 }
+  - { offset: 0xAAB72, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderResponseHandler failureBlock]', symObjAddr: 0x150, symBinAddr: 0x3AFC, symSize: 0x8 }
+  - { offset: 0xAABA9, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderResponseHandler setFailureBlock:]', symObjAddr: 0x158, symBinAddr: 0x3B04, symSize: 0x8 }
+  - { offset: 0xAABE8, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderResponseHandler .cxx_destruct]', symObjAddr: 0x160, symBinAddr: 0x3B0C, symSize: 0x3C }
+  - { offset: 0xAAC1B, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderMergedTask initWithURLIdentifier:identifier:task:]', symObjAddr: 0x19C, symBinAddr: 0x3B48, symSize: 0xCC }
+  - { offset: 0xAAC82, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderMergedTask addResponseHandler:]', symObjAddr: 0x268, symBinAddr: 0x3C14, symSize: 0x50 }
+  - { offset: 0xAACC5, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderMergedTask removeResponseHandler:]', symObjAddr: 0x2B8, symBinAddr: 0x3C64, symSize: 0x50 }
+  - { offset: 0xAAD08, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderMergedTask URLIdentifier]', symObjAddr: 0x308, symBinAddr: 0x3CB4, symSize: 0x8 }
+  - { offset: 0xAAD3F, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderMergedTask setURLIdentifier:]', symObjAddr: 0x310, symBinAddr: 0x3CBC, symSize: 0xC }
+  - { offset: 0xAAD80, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderMergedTask identifier]', symObjAddr: 0x31C, symBinAddr: 0x3CC8, symSize: 0x8 }
+  - { offset: 0xAADB7, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderMergedTask setIdentifier:]', symObjAddr: 0x324, symBinAddr: 0x3CD0, symSize: 0xC }
+  - { offset: 0xAADF8, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderMergedTask task]', symObjAddr: 0x330, symBinAddr: 0x3CDC, symSize: 0x8 }
+  - { offset: 0xAAE2F, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderMergedTask setTask:]', symObjAddr: 0x338, symBinAddr: 0x3CE4, symSize: 0xC }
+  - { offset: 0xAAE70, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderMergedTask responseHandlers]', symObjAddr: 0x344, symBinAddr: 0x3CF0, symSize: 0x8 }
+  - { offset: 0xAAEA7, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderMergedTask setResponseHandlers:]', symObjAddr: 0x34C, symBinAddr: 0x3CF8, symSize: 0xC }
+  - { offset: 0xAAEE8, size: 0x8, addend: 0x0, symName: '-[AFImageDownloaderMergedTask .cxx_destruct]', symObjAddr: 0x358, symBinAddr: 0x3D04, symSize: 0x48 }
+  - { offset: 0xAAF1B, size: 0x8, addend: 0x0, symName: '-[AFImageDownloadReceipt initWithReceiptID:task:]', symObjAddr: 0x3A0, symBinAddr: 0x3D4C, symSize: 0x7C }
+  - { offset: 0xAAF72, size: 0x8, addend: 0x0, symName: '-[AFImageDownloadReceipt task]', symObjAddr: 0x41C, symBinAddr: 0x3DC8, symSize: 0x8 }
+  - { offset: 0xAAFA9, size: 0x8, addend: 0x0, symName: '-[AFImageDownloadReceipt setTask:]', symObjAddr: 0x424, symBinAddr: 0x3DD0, symSize: 0xC }
+  - { offset: 0xAAFEA, size: 0x8, addend: 0x0, symName: '-[AFImageDownloadReceipt receiptID]', symObjAddr: 0x430, symBinAddr: 0x3DDC, symSize: 0x8 }
+  - { offset: 0xAB021, size: 0x8, addend: 0x0, symName: '-[AFImageDownloadReceipt setReceiptID:]', symObjAddr: 0x438, symBinAddr: 0x3DE4, symSize: 0xC }
+  - { offset: 0xAB062, size: 0x8, addend: 0x0, symName: '-[AFImageDownloadReceipt .cxx_destruct]', symObjAddr: 0x444, symBinAddr: 0x3DF0, symSize: 0x30 }
+  - { offset: 0xAB095, size: 0x8, addend: 0x0, symName: '+[AFImageDownloader defaultURLCache]', symObjAddr: 0x474, symBinAddr: 0x3E20, symSize: 0xD4 }
+  - { offset: 0xAB0F8, size: 0x8, addend: 0x0, symName: '+[AFImageDownloader defaultURLSessionConfiguration]', symObjAddr: 0x548, symBinAddr: 0x3EF4, symSize: 0x9C }
+  - { offset: 0xAB13B, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader init]', symObjAddr: 0x5E4, symBinAddr: 0x3F90, symSize: 0x4C }
+  - { offset: 0xAB182, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader initWithSessionConfiguration:]', symObjAddr: 0x630, symBinAddr: 0x3FDC, symSize: 0xC0 }
+  - { offset: 0xAB1D9, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader initWithSessionManager:downloadPrioritization:maximumActiveDownloads:imageCache:]', symObjAddr: 0x6F0, symBinAddr: 0x409C, symSize: 0x248 }
+  - { offset: 0xAB2FB, size: 0x8, addend: 0x0, symName: '___36+[AFImageDownloader defaultInstance]_block_invoke', symObjAddr: 0x9AC, symBinAddr: 0x4358, symSize: 0x28 }
+  - { offset: 0xAB33A, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader downloadImageForURLRequest:success:failure:]', symObjAddr: 0x9D4, symBinAddr: 0x4380, symSize: 0xBC }
+  - { offset: 0xAB3A1, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]', symObjAddr: 0xA90, symBinAddr: 0x443C, symSize: 0x1E0 }
+  - { offset: 0xAB45E, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0xC70, symBinAddr: 0x461C, symSize: 0x10 }
+  - { offset: 0xAB483, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0xC80, symBinAddr: 0x462C, symSize: 0x8 }
+  - { offset: 0xAB4A2, size: 0x8, addend: 0x0, symName: '___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke', symObjAddr: 0xC88, symBinAddr: 0x4634, symSize: 0x488 }
+  - { offset: 0xAB648, size: 0x8, addend: 0x0, symName: '___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke_2', symObjAddr: 0x1110, symBinAddr: 0x4ABC, symSize: 0x18 }
+  - { offset: 0xAB6B6, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48b, symObjAddr: 0x1128, symBinAddr: 0x4AD4, symSize: 0x3C }
+  - { offset: 0xAB6DF, size: 0x8, addend: 0x0, symName: '___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke.84', symObjAddr: 0x1194, symBinAddr: 0x4B10, symSize: 0x18 }
+  - { offset: 0xAB74D, size: 0x8, addend: 0x0, symName: '___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke_2.85', symObjAddr: 0x11AC, symBinAddr: 0x4B28, symSize: 0x160 }
+  - { offset: 0xAB81F, size: 0x8, addend: 0x0, symName: '___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke_3', symObjAddr: 0x130C, symBinAddr: 0x4C88, symSize: 0x3D8 }
+  - { offset: 0xAB95B, size: 0x8, addend: 0x0, symName: '___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke_4', symObjAddr: 0x16E4, symBinAddr: 0x5060, symSize: 0x44 }
+  - { offset: 0xAB9D7, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s, symObjAddr: 0x1728, symBinAddr: 0x50A4, symSize: 0x38 }
+  - { offset: 0xABA00, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s, symObjAddr: 0x1760, symBinAddr: 0x50DC, symSize: 0x38 }
+  - { offset: 0xABA1F, size: 0x8, addend: 0x0, symName: '___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke.86', symObjAddr: 0x1798, symBinAddr: 0x5114, symSize: 0x44 }
+  - { offset: 0xABA9B, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64s72s80w, symObjAddr: 0x17DC, symBinAddr: 0x5158, symSize: 0x58 }
+  - { offset: 0xABAC4, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64s72s80w, symObjAddr: 0x1834, symBinAddr: 0x51B0, symSize: 0x50 }
+  - { offset: 0xABAE3, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64w, symObjAddr: 0x1884, symBinAddr: 0x5200, symSize: 0x48 }
+  - { offset: 0xABB0C, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64w, symObjAddr: 0x18CC, symBinAddr: 0x5248, symSize: 0x40 }
+  - { offset: 0xABB2B, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56b64b72r, symObjAddr: 0x190C, symBinAddr: 0x5288, symSize: 0x64 }
+  - { offset: 0xABB54, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64s72r, symObjAddr: 0x1970, symBinAddr: 0x52EC, symSize: 0x4C }
+  - { offset: 0xABB73, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader cancelTaskForImageDownloadReceipt:]', symObjAddr: 0x19BC, symBinAddr: 0x5338, symSize: 0xA8 }
+  - { offset: 0xABBD5, size: 0x8, addend: 0x0, symName: '___55-[AFImageDownloader cancelTaskForImageDownloadReceipt:]_block_invoke', symObjAddr: 0x1A64, symBinAddr: 0x53E0, symSize: 0x3B4 }
+  - { offset: 0xABCD3, size: 0x8, addend: 0x0, symName: '___55-[AFImageDownloader cancelTaskForImageDownloadReceipt:]_block_invoke_2', symObjAddr: 0x1E18, symBinAddr: 0x5794, symSize: 0x58 }
+  - { offset: 0xABD40, size: 0x8, addend: 0x0, symName: '___55-[AFImageDownloader cancelTaskForImageDownloadReceipt:]_block_invoke.94', symObjAddr: 0x1E80, symBinAddr: 0x57EC, symSize: 0x88 }
+  - { offset: 0xABDC1, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x1F38, symBinAddr: 0x5874, symSize: 0x28 }
+  - { offset: 0xABDEA, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader safelyRemoveMergedTaskWithURLIdentifier:]', symObjAddr: 0x1F88, symBinAddr: 0x589C, symSize: 0x11C }
+  - { offset: 0xABE66, size: 0x8, addend: 0x0, symName: '___61-[AFImageDownloader safelyRemoveMergedTaskWithURLIdentifier:]_block_invoke', symObjAddr: 0x20A4, symBinAddr: 0x59B8, symSize: 0x44 }
+  - { offset: 0xABECA, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader removeMergedTaskWithURLIdentifier:]', symObjAddr: 0x2158, symBinAddr: 0x59FC, symSize: 0x90 }
+  - { offset: 0xABF24, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader safelyDecrementActiveTaskCount]', symObjAddr: 0x21E8, symBinAddr: 0x5A8C, symSize: 0x74 }
+  - { offset: 0xABF6E, size: 0x8, addend: 0x0, symName: '___51-[AFImageDownloader safelyDecrementActiveTaskCount]_block_invoke', symObjAddr: 0x225C, symBinAddr: 0x5B00, symSize: 0x4C }
+  - { offset: 0xABFB0, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader safelyStartNextTaskIfNecessary]', symObjAddr: 0x22A8, symBinAddr: 0x5B4C, symSize: 0x74 }
+  - { offset: 0xABFFA, size: 0x8, addend: 0x0, symName: '___51-[AFImageDownloader safelyStartNextTaskIfNecessary]_block_invoke', symObjAddr: 0x231C, symBinAddr: 0x5BC0, symSize: 0xC0 }
+  - { offset: 0xAC054, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader startMergedTask:]', symObjAddr: 0x23DC, symBinAddr: 0x5C80, symSize: 0x4C }
+  - { offset: 0xAC099, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader enqueueMergedTask:]', symObjAddr: 0x2428, symBinAddr: 0x5CCC, symSize: 0x88 }
+  - { offset: 0xAC0DE, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader dequeueMergedTask]', symObjAddr: 0x24B0, symBinAddr: 0x5D54, symSize: 0x74 }
+  - { offset: 0xAC127, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader isActiveRequestCountBelowMaximumLimit]', symObjAddr: 0x2524, symBinAddr: 0x5DC8, symSize: 0x34 }
+  - { offset: 0xAC15F, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader safelyGetMergedTask:]', symObjAddr: 0x2558, symBinAddr: 0x5DFC, symSize: 0x11C }
+  - { offset: 0xAC1DB, size: 0x8, addend: 0x0, symName: '___41-[AFImageDownloader safelyGetMergedTask:]_block_invoke', symObjAddr: 0x2674, symBinAddr: 0x5F18, symSize: 0x5C }
+  - { offset: 0xAC23F, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader imageCache]', symObjAddr: 0x26D0, symBinAddr: 0x5F74, symSize: 0x8 }
+  - { offset: 0xAC276, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader setImageCache:]', symObjAddr: 0x26D8, symBinAddr: 0x5F7C, symSize: 0xC }
+  - { offset: 0xAC2B7, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader sessionManager]', symObjAddr: 0x26E4, symBinAddr: 0x5F88, symSize: 0x8 }
+  - { offset: 0xAC2EE, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader setSessionManager:]', symObjAddr: 0x26EC, symBinAddr: 0x5F90, symSize: 0xC }
+  - { offset: 0xAC32F, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader downloadPrioritization]', symObjAddr: 0x26F8, symBinAddr: 0x5F9C, symSize: 0x8 }
+  - { offset: 0xAC366, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader setDownloadPrioritization:]', symObjAddr: 0x2700, symBinAddr: 0x5FA4, symSize: 0x8 }
+  - { offset: 0xAC3A3, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader synchronizationQueue]', symObjAddr: 0x2708, symBinAddr: 0x5FAC, symSize: 0x8 }
+  - { offset: 0xAC3DA, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader setSynchronizationQueue:]', symObjAddr: 0x2710, symBinAddr: 0x5FB4, symSize: 0xC }
+  - { offset: 0xAC41B, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader responseQueue]', symObjAddr: 0x271C, symBinAddr: 0x5FC0, symSize: 0x8 }
+  - { offset: 0xAC452, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader setResponseQueue:]', symObjAddr: 0x2724, symBinAddr: 0x5FC8, symSize: 0xC }
+  - { offset: 0xAC493, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader maximumActiveDownloads]', symObjAddr: 0x2730, symBinAddr: 0x5FD4, symSize: 0x8 }
+  - { offset: 0xAC4CA, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader setMaximumActiveDownloads:]', symObjAddr: 0x2738, symBinAddr: 0x5FDC, symSize: 0x8 }
+  - { offset: 0xAC507, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader activeRequestCount]', symObjAddr: 0x2740, symBinAddr: 0x5FE4, symSize: 0x8 }
+  - { offset: 0xAC53E, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader setActiveRequestCount:]', symObjAddr: 0x2748, symBinAddr: 0x5FEC, symSize: 0x8 }
+  - { offset: 0xAC57B, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader queuedMergedTasks]', symObjAddr: 0x2750, symBinAddr: 0x5FF4, symSize: 0x8 }
+  - { offset: 0xAC5B2, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader setQueuedMergedTasks:]', symObjAddr: 0x2758, symBinAddr: 0x5FFC, symSize: 0xC }
+  - { offset: 0xAC5F3, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader mergedTasks]', symObjAddr: 0x2764, symBinAddr: 0x6008, symSize: 0x8 }
+  - { offset: 0xAC62A, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader setMergedTasks:]', symObjAddr: 0x276C, symBinAddr: 0x6010, symSize: 0xC }
+  - { offset: 0xAC66B, size: 0x8, addend: 0x0, symName: '-[AFImageDownloader .cxx_destruct]', symObjAddr: 0x2778, symBinAddr: 0x601C, symSize: 0x60 }
+  - { offset: 0xAD0D4, size: 0x8, addend: 0x0, symName: '+[AFNetworkActivityIndicatorManager sharedManager]', symObjAddr: 0x0, symBinAddr: 0x607C, symSize: 0x74 }
+  - { offset: 0xAD0E2, size: 0x8, addend: 0x0, symName: '+[AFNetworkActivityIndicatorManager sharedManager]', symObjAddr: 0x0, symBinAddr: 0x607C, symSize: 0x74 }
+  - { offset: 0xAD10C, size: 0x8, addend: 0x0, symName: _sharedManager._sharedManager, symObjAddr: 0x7408, symBinAddr: 0x360A0, symSize: 0x0 }
+  - { offset: 0xAD122, size: 0x8, addend: 0x0, symName: _sharedManager.oncePredicate, symObjAddr: 0x7410, symBinAddr: 0x360A8, symSize: 0x0 }
+  - { offset: 0xAD39D, size: 0x8, addend: 0x0, symName: '___50+[AFNetworkActivityIndicatorManager sharedManager]_block_invoke', symObjAddr: 0x74, symBinAddr: 0x60F0, symSize: 0x28 }
+  - { offset: 0xAD3DC, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager init]', symObjAddr: 0x9C, symBinAddr: 0x6118, symSize: 0x140 }
+  - { offset: 0xAD413, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager dealloc]', symObjAddr: 0x1DC, symBinAddr: 0x6258, symSize: 0x78 }
+  - { offset: 0xAD446, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager setEnabled:]', symObjAddr: 0x254, symBinAddr: 0x62D0, symSize: 0x14 }
+  - { offset: 0xAD483, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager setNetworkingActivityActionWithBlock:]', symObjAddr: 0x268, symBinAddr: 0x62E4, symSize: 0x4 }
+  - { offset: 0xAD4C2, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager isNetworkActivityOccurring]', symObjAddr: 0x26C, symBinAddr: 0x62E8, symSize: 0x5C }
+  - { offset: 0xAD4F9, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager setNetworkActivityIndicatorVisible:]', symObjAddr: 0x2C8, symBinAddr: 0x6344, symSize: 0xBC }
+  - { offset: 0xAD550, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager incrementActivityCount]', symObjAddr: 0x384, symBinAddr: 0x6400, symSize: 0xA4 }
+  - { offset: 0xAD5AC, size: 0x8, addend: 0x0, symName: '___59-[AFNetworkActivityIndicatorManager incrementActivityCount]_block_invoke', symObjAddr: 0x428, symBinAddr: 0x64A4, symSize: 0x8 }
+  - { offset: 0xAD5EB, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager decrementActivityCount]', symObjAddr: 0x440, symBinAddr: 0x64AC, symSize: 0xA8 }
+  - { offset: 0xAD663, size: 0x8, addend: 0x0, symName: '___59-[AFNetworkActivityIndicatorManager decrementActivityCount]_block_invoke', symObjAddr: 0x4E8, symBinAddr: 0x6554, symSize: 0x8 }
+  - { offset: 0xAD6A2, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager networkRequestDidStart:]', symObjAddr: 0x4F0, symBinAddr: 0x655C, symSize: 0x6C }
+  - { offset: 0xAD6FC, size: 0x8, addend: 0x0, symName: _AFNetworkRequestFromNotification, symObjAddr: 0x55C, symBinAddr: 0x65C8, symSize: 0x94 }
+  - { offset: 0xAD727, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager networkRequestDidFinish:]', symObjAddr: 0x5F0, symBinAddr: 0x665C, symSize: 0x6C }
+  - { offset: 0xAD781, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager setCurrentState:]', symObjAddr: 0x65C, symBinAddr: 0x66C8, symSize: 0xC0 }
+  - { offset: 0xAD7C4, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager updateCurrentStateForNetworkActivityChange]', symObjAddr: 0x71C, symBinAddr: 0x6788, symSize: 0x88 }
+  - { offset: 0xAD7F7, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager startActivationDelayTimer]', symObjAddr: 0x7A4, symBinAddr: 0x6810, symSize: 0xB4 }
+  - { offset: 0xAD82A, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager activationDelayTimerFired]', symObjAddr: 0x858, symBinAddr: 0x68C4, symSize: 0x30 }
+  - { offset: 0xAD85D, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager startCompletionDelayTimer]', symObjAddr: 0x888, symBinAddr: 0x68F4, symSize: 0xD4 }
+  - { offset: 0xAD890, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager completionDelayTimerFired]', symObjAddr: 0x95C, symBinAddr: 0x69C8, symSize: 0x8 }
+  - { offset: 0xAD8C1, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager cancelActivationDelayTimer]', symObjAddr: 0x964, symBinAddr: 0x69D0, symSize: 0x30 }
+  - { offset: 0xAD8F4, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager cancelCompletionDelayTimer]', symObjAddr: 0x994, symBinAddr: 0x6A00, symSize: 0x30 }
+  - { offset: 0xAD927, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager isEnabled]', symObjAddr: 0x9C4, symBinAddr: 0x6A30, symSize: 0x8 }
+  - { offset: 0xAD95E, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager isNetworkActivityIndicatorVisible]', symObjAddr: 0x9CC, symBinAddr: 0x6A38, symSize: 0x8 }
+  - { offset: 0xAD995, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager activationDelay]', symObjAddr: 0x9D4, symBinAddr: 0x6A40, symSize: 0x8 }
+  - { offset: 0xAD9CA, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager setActivationDelay:]', symObjAddr: 0x9DC, symBinAddr: 0x6A48, symSize: 0x8 }
+  - { offset: 0xADA08, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager completionDelay]', symObjAddr: 0x9E4, symBinAddr: 0x6A50, symSize: 0x8 }
+  - { offset: 0xADA3D, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager setCompletionDelay:]', symObjAddr: 0x9EC, symBinAddr: 0x6A58, symSize: 0x8 }
+  - { offset: 0xADA7B, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager activityCount]', symObjAddr: 0x9F4, symBinAddr: 0x6A60, symSize: 0x8 }
+  - { offset: 0xADAB2, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager setActivityCount:]', symObjAddr: 0x9FC, symBinAddr: 0x6A68, symSize: 0x8 }
+  - { offset: 0xADAEF, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager activationDelayTimer]', symObjAddr: 0xA04, symBinAddr: 0x6A70, symSize: 0x8 }
+  - { offset: 0xADB26, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager setActivationDelayTimer:]', symObjAddr: 0xA0C, symBinAddr: 0x6A78, symSize: 0xC }
+  - { offset: 0xADB67, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager completionDelayTimer]', symObjAddr: 0xA18, symBinAddr: 0x6A84, symSize: 0x8 }
+  - { offset: 0xADB9E, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager setCompletionDelayTimer:]', symObjAddr: 0xA20, symBinAddr: 0x6A8C, symSize: 0xC }
+  - { offset: 0xADBDF, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager networkActivityActionBlock]', symObjAddr: 0xA2C, symBinAddr: 0x6A98, symSize: 0x8 }
+  - { offset: 0xADC16, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager setNetworkActivityActionBlock:]', symObjAddr: 0xA34, symBinAddr: 0x6AA0, symSize: 0x8 }
+  - { offset: 0xADC55, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager currentState]', symObjAddr: 0xA3C, symBinAddr: 0x6AA8, symSize: 0x8 }
+  - { offset: 0xADC8C, size: 0x8, addend: 0x0, symName: '-[AFNetworkActivityIndicatorManager .cxx_destruct]', symObjAddr: 0xA44, symBinAddr: 0x6AB0, symSize: 0x3C }
+  - { offset: 0xADF22, size: 0x8, addend: 0x0, symName: _AFStringFromNetworkReachabilityStatus, symObjAddr: 0x0, symBinAddr: 0x6AEC, symSize: 0x84 }
+  - { offset: 0xADF3C, size: 0x8, addend: 0x0, symName: _AFNetworkingReachabilityDidChangeNotification, symObjAddr: 0xCF0, symBinAddr: 0x2C708, symSize: 0x0 }
+  - { offset: 0xADF5C, size: 0x8, addend: 0x0, symName: _AFNetworkingReachabilityNotificationStatusItem, symObjAddr: 0xCF8, symBinAddr: 0x2C710, symSize: 0x0 }
+  - { offset: 0xADF66, size: 0x8, addend: 0x0, symName: '+[AFNetworkReachabilityManager sharedManager]', symObjAddr: 0x84, symBinAddr: 0x6B70, symSize: 0x74 }
+  - { offset: 0xADF90, size: 0x8, addend: 0x0, symName: _sharedManager._sharedManager, symObjAddr: 0x7650, symBinAddr: 0x360B0, symSize: 0x0 }
+  - { offset: 0xADFA6, size: 0x8, addend: 0x0, symName: _sharedManager.onceToken, symObjAddr: 0x7658, symBinAddr: 0x360B8, symSize: 0x0 }
+  - { offset: 0xAE1B5, size: 0x8, addend: 0x0, symName: _AFStringFromNetworkReachabilityStatus, symObjAddr: 0x0, symBinAddr: 0x6AEC, symSize: 0x84 }
+  - { offset: 0xAE220, size: 0x8, addend: 0x0, symName: '___45+[AFNetworkReachabilityManager sharedManager]_block_invoke', symObjAddr: 0xF8, symBinAddr: 0x6BE4, symSize: 0x30 }
+  - { offset: 0xAE25F, size: 0x8, addend: 0x0, symName: '+[AFNetworkReachabilityManager managerForDomain:]', symObjAddr: 0x128, symBinAddr: 0x6C14, symSize: 0x74 }
+  - { offset: 0xAE329, size: 0x8, addend: 0x0, symName: '+[AFNetworkReachabilityManager managerForAddress:]', symObjAddr: 0x19C, symBinAddr: 0x6C88, symSize: 0x54 }
+  - { offset: 0xAE3D4, size: 0x8, addend: 0x0, symName: '+[AFNetworkReachabilityManager manager]', symObjAddr: 0x1F0, symBinAddr: 0x6CDC, symSize: 0x3C }
+  - { offset: 0xAE41A, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager initWithReachability:]', symObjAddr: 0x22C, symBinAddr: 0x6D18, symSize: 0x74 }
+  - { offset: 0xAE48A, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager init]', symObjAddr: 0x2A0, symBinAddr: 0x6D8C, symSize: 0x3C }
+  - { offset: 0xAE4BD, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager dealloc]', symObjAddr: 0x2DC, symBinAddr: 0x6DC8, symSize: 0x50 }
+  - { offset: 0xAE4FE, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager isReachable]', symObjAddr: 0x32C, symBinAddr: 0x6E18, symSize: 0x38 }
+  - { offset: 0xAE535, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager isReachableViaWWAN]', symObjAddr: 0x364, symBinAddr: 0x6E50, symSize: 0x1C }
+  - { offset: 0xAE56C, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager isReachableViaWiFi]', symObjAddr: 0x380, symBinAddr: 0x6E6C, symSize: 0x1C }
+  - { offset: 0xAE5A3, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager startMonitoring]', symObjAddr: 0x39C, symBinAddr: 0x6E88, symSize: 0x190 }
+  - { offset: 0xAE6EE, size: 0x8, addend: 0x0, symName: '___47-[AFNetworkReachabilityManager startMonitoring]_block_invoke', symObjAddr: 0x52C, symBinAddr: 0x7018, symSize: 0x80 }
+  - { offset: 0xAE770, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32w, symObjAddr: 0x5AC, symBinAddr: 0x7098, symSize: 0xC }
+  - { offset: 0xAE799, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32w, symObjAddr: 0x5B8, symBinAddr: 0x70A4, symSize: 0x8 }
+  - { offset: 0xAE7B8, size: 0x8, addend: 0x0, symName: _AFNetworkReachabilityRetainCallback, symObjAddr: 0x5C0, symBinAddr: 0x70AC, symSize: 0x4 }
+  - { offset: 0xAE7E4, size: 0x8, addend: 0x0, symName: _AFNetworkReachabilityRetainCallback, symObjAddr: 0x5C0, symBinAddr: 0x70AC, symSize: 0x4 }
+  - { offset: 0xAE80A, size: 0x8, addend: 0x0, symName: _AFNetworkReachabilityReleaseCallback, symObjAddr: 0x5C4, symBinAddr: 0x70B0, symSize: 0xC }
+  - { offset: 0xAE84B, size: 0x8, addend: 0x0, symName: _AFNetworkReachabilityCallback, symObjAddr: 0x5D0, symBinAddr: 0x70BC, symSize: 0xC }
+  - { offset: 0xAE8AD, size: 0x8, addend: 0x0, symName: _AFPostReachabilityStatusChange, symObjAddr: 0x620, symBinAddr: 0x710C, symSize: 0xB4 }
+  - { offset: 0xAE950, size: 0x8, addend: 0x0, symName: '___47-[AFNetworkReachabilityManager startMonitoring]_block_invoke.22', symObjAddr: 0x5DC, symBinAddr: 0x70C8, symSize: 0x44 }
+  - { offset: 0xAEA61, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager stopMonitoring]', symObjAddr: 0x730, symBinAddr: 0x71C0, symSize: 0x54 }
+  - { offset: 0xAEACD, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager localizedNetworkReachabilityStatusString]', symObjAddr: 0x784, symBinAddr: 0x7214, symSize: 0x14 }
+  - { offset: 0xAEB12, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager setReachabilityStatusChangeBlock:]', symObjAddr: 0x798, symBinAddr: 0x7228, symSize: 0x4 }
+  - { offset: 0xAEB51, size: 0x8, addend: 0x0, symName: '+[AFNetworkReachabilityManager keyPathsForValuesAffectingValueForKey:]', symObjAddr: 0x79C, symBinAddr: 0x722C, symSize: 0xC0 }
+  - { offset: 0xAEB9A, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager networkReachabilityStatus]', symObjAddr: 0x85C, symBinAddr: 0x72EC, symSize: 0x8 }
+  - { offset: 0xAEBD1, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager setNetworkReachabilityStatus:]', symObjAddr: 0x864, symBinAddr: 0x72F4, symSize: 0x8 }
+  - { offset: 0xAEC0E, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager networkReachability]', symObjAddr: 0x86C, symBinAddr: 0x72FC, symSize: 0x8 }
+  - { offset: 0xAEC45, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager networkReachabilityStatusBlock]', symObjAddr: 0x874, symBinAddr: 0x7304, symSize: 0x8 }
+  - { offset: 0xAEC7C, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager setNetworkReachabilityStatusBlock:]', symObjAddr: 0x87C, symBinAddr: 0x730C, symSize: 0x8 }
+  - { offset: 0xAECBB, size: 0x8, addend: 0x0, symName: '-[AFNetworkReachabilityManager .cxx_destruct]', symObjAddr: 0x884, symBinAddr: 0x7314, symSize: 0xC }
+  - { offset: 0xAECEE, size: 0x8, addend: 0x0, symName: ___AFPostReachabilityStatusChange_block_invoke, symObjAddr: 0x890, symBinAddr: 0x7320, symSize: 0x120 }
+  - { offset: 0xAF03C, size: 0x8, addend: 0x0, symName: '+[AFSecurityPolicy certificatesInBundle:]', symObjAddr: 0x0, symBinAddr: 0x7440, symSize: 0x194 }
+  - { offset: 0xAF156, size: 0x8, addend: 0x0, symName: '+[AFSecurityPolicy certificatesInBundle:]', symObjAddr: 0x0, symBinAddr: 0x7440, symSize: 0x194 }
+  - { offset: 0xAF1EF, size: 0x8, addend: 0x0, symName: '+[AFSecurityPolicy defaultPolicy]', symObjAddr: 0x194, symBinAddr: 0x75D4, symSize: 0x2C }
+  - { offset: 0xAF236, size: 0x8, addend: 0x0, symName: '+[AFSecurityPolicy policyWithPinningMode:]', symObjAddr: 0x1C0, symBinAddr: 0x7600, symSize: 0x88 }
+  - { offset: 0xAF28D, size: 0x8, addend: 0x0, symName: '+[AFSecurityPolicy policyWithPinningMode:withPinnedCertificates:]', symObjAddr: 0x248, symBinAddr: 0x7688, symSize: 0x60 }
+  - { offset: 0xAF2F4, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy init]', symObjAddr: 0x2A8, symBinAddr: 0x76E8, symSize: 0x64 }
+  - { offset: 0xAF389, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy setPinnedCertificates:]', symObjAddr: 0x30C, symBinAddr: 0x774C, symSize: 0x1E4 }
+  - { offset: 0xAF4A6, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy setPinnedCertificates:].cold.1', symObjAddr: 0xFC8, symBinAddr: 0x1936C, symSize: 0xBC }
+  - { offset: 0xAF678, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy evaluateServerTrust:forDomain:]', symObjAddr: 0x4F0, symBinAddr: 0x7930, symSize: 0x6A0 }
+  - { offset: 0xAFCBF, size: 0x8, addend: 0x0, symName: '+[AFSecurityPolicy keyPathsForValuesAffectingPinnedPublicKeys]', symObjAddr: 0xB90, symBinAddr: 0x7FD0, symSize: 0x14 }
+  - { offset: 0xAFCF3, size: 0x8, addend: 0x0, symName: '+[AFSecurityPolicy supportsSecureCoding]', symObjAddr: 0xBA4, symBinAddr: 0x7FE4, symSize: 0x8 }
+  - { offset: 0xAFD27, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy initWithCoder:]', symObjAddr: 0xBAC, symBinAddr: 0x7FEC, symSize: 0x190 }
+  - { offset: 0xAFDCE, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy encodeWithCoder:]', symObjAddr: 0xD3C, symBinAddr: 0x817C, symSize: 0x158 }
+  - { offset: 0xAFE4B, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy copyWithZone:]', symObjAddr: 0xE94, symBinAddr: 0x82D4, symSize: 0xB8 }
+  - { offset: 0xAFEA5, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy SSLPinningMode]', symObjAddr: 0xF4C, symBinAddr: 0x838C, symSize: 0x8 }
+  - { offset: 0xAFEDC, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy setSSLPinningMode:]', symObjAddr: 0xF54, symBinAddr: 0x8394, symSize: 0x8 }
+  - { offset: 0xAFF19, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy pinnedCertificates]', symObjAddr: 0xF5C, symBinAddr: 0x839C, symSize: 0x8 }
+  - { offset: 0xAFF50, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy allowInvalidCertificates]', symObjAddr: 0xF64, symBinAddr: 0x83A4, symSize: 0x8 }
+  - { offset: 0xAFF87, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy setAllowInvalidCertificates:]', symObjAddr: 0xF6C, symBinAddr: 0x83AC, symSize: 0x8 }
+  - { offset: 0xAFFC2, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy validatesDomainName]', symObjAddr: 0xF74, symBinAddr: 0x83B4, symSize: 0x8 }
+  - { offset: 0xAFFF9, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy setValidatesDomainName:]', symObjAddr: 0xF7C, symBinAddr: 0x83BC, symSize: 0x8 }
+  - { offset: 0xB0034, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy pinnedPublicKeys]', symObjAddr: 0xF84, symBinAddr: 0x83C4, symSize: 0x8 }
+  - { offset: 0xB006B, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy setPinnedPublicKeys:]', symObjAddr: 0xF8C, symBinAddr: 0x83CC, symSize: 0xC }
+  - { offset: 0xB00AC, size: 0x8, addend: 0x0, symName: '-[AFSecurityPolicy .cxx_destruct]', symObjAddr: 0xF98, symBinAddr: 0x83D8, symSize: 0x30 }
+  - { offset: 0xB0166, size: 0x8, addend: 0x0, symName: _AFPercentEscapedStringFromString, symObjAddr: 0x0, symBinAddr: 0x8408, symSize: 0x150 }
+  - { offset: 0xB0180, size: 0x8, addend: 0x0, symName: _AFURLRequestSerializationErrorDomain, symObjAddr: 0x6D38, symBinAddr: 0x2C790, symSize: 0x0 }
+  - { offset: 0xB01A0, size: 0x8, addend: 0x0, symName: _AFNetworkingOperationFailingURLRequestErrorKey, symObjAddr: 0x6D40, symBinAddr: 0x2C798, symSize: 0x0 }
+  - { offset: 0xB01AA, size: 0x8, addend: 0x0, symName: _AFPercentEscapedStringFromString, symObjAddr: 0x0, symBinAddr: 0x8408, symSize: 0x150 }
+  - { offset: 0xB02CE, size: 0x8, addend: 0x0, symName: _kAFUploadStream3GSuggestedPacketSize, symObjAddr: 0xB5E8, symBinAddr: 0x20AC8, symSize: 0x0 }
+  - { offset: 0xB02E5, size: 0x8, addend: 0x0, symName: _kAFUploadStream3GSuggestedDelay, symObjAddr: 0xB5F0, symBinAddr: 0x20AD0, symSize: 0x0 }
+  - { offset: 0xB02FB, size: 0x8, addend: 0x0, symName: _AFHTTPRequestSerializerObservedKeyPaths, symObjAddr: 0x61DC, symBinAddr: 0xE454, symSize: 0x30 }
+  - { offset: 0xB0321, size: 0x8, addend: 0x0, symName: _AFHTTPRequestSerializerObservedKeyPaths._AFHTTPRequestSerializerObservedKeyPaths, symObjAddr: 0x22E28, symBinAddr: 0x360C0, symSize: 0x0 }
+  - { offset: 0xB0337, size: 0x8, addend: 0x0, symName: _AFHTTPRequestSerializerObservedKeyPaths.onceToken, symObjAddr: 0x22E30, symBinAddr: 0x360C8, symSize: 0x0 }
+  - { offset: 0xB0375, size: 0x8, addend: 0x0, symName: _AFHTTPRequestSerializerObserverContext, symObjAddr: 0xB308, symBinAddr: 0x35D78, symSize: 0x0 }
+  - { offset: 0xB0A3A, size: 0x8, addend: 0x0, symName: '-[AFQueryStringPair initWithField:value:]', symObjAddr: 0x150, symBinAddr: 0x8558, symSize: 0xA8 }
+  - { offset: 0xB0A91, size: 0x8, addend: 0x0, symName: '-[AFQueryStringPair URLEncodedStringValue]', symObjAddr: 0x1F8, symBinAddr: 0x8600, symSize: 0x1A4 }
+  - { offset: 0xB0AF2, size: 0x8, addend: 0x0, symName: '-[AFQueryStringPair field]', symObjAddr: 0x39C, symBinAddr: 0x87A4, symSize: 0x8 }
+  - { offset: 0xB0B29, size: 0x8, addend: 0x0, symName: '-[AFQueryStringPair setField:]', symObjAddr: 0x3A4, symBinAddr: 0x87AC, symSize: 0xC }
+  - { offset: 0xB0B6A, size: 0x8, addend: 0x0, symName: '-[AFQueryStringPair value]', symObjAddr: 0x3B0, symBinAddr: 0x87B8, symSize: 0x8 }
+  - { offset: 0xB0BA1, size: 0x8, addend: 0x0, symName: '-[AFQueryStringPair setValue:]', symObjAddr: 0x3B8, symBinAddr: 0x87C0, symSize: 0xC }
+  - { offset: 0xB0BE2, size: 0x8, addend: 0x0, symName: '-[AFQueryStringPair .cxx_destruct]', symObjAddr: 0x3C4, symBinAddr: 0x87CC, symSize: 0x30 }
+  - { offset: 0xB0C2F, size: 0x8, addend: 0x0, symName: _AFQueryStringFromParameters, symObjAddr: 0x3F4, symBinAddr: 0x87FC, symSize: 0x170 }
+  - { offset: 0xB0CB2, size: 0x8, addend: 0x0, symName: _AFQueryStringPairsFromKeyAndValue, symObjAddr: 0x570, symBinAddr: 0x8978, symSize: 0x4D8 }
+  - { offset: 0xB0E03, size: 0x8, addend: 0x0, symName: _AFQueryStringPairsFromDictionary, symObjAddr: 0x564, symBinAddr: 0x896C, symSize: 0xC }
+  - { offset: 0xB0E3F, size: 0x8, addend: 0x0, symName: '+[AFHTTPRequestSerializer serializer]', symObjAddr: 0xA48, symBinAddr: 0x8E50, symSize: 0x14 }
+  - { offset: 0xB0E76, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer init]', symObjAddr: 0xA5C, symBinAddr: 0x8E64, symSize: 0x5C0 }
+  - { offset: 0xB0FC6, size: 0x8, addend: 0x0, symName: '___31-[AFHTTPRequestSerializer init]_block_invoke', symObjAddr: 0x101C, symBinAddr: 0x9424, symSize: 0x9C }
+  - { offset: 0xB1050, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer dealloc]', symObjAddr: 0x10C8, symBinAddr: 0x94C0, symSize: 0x144 }
+  - { offset: 0xB10BE, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setAllowsCellularAccess:]', symObjAddr: 0x120C, symBinAddr: 0x9604, symSize: 0x80 }
+  - { offset: 0xB113E, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setCachePolicy:]', symObjAddr: 0x128C, symBinAddr: 0x9684, symSize: 0x80 }
+  - { offset: 0xB11AF, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setHTTPShouldHandleCookies:]', symObjAddr: 0x130C, symBinAddr: 0x9704, symSize: 0x80 }
+  - { offset: 0xB121C, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setHTTPShouldUsePipelining:]', symObjAddr: 0x138C, symBinAddr: 0x9784, symSize: 0x80 }
+  - { offset: 0xB1289, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setNetworkServiceType:]', symObjAddr: 0x140C, symBinAddr: 0x9804, symSize: 0x80 }
+  - { offset: 0xB12FA, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setTimeoutInterval:]', symObjAddr: 0x148C, symBinAddr: 0x9884, symSize: 0x88 }
+  - { offset: 0xB136B, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer HTTPRequestHeaders]', symObjAddr: 0x1514, symBinAddr: 0x990C, symSize: 0xE8 }
+  - { offset: 0xB13E8, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0x15FC, symBinAddr: 0x99F4, symSize: 0x10 }
+  - { offset: 0xB140D, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0x160C, symBinAddr: 0x9A04, symSize: 0x8 }
+  - { offset: 0xB142C, size: 0x8, addend: 0x0, symName: '___45-[AFHTTPRequestSerializer HTTPRequestHeaders]_block_invoke', symObjAddr: 0x1614, symBinAddr: 0x9A0C, symSize: 0x70 }
+  - { offset: 0xB147F, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setValue:forHTTPHeaderField:]', symObjAddr: 0x16E4, symBinAddr: 0x9A7C, symSize: 0xD8 }
+  - { offset: 0xB1506, size: 0x8, addend: 0x0, symName: '___55-[AFHTTPRequestSerializer setValue:forHTTPHeaderField:]_block_invoke', symObjAddr: 0x17BC, symBinAddr: 0x9B54, symSize: 0x3C }
+  - { offset: 0xB156A, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer valueForHTTPHeaderField:]', symObjAddr: 0x1858, symBinAddr: 0x9B90, symSize: 0x11C }
+  - { offset: 0xB15E6, size: 0x8, addend: 0x0, symName: '___51-[AFHTTPRequestSerializer valueForHTTPHeaderField:]_block_invoke', symObjAddr: 0x1974, symBinAddr: 0x9CAC, symSize: 0x5C }
+  - { offset: 0xB164A, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setAuthorizationHeaderFieldWithUsername:password:]', symObjAddr: 0x1A40, symBinAddr: 0x9D08, symSize: 0xCC }
+  - { offset: 0xB16C2, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer clearAuthorizationHeader]', symObjAddr: 0x1B0C, symBinAddr: 0x9DD4, symSize: 0x74 }
+  - { offset: 0xB170C, size: 0x8, addend: 0x0, symName: '___51-[AFHTTPRequestSerializer clearAuthorizationHeader]_block_invoke', symObjAddr: 0x1B80, symBinAddr: 0x9E48, symSize: 0x3C }
+  - { offset: 0xB174E, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setQueryStringSerializationWithStyle:]', symObjAddr: 0x1BBC, symBinAddr: 0x9E84, symSize: 0x28 }
+  - { offset: 0xB1793, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setQueryStringSerializationWithBlock:]', symObjAddr: 0x1BE4, symBinAddr: 0x9EAC, symSize: 0x4 }
+  - { offset: 0xB17D4, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer requestWithMethod:URLString:parameters:error:]', symObjAddr: 0x1BE8, symBinAddr: 0x9EB0, symSize: 0x214 }
+  - { offset: 0xB1898, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer multipartFormRequestWithMethod:URLString:parameters:constructingBodyWithBlock:error:]', symObjAddr: 0x1DFC, symBinAddr: 0xA0C4, symSize: 0x324 }
+  - { offset: 0xB19C4, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer requestWithMultipartFormRequest:writingStreamContentsToFile:completionHandler:]', symObjAddr: 0x2120, symBinAddr: 0xA3E8, symSize: 0x1D0 }
+  - { offset: 0xB1AD7, size: 0x8, addend: 0x0, symName: '___105-[AFHTTPRequestSerializer requestWithMultipartFormRequest:writingStreamContentsToFile:completionHandler:]_block_invoke', symObjAddr: 0x22F0, symBinAddr: 0xA5B8, symSize: 0x220 }
+  - { offset: 0xB1B97, size: 0x8, addend: 0x0, symName: '___105-[AFHTTPRequestSerializer requestWithMultipartFormRequest:writingStreamContentsToFile:completionHandler:]_block_invoke_2', symObjAddr: 0x2510, symBinAddr: 0xA7D8, symSize: 0x18 }
+  - { offset: 0xB1BF2, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b40r, symObjAddr: 0x2528, symBinAddr: 0xA7F0, symSize: 0x3C }
+  - { offset: 0xB1C1B, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48b56r, symObjAddr: 0x2564, symBinAddr: 0xA82C, symSize: 0x4C }
+  - { offset: 0xB1C44, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56r, symObjAddr: 0x25B0, symBinAddr: 0xA878, symSize: 0x3C }
+  - { offset: 0xB1C63, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer requestBySerializingRequest:withParameters:error:]', symObjAddr: 0x25EC, symBinAddr: 0xA8B4, symSize: 0x39C }
+  - { offset: 0xB1D44, size: 0x8, addend: 0x0, symName: '___76-[AFHTTPRequestSerializer requestBySerializingRequest:withParameters:error:]_block_invoke', symObjAddr: 0x2988, symBinAddr: 0xAC50, symSize: 0x7C }
+  - { offset: 0xB1DC2, size: 0x8, addend: 0x0, symName: '+[AFHTTPRequestSerializer automaticallyNotifiesObserversForKey:]', symObjAddr: 0x2A54, symBinAddr: 0xACCC, symSize: 0x98 }
+  - { offset: 0xB1E19, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer observeValueForKeyPath:ofObject:change:context:]', symObjAddr: 0x2AEC, symBinAddr: 0xAD64, symSize: 0xDC }
+  - { offset: 0xB1E8D, size: 0x8, addend: 0x0, symName: '+[AFHTTPRequestSerializer supportsSecureCoding]', symObjAddr: 0x2BC8, symBinAddr: 0xAE40, symSize: 0x8 }
+  - { offset: 0xB1EC1, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer initWithCoder:]', symObjAddr: 0x2BD0, symBinAddr: 0xAE48, symSize: 0x138 }
+  - { offset: 0xB1F26, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer encodeWithCoder:]', symObjAddr: 0x2D08, symBinAddr: 0xAF80, symSize: 0x108 }
+  - { offset: 0xB1F96, size: 0x8, addend: 0x0, symName: '___43-[AFHTTPRequestSerializer encodeWithCoder:]_block_invoke', symObjAddr: 0x2E10, symBinAddr: 0xB088, symSize: 0x68 }
+  - { offset: 0xB1FF7, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer copyWithZone:]', symObjAddr: 0x2E78, symBinAddr: 0xB0F0, symSize: 0x108 }
+  - { offset: 0xB206E, size: 0x8, addend: 0x0, symName: '___40-[AFHTTPRequestSerializer copyWithZone:]_block_invoke', symObjAddr: 0x2F80, symBinAddr: 0xB1F8, symSize: 0x5C }
+  - { offset: 0xB20D2, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer stringEncoding]', symObjAddr: 0x2FDC, symBinAddr: 0xB254, symSize: 0x8 }
+  - { offset: 0xB2109, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setStringEncoding:]', symObjAddr: 0x2FE4, symBinAddr: 0xB25C, symSize: 0x8 }
+  - { offset: 0xB2146, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer allowsCellularAccess]', symObjAddr: 0x2FEC, symBinAddr: 0xB264, symSize: 0x8 }
+  - { offset: 0xB217D, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer cachePolicy]', symObjAddr: 0x2FF4, symBinAddr: 0xB26C, symSize: 0x8 }
+  - { offset: 0xB21B4, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer HTTPShouldHandleCookies]', symObjAddr: 0x2FFC, symBinAddr: 0xB274, symSize: 0x8 }
+  - { offset: 0xB21EB, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer HTTPShouldUsePipelining]', symObjAddr: 0x3004, symBinAddr: 0xB27C, symSize: 0x8 }
+  - { offset: 0xB2222, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer networkServiceType]', symObjAddr: 0x300C, symBinAddr: 0xB284, symSize: 0x8 }
+  - { offset: 0xB2259, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer timeoutInterval]', symObjAddr: 0x3014, symBinAddr: 0xB28C, symSize: 0x8 }
+  - { offset: 0xB228E, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer HTTPMethodsEncodingParametersInURI]', symObjAddr: 0x301C, symBinAddr: 0xB294, symSize: 0x8 }
+  - { offset: 0xB22C5, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setHTTPMethodsEncodingParametersInURI:]', symObjAddr: 0x3024, symBinAddr: 0xB29C, symSize: 0xC }
+  - { offset: 0xB2306, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer mutableObservedChangedKeyPaths]', symObjAddr: 0x3030, symBinAddr: 0xB2A8, symSize: 0x8 }
+  - { offset: 0xB233D, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setMutableObservedChangedKeyPaths:]', symObjAddr: 0x3038, symBinAddr: 0xB2B0, symSize: 0xC }
+  - { offset: 0xB237E, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer mutableHTTPRequestHeaders]', symObjAddr: 0x3044, symBinAddr: 0xB2BC, symSize: 0x8 }
+  - { offset: 0xB23B5, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setMutableHTTPRequestHeaders:]', symObjAddr: 0x304C, symBinAddr: 0xB2C4, symSize: 0xC }
+  - { offset: 0xB23F6, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer requestHeaderModificationQueue]', symObjAddr: 0x3058, symBinAddr: 0xB2D0, symSize: 0x8 }
+  - { offset: 0xB242D, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setRequestHeaderModificationQueue:]', symObjAddr: 0x3060, symBinAddr: 0xB2D8, symSize: 0xC }
+  - { offset: 0xB246E, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer queryStringSerializationStyle]', symObjAddr: 0x306C, symBinAddr: 0xB2E4, symSize: 0x8 }
+  - { offset: 0xB24A5, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setQueryStringSerializationStyle:]', symObjAddr: 0x3074, symBinAddr: 0xB2EC, symSize: 0x8 }
+  - { offset: 0xB24E2, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer queryStringSerialization]', symObjAddr: 0x307C, symBinAddr: 0xB2F4, symSize: 0x8 }
+  - { offset: 0xB2519, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer setQueryStringSerialization:]', symObjAddr: 0x3084, symBinAddr: 0xB2FC, symSize: 0x8 }
+  - { offset: 0xB2558, size: 0x8, addend: 0x0, symName: '-[AFHTTPRequestSerializer .cxx_destruct]', symObjAddr: 0x308C, symBinAddr: 0xB304, symSize: 0x54 }
+  - { offset: 0xB2599, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData initWithURLRequest:stringEncoding:]', symObjAddr: 0x30E0, symBinAddr: 0xB358, symSize: 0x110 }
+  - { offset: 0xB2632, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData setRequest:]', symObjAddr: 0x31F0, symBinAddr: 0xB468, symSize: 0x30 }
+  - { offset: 0xB26AD, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData appendPartWithFileURL:name:error:]', symObjAddr: 0x3220, symBinAddr: 0xB498, symSize: 0x12C }
+  - { offset: 0xB27CC, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData appendPartWithFileURL:name:fileName:mimeType:error:]', symObjAddr: 0x334C, symBinAddr: 0xB5C4, symSize: 0x3C4 }
+  - { offset: 0xB28C4, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData appendPartWithInputStream:name:fileName:length:mimeType:]', symObjAddr: 0x3710, symBinAddr: 0xB988, symSize: 0x1B4 }
+  - { offset: 0xB296F, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData appendPartWithFileData:name:fileName:mimeType:]', symObjAddr: 0x38C4, symBinAddr: 0xBB3C, symSize: 0x11C }
+  - { offset: 0xB29F8, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData appendPartWithFormData:name:]', symObjAddr: 0x39E0, symBinAddr: 0xBC58, symSize: 0xD0 }
+  - { offset: 0xB2A5F, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData appendPartWithHeaders:body:]', symObjAddr: 0x3AB0, symBinAddr: 0xBD28, symSize: 0xFC }
+  - { offset: 0xB2AC6, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData throttleBandwidthWithPacketSize:delay:]', symObjAddr: 0x3BAC, symBinAddr: 0xBE24, symSize: 0x74 }
+  - { offset: 0xB2B1C, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData requestByFinalizingMultipartFormData]', symObjAddr: 0x3C20, symBinAddr: 0xBE98, symSize: 0x1C4 }
+  - { offset: 0xB2B54, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData request]', symObjAddr: 0x3DE4, symBinAddr: 0xC05C, symSize: 0x8 }
+  - { offset: 0xB2B8C, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData stringEncoding]', symObjAddr: 0x3DEC, symBinAddr: 0xC064, symSize: 0x8 }
+  - { offset: 0xB2BC4, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData setStringEncoding:]', symObjAddr: 0x3DF4, symBinAddr: 0xC06C, symSize: 0x8 }
+  - { offset: 0xB2C02, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData boundary]', symObjAddr: 0x3DFC, symBinAddr: 0xC074, symSize: 0x8 }
+  - { offset: 0xB2C3A, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData setBoundary:]', symObjAddr: 0x3E04, symBinAddr: 0xC07C, symSize: 0x8 }
+  - { offset: 0xB2C7A, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData bodyStream]', symObjAddr: 0x3E0C, symBinAddr: 0xC084, symSize: 0x8 }
+  - { offset: 0xB2CB2, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData setBodyStream:]', symObjAddr: 0x3E14, symBinAddr: 0xC08C, symSize: 0xC }
+  - { offset: 0xB2CF4, size: 0x8, addend: 0x0, symName: '-[AFStreamingMultipartFormData .cxx_destruct]', symObjAddr: 0x3E20, symBinAddr: 0xC098, symSize: 0x3C }
+  - { offset: 0xB2D28, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream initWithStringEncoding:]', symObjAddr: 0x3E5C, symBinAddr: 0xC0D4, symSize: 0xA0 }
+  - { offset: 0xB2D71, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setInitialAndFinalBoundaries]', symObjAddr: 0x3EFC, symBinAddr: 0xC174, symSize: 0x1B0 }
+  - { offset: 0xB2DBD, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream appendHTTPBodyPart:]', symObjAddr: 0x40AC, symBinAddr: 0xC324, symSize: 0x50 }
+  - { offset: 0xB2E02, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream isEmpty]', symObjAddr: 0x40FC, symBinAddr: 0xC374, symSize: 0x40 }
+  - { offset: 0xB2E3A, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream read:maxLength:]', symObjAddr: 0x413C, symBinAddr: 0xC3B4, symSize: 0x1E4 }
+  - { offset: 0xB2F26, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream getBuffer:length:]', symObjAddr: 0x4320, symBinAddr: 0xC598, symSize: 0x8 }
+  - { offset: 0xB2F74, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream hasBytesAvailable]', symObjAddr: 0x4328, symBinAddr: 0xC5A0, symSize: 0x1C }
+  - { offset: 0xB2FAC, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream open]', symObjAddr: 0x4344, symBinAddr: 0xC5BC, symSize: 0x90 }
+  - { offset: 0xB2FE0, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream close]', symObjAddr: 0x43D4, symBinAddr: 0xC64C, symSize: 0x8 }
+  - { offset: 0xB3012, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream propertyForKey:]', symObjAddr: 0x43DC, symBinAddr: 0xC654, symSize: 0x8 }
+  - { offset: 0xB3053, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setProperty:forKey:]', symObjAddr: 0x43E4, symBinAddr: 0xC65C, symSize: 0x8 }
+  - { offset: 0xB30A1, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream scheduleInRunLoop:forMode:]', symObjAddr: 0x43EC, symBinAddr: 0xC664, symSize: 0x4 }
+  - { offset: 0xB30EB, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream removeFromRunLoop:forMode:]', symObjAddr: 0x43F0, symBinAddr: 0xC668, symSize: 0x4 }
+  - { offset: 0xB3135, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream contentLength]', symObjAddr: 0x43F4, symBinAddr: 0xC66C, symSize: 0x104 }
+  - { offset: 0xB3196, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream _scheduleInCFRunLoop:forMode:]', symObjAddr: 0x44F8, symBinAddr: 0xC770, symSize: 0x4 }
+  - { offset: 0xB31E0, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream _unscheduleFromCFRunLoop:forMode:]', symObjAddr: 0x44FC, symBinAddr: 0xC774, symSize: 0x4 }
+  - { offset: 0xB322A, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream _setCFClientFlags:callback:context:]', symObjAddr: 0x4500, symBinAddr: 0xC778, symSize: 0x8 }
+  - { offset: 0xB3285, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream copyWithZone:]', symObjAddr: 0x4508, symBinAddr: 0xC780, symSize: 0x150 }
+  - { offset: 0xB32F7, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream delegate]', symObjAddr: 0x4658, symBinAddr: 0xC8D0, symSize: 0x10 }
+  - { offset: 0xB332F, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setDelegate:]', symObjAddr: 0x4668, symBinAddr: 0xC8E0, symSize: 0x10 }
+  - { offset: 0xB336D, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream streamStatus]', symObjAddr: 0x4678, symBinAddr: 0xC8F0, symSize: 0x10 }
+  - { offset: 0xB33A5, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setStreamStatus:]', symObjAddr: 0x4688, symBinAddr: 0xC900, symSize: 0x10 }
+  - { offset: 0xB33E3, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream streamError]', symObjAddr: 0x4698, symBinAddr: 0xC910, symSize: 0x10 }
+  - { offset: 0xB341B, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setStreamError:]', symObjAddr: 0x46A8, symBinAddr: 0xC920, symSize: 0xC }
+  - { offset: 0xB345B, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream numberOfBytesInPacket]', symObjAddr: 0x46B4, symBinAddr: 0xC92C, symSize: 0x10 }
+  - { offset: 0xB3493, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setNumberOfBytesInPacket:]', symObjAddr: 0x46C4, symBinAddr: 0xC93C, symSize: 0x10 }
+  - { offset: 0xB34D1, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream delay]', symObjAddr: 0x46D4, symBinAddr: 0xC94C, symSize: 0x10 }
+  - { offset: 0xB3507, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setDelay:]', symObjAddr: 0x46E4, symBinAddr: 0xC95C, symSize: 0x10 }
+  - { offset: 0xB3546, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream inputStream]', symObjAddr: 0x46F4, symBinAddr: 0xC96C, symSize: 0x10 }
+  - { offset: 0xB357E, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setInputStream:]', symObjAddr: 0x4704, symBinAddr: 0xC97C, symSize: 0x14 }
+  - { offset: 0xB35C0, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream stringEncoding]', symObjAddr: 0x4718, symBinAddr: 0xC990, symSize: 0x10 }
+  - { offset: 0xB35F8, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setStringEncoding:]', symObjAddr: 0x4728, symBinAddr: 0xC9A0, symSize: 0x10 }
+  - { offset: 0xB3636, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream HTTPBodyParts]', symObjAddr: 0x4738, symBinAddr: 0xC9B0, symSize: 0x10 }
+  - { offset: 0xB366E, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setHTTPBodyParts:]', symObjAddr: 0x4748, symBinAddr: 0xC9C0, symSize: 0x14 }
+  - { offset: 0xB36B0, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream HTTPBodyPartEnumerator]', symObjAddr: 0x475C, symBinAddr: 0xC9D4, symSize: 0x10 }
+  - { offset: 0xB36E8, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setHTTPBodyPartEnumerator:]', symObjAddr: 0x476C, symBinAddr: 0xC9E4, symSize: 0x14 }
+  - { offset: 0xB372A, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream currentHTTPBodyPart]', symObjAddr: 0x4780, symBinAddr: 0xC9F8, symSize: 0x10 }
+  - { offset: 0xB3762, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setCurrentHTTPBodyPart:]', symObjAddr: 0x4790, symBinAddr: 0xCA08, symSize: 0x14 }
+  - { offset: 0xB37A4, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream outputStream]', symObjAddr: 0x47A4, symBinAddr: 0xCA1C, symSize: 0x10 }
+  - { offset: 0xB37DC, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setOutputStream:]', symObjAddr: 0x47B4, symBinAddr: 0xCA2C, symSize: 0x14 }
+  - { offset: 0xB381E, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream buffer]', symObjAddr: 0x47C8, symBinAddr: 0xCA40, symSize: 0x10 }
+  - { offset: 0xB3856, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream setBuffer:]', symObjAddr: 0x47D8, symBinAddr: 0xCA50, symSize: 0x14 }
+  - { offset: 0xB3898, size: 0x8, addend: 0x0, symName: '-[AFMultipartBodyStream .cxx_destruct]', symObjAddr: 0x47EC, symBinAddr: 0xCA64, symSize: 0xA4 }
+  - { offset: 0xB38CC, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart init]', symObjAddr: 0x4890, symBinAddr: 0xCB08, symSize: 0x60 }
+  - { offset: 0xB3904, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart dealloc]', symObjAddr: 0x48F0, symBinAddr: 0xCB68, symSize: 0x58 }
+  - { offset: 0xB3938, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart inputStream]', symObjAddr: 0x4948, symBinAddr: 0xCBC0, symSize: 0x19C }
+  - { offset: 0xB3970, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart stringForHeaders]', symObjAddr: 0x4AE4, symBinAddr: 0xCD5C, symSize: 0x1F8 }
+  - { offset: 0xB3A25, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart contentLength]', symObjAddr: 0x4CDC, symBinAddr: 0xCF54, symSize: 0x1E8 }
+  - { offset: 0xB3AFE, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart hasBytesAvailable]', symObjAddr: 0x4EC4, symBinAddr: 0xD13C, symSize: 0x54 }
+  - { offset: 0xB3B36, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart read:maxLength:]', symObjAddr: 0x4F18, symBinAddr: 0xD190, symSize: 0x2C0 }
+  - { offset: 0xB3C67, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart readData:intoBuffer:maxLength:]', symObjAddr: 0x51D8, symBinAddr: 0xD450, symSize: 0xA0 }
+  - { offset: 0xB3D14, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart transitionToNextPhase]', symObjAddr: 0x5278, symBinAddr: 0xD4F0, symSize: 0x174 }
+  - { offset: 0xB3D62, size: 0x8, addend: 0x0, symName: '___39-[AFHTTPBodyPart transitionToNextPhase]_block_invoke', symObjAddr: 0x53EC, symBinAddr: 0xD664, symSize: 0x8 }
+  - { offset: 0xB3DA4, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart copyWithZone:]', symObjAddr: 0x53F4, symBinAddr: 0xD66C, symSize: 0xE0 }
+  - { offset: 0xB3DFE, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart stringEncoding]', symObjAddr: 0x54D4, symBinAddr: 0xD74C, symSize: 0x8 }
+  - { offset: 0xB3E36, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart setStringEncoding:]', symObjAddr: 0x54DC, symBinAddr: 0xD754, symSize: 0x8 }
+  - { offset: 0xB3E74, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart headers]', symObjAddr: 0x54E4, symBinAddr: 0xD75C, symSize: 0x8 }
+  - { offset: 0xB3EAC, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart setHeaders:]', symObjAddr: 0x54EC, symBinAddr: 0xD764, symSize: 0xC }
+  - { offset: 0xB3EEE, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart boundary]', symObjAddr: 0x54F8, symBinAddr: 0xD770, symSize: 0x8 }
+  - { offset: 0xB3F26, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart setBoundary:]', symObjAddr: 0x5500, symBinAddr: 0xD778, symSize: 0x8 }
+  - { offset: 0xB3F66, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart body]', symObjAddr: 0x5508, symBinAddr: 0xD780, symSize: 0x8 }
+  - { offset: 0xB3F9E, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart setBody:]', symObjAddr: 0x5510, symBinAddr: 0xD788, symSize: 0xC }
+  - { offset: 0xB3FE0, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart bodyContentLength]', symObjAddr: 0x551C, symBinAddr: 0xD794, symSize: 0x8 }
+  - { offset: 0xB4018, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart setBodyContentLength:]', symObjAddr: 0x5524, symBinAddr: 0xD79C, symSize: 0x8 }
+  - { offset: 0xB4056, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart setInputStream:]', symObjAddr: 0x552C, symBinAddr: 0xD7A4, symSize: 0xC }
+  - { offset: 0xB4098, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart hasInitialBoundary]', symObjAddr: 0x5538, symBinAddr: 0xD7B0, symSize: 0x8 }
+  - { offset: 0xB40D0, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart setHasInitialBoundary:]', symObjAddr: 0x5540, symBinAddr: 0xD7B8, symSize: 0x8 }
+  - { offset: 0xB410C, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart hasFinalBoundary]', symObjAddr: 0x5548, symBinAddr: 0xD7C0, symSize: 0x8 }
+  - { offset: 0xB4144, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart setHasFinalBoundary:]', symObjAddr: 0x5550, symBinAddr: 0xD7C8, symSize: 0x8 }
+  - { offset: 0xB4180, size: 0x8, addend: 0x0, symName: '-[AFHTTPBodyPart .cxx_destruct]', symObjAddr: 0x5558, symBinAddr: 0xD7D0, symSize: 0x48 }
+  - { offset: 0xB41B4, size: 0x8, addend: 0x0, symName: '+[AFJSONRequestSerializer serializer]', symObjAddr: 0x55A0, symBinAddr: 0xD818, symSize: 0x8 }
+  - { offset: 0xB41EA, size: 0x8, addend: 0x0, symName: '+[AFJSONRequestSerializer serializerWithWritingOptions:]', symObjAddr: 0x55A8, symBinAddr: 0xD820, symSize: 0x30 }
+  - { offset: 0xB4244, size: 0x8, addend: 0x0, symName: '-[AFJSONRequestSerializer requestBySerializingRequest:withParameters:error:]', symObjAddr: 0x55D8, symBinAddr: 0xD850, symSize: 0x334 }
+  - { offset: 0xB42F8, size: 0x8, addend: 0x0, symName: '___76-[AFJSONRequestSerializer requestBySerializingRequest:withParameters:error:]_block_invoke', symObjAddr: 0x590C, symBinAddr: 0xDB84, symSize: 0x7C }
+  - { offset: 0xB4376, size: 0x8, addend: 0x0, symName: '-[AFJSONRequestSerializer initWithCoder:]', symObjAddr: 0x5988, symBinAddr: 0xDC00, symSize: 0xE0 }
+  - { offset: 0xB43CD, size: 0x8, addend: 0x0, symName: '-[AFJSONRequestSerializer encodeWithCoder:]', symObjAddr: 0x5A68, symBinAddr: 0xDCE0, symSize: 0xC4 }
+  - { offset: 0xB4420, size: 0x8, addend: 0x0, symName: '-[AFJSONRequestSerializer copyWithZone:]', symObjAddr: 0x5B2C, symBinAddr: 0xDDA4, symSize: 0x5C }
+  - { offset: 0xB447A, size: 0x8, addend: 0x0, symName: '-[AFJSONRequestSerializer writingOptions]', symObjAddr: 0x5B88, symBinAddr: 0xDE00, symSize: 0x10 }
+  - { offset: 0xB44B2, size: 0x8, addend: 0x0, symName: '-[AFJSONRequestSerializer setWritingOptions:]', symObjAddr: 0x5B98, symBinAddr: 0xDE10, symSize: 0x10 }
+  - { offset: 0xB44F0, size: 0x8, addend: 0x0, symName: '+[AFPropertyListRequestSerializer serializer]', symObjAddr: 0x5BA8, symBinAddr: 0xDE20, symSize: 0xC }
+  - { offset: 0xB4526, size: 0x8, addend: 0x0, symName: '+[AFPropertyListRequestSerializer serializerWithFormat:writeOptions:]', symObjAddr: 0x5BB4, symBinAddr: 0xDE2C, symSize: 0x48 }
+  - { offset: 0xB4591, size: 0x8, addend: 0x0, symName: '-[AFPropertyListRequestSerializer requestBySerializingRequest:withParameters:error:]', symObjAddr: 0x5BFC, symBinAddr: 0xDE74, symSize: 0x244 }
+  - { offset: 0xB462D, size: 0x8, addend: 0x0, symName: '___84-[AFPropertyListRequestSerializer requestBySerializingRequest:withParameters:error:]_block_invoke', symObjAddr: 0x5E40, symBinAddr: 0xE0B8, symSize: 0x7C }
+  - { offset: 0xB46AB, size: 0x8, addend: 0x0, symName: '-[AFPropertyListRequestSerializer initWithCoder:]', symObjAddr: 0x5EBC, symBinAddr: 0xE134, symSize: 0x148 }
+  - { offset: 0xB4710, size: 0x8, addend: 0x0, symName: '-[AFPropertyListRequestSerializer encodeWithCoder:]', symObjAddr: 0x6004, symBinAddr: 0xE27C, symSize: 0x128 }
+  - { offset: 0xB4771, size: 0x8, addend: 0x0, symName: '-[AFPropertyListRequestSerializer copyWithZone:]', symObjAddr: 0x612C, symBinAddr: 0xE3A4, symSize: 0x70 }
+  - { offset: 0xB47CB, size: 0x8, addend: 0x0, symName: '-[AFPropertyListRequestSerializer format]', symObjAddr: 0x619C, symBinAddr: 0xE414, symSize: 0x10 }
+  - { offset: 0xB4803, size: 0x8, addend: 0x0, symName: '-[AFPropertyListRequestSerializer setFormat:]', symObjAddr: 0x61AC, symBinAddr: 0xE424, symSize: 0x10 }
+  - { offset: 0xB4841, size: 0x8, addend: 0x0, symName: '-[AFPropertyListRequestSerializer writeOptions]', symObjAddr: 0x61BC, symBinAddr: 0xE434, symSize: 0x10 }
+  - { offset: 0xB4879, size: 0x8, addend: 0x0, symName: '-[AFPropertyListRequestSerializer setWriteOptions:]', symObjAddr: 0x61CC, symBinAddr: 0xE444, symSize: 0x10 }
+  - { offset: 0xB48DE, size: 0x8, addend: 0x0, symName: _AFHTTPRequestSerializerObservedKeyPaths.cold.1, symObjAddr: 0x6370, symBinAddr: 0x19428, symSize: 0x14 }
+  - { offset: 0xB48FA, size: 0x8, addend: 0x0, symName: _AFHTTPRequestSerializerObservedKeyPaths.cold.1, symObjAddr: 0x6370, symBinAddr: 0x19428, symSize: 0x14 }
+  - { offset: 0xB490C, size: 0x8, addend: 0x0, symName: ___AFHTTPRequestSerializerObservedKeyPaths_block_invoke, symObjAddr: 0x620C, symBinAddr: 0xE484, symSize: 0x164 }
+  - { offset: 0xB5307, size: 0x8, addend: 0x0, symName: _AFJSONObjectByRemovingKeysWithNullValues, symObjAddr: 0x0, symBinAddr: 0xE5E8, symSize: 0x3D4 }
+  - { offset: 0xB5321, size: 0x8, addend: 0x0, symName: _AFURLResponseSerializationErrorDomain, symObjAddr: 0x2E30, symBinAddr: 0x2C8D0, symSize: 0x0 }
+  - { offset: 0xB5341, size: 0x8, addend: 0x0, symName: _AFNetworkingOperationFailingURLResponseErrorKey, symObjAddr: 0x2E38, symBinAddr: 0x2C8D8, symSize: 0x0 }
+  - { offset: 0xB5357, size: 0x8, addend: 0x0, symName: _AFNetworkingOperationFailingURLResponseDataErrorKey, symObjAddr: 0x2E40, symBinAddr: 0x2C8E0, symSize: 0x0 }
+  - { offset: 0xB537C, size: 0x8, addend: 0x0, symName: _imageLock, symObjAddr: 0xEE70, symBinAddr: 0x360D0, symSize: 0x0 }
+  - { offset: 0xB538B, size: 0x8, addend: 0x0, symName: '+[UIImage(AFNetworkingSafeImageLoading) af_safeImageWithData:]', symObjAddr: 0x1B88, symBinAddr: 0x10170, symSize: 0x80 }
+  - { offset: 0xB53B7, size: 0x8, addend: 0x0, symName: '_af_safeImageWithData:.onceToken', symObjAddr: 0xEE78, symBinAddr: 0x360D8, symSize: 0x0 }
+  - { offset: 0xB55A4, size: 0x8, addend: 0x0, symName: _AFJSONObjectByRemovingKeysWithNullValues, symObjAddr: 0x0, symBinAddr: 0xE5E8, symSize: 0x3D4 }
+  - { offset: 0xB5694, size: 0x8, addend: 0x0, symName: '+[AFHTTPResponseSerializer serializer]', symObjAddr: 0x3D4, symBinAddr: 0xE9BC, symSize: 0x14 }
+  - { offset: 0xB56CB, size: 0x8, addend: 0x0, symName: '-[AFHTTPResponseSerializer init]', symObjAddr: 0x3E8, symBinAddr: 0xE9D0, symSize: 0x98 }
+  - { offset: 0xB5702, size: 0x8, addend: 0x0, symName: '-[AFHTTPResponseSerializer validateResponse:data:error:]', symObjAddr: 0x480, symBinAddr: 0xEA68, symSize: 0x58C }
+  - { offset: 0xB57F2, size: 0x8, addend: 0x0, symName: _AFErrorWithUnderlyingError, symObjAddr: 0xA0C, symBinAddr: 0xEFF4, symSize: 0x140 }
+  - { offset: 0xB583D, size: 0x8, addend: 0x0, symName: '-[AFHTTPResponseSerializer responseObjectForResponse:data:error:]', symObjAddr: 0xB4C, symBinAddr: 0xF134, symSize: 0x50 }
+  - { offset: 0xB58A4, size: 0x8, addend: 0x0, symName: '+[AFHTTPResponseSerializer supportsSecureCoding]', symObjAddr: 0xB9C, symBinAddr: 0xF184, symSize: 0x8 }
+  - { offset: 0xB58D7, size: 0x8, addend: 0x0, symName: '-[AFHTTPResponseSerializer initWithCoder:]', symObjAddr: 0xBA4, symBinAddr: 0xF18C, symSize: 0x11C }
+  - { offset: 0xB5960, size: 0x8, addend: 0x0, symName: '-[AFHTTPResponseSerializer encodeWithCoder:]', symObjAddr: 0xCC0, symBinAddr: 0xF2A8, symSize: 0xCC }
+  - { offset: 0xB59BF, size: 0x8, addend: 0x0, symName: '-[AFHTTPResponseSerializer copyWithZone:]', symObjAddr: 0xD8C, symBinAddr: 0xF374, symSize: 0xC0 }
+  - { offset: 0xB5A16, size: 0x8, addend: 0x0, symName: '-[AFHTTPResponseSerializer acceptableStatusCodes]', symObjAddr: 0xE4C, symBinAddr: 0xF434, symSize: 0x8 }
+  - { offset: 0xB5A4D, size: 0x8, addend: 0x0, symName: '-[AFHTTPResponseSerializer setAcceptableStatusCodes:]', symObjAddr: 0xE54, symBinAddr: 0xF43C, symSize: 0x8 }
+  - { offset: 0xB5A8C, size: 0x8, addend: 0x0, symName: '-[AFHTTPResponseSerializer acceptableContentTypes]', symObjAddr: 0xE5C, symBinAddr: 0xF444, symSize: 0x8 }
+  - { offset: 0xB5AC3, size: 0x8, addend: 0x0, symName: '-[AFHTTPResponseSerializer setAcceptableContentTypes:]', symObjAddr: 0xE64, symBinAddr: 0xF44C, symSize: 0x8 }
+  - { offset: 0xB5B02, size: 0x8, addend: 0x0, symName: '-[AFHTTPResponseSerializer .cxx_destruct]', symObjAddr: 0xE6C, symBinAddr: 0xF454, symSize: 0x30 }
+  - { offset: 0xB5B35, size: 0x8, addend: 0x0, symName: '+[AFJSONResponseSerializer serializer]', symObjAddr: 0xE9C, symBinAddr: 0xF484, symSize: 0x8 }
+  - { offset: 0xB5B6A, size: 0x8, addend: 0x0, symName: '+[AFJSONResponseSerializer serializerWithReadingOptions:]', symObjAddr: 0xEA4, symBinAddr: 0xF48C, symSize: 0x30 }
+  - { offset: 0xB5BC1, size: 0x8, addend: 0x0, symName: '-[AFJSONResponseSerializer init]', symObjAddr: 0xED4, symBinAddr: 0xF4BC, symSize: 0xA4 }
+  - { offset: 0xB5BF8, size: 0x8, addend: 0x0, symName: '-[AFJSONResponseSerializer responseObjectForResponse:data:error:]', symObjAddr: 0xF78, symBinAddr: 0xF560, symSize: 0x190 }
+  - { offset: 0xB5CC9, size: 0x8, addend: 0x0, symName: _AFErrorOrUnderlyingErrorHasCodeInDomain, symObjAddr: 0x1108, symBinAddr: 0xF6F0, symSize: 0x10C }
+  - { offset: 0xB5D21, size: 0x8, addend: 0x0, symName: '+[AFJSONResponseSerializer supportsSecureCoding]', symObjAddr: 0x1214, symBinAddr: 0xF7FC, symSize: 0x8 }
+  - { offset: 0xB5D55, size: 0x8, addend: 0x0, symName: '-[AFJSONResponseSerializer initWithCoder:]', symObjAddr: 0x121C, symBinAddr: 0xF804, symSize: 0x148 }
+  - { offset: 0xB5DBA, size: 0x8, addend: 0x0, symName: '-[AFJSONResponseSerializer encodeWithCoder:]', symObjAddr: 0x1364, symBinAddr: 0xF94C, symSize: 0x128 }
+  - { offset: 0xB5E1B, size: 0x8, addend: 0x0, symName: '-[AFJSONResponseSerializer copyWithZone:]', symObjAddr: 0x148C, symBinAddr: 0xFA74, symSize: 0x70 }
+  - { offset: 0xB5E75, size: 0x8, addend: 0x0, symName: '-[AFJSONResponseSerializer readingOptions]', symObjAddr: 0x14FC, symBinAddr: 0xFAE4, symSize: 0x10 }
+  - { offset: 0xB5EAC, size: 0x8, addend: 0x0, symName: '-[AFJSONResponseSerializer setReadingOptions:]', symObjAddr: 0x150C, symBinAddr: 0xFAF4, symSize: 0x10 }
+  - { offset: 0xB5EE9, size: 0x8, addend: 0x0, symName: '-[AFJSONResponseSerializer removesKeysWithNullValues]', symObjAddr: 0x151C, symBinAddr: 0xFB04, symSize: 0x10 }
+  - { offset: 0xB5F20, size: 0x8, addend: 0x0, symName: '-[AFJSONResponseSerializer setRemovesKeysWithNullValues:]', symObjAddr: 0x152C, symBinAddr: 0xFB14, symSize: 0x10 }
+  - { offset: 0xB5F5B, size: 0x8, addend: 0x0, symName: '+[AFXMLParserResponseSerializer serializer]', symObjAddr: 0x153C, symBinAddr: 0xFB24, symSize: 0x14 }
+  - { offset: 0xB5FA4, size: 0x8, addend: 0x0, symName: '-[AFXMLParserResponseSerializer init]', symObjAddr: 0x1550, symBinAddr: 0xFB38, symSize: 0x94 }
+  - { offset: 0xB5FDC, size: 0x8, addend: 0x0, symName: '-[AFXMLParserResponseSerializer responseObjectForResponse:data:error:]', symObjAddr: 0x15E4, symBinAddr: 0xFBCC, symSize: 0x8C }
+  - { offset: 0xB6055, size: 0x8, addend: 0x0, symName: '+[AFPropertyListResponseSerializer serializer]', symObjAddr: 0x1670, symBinAddr: 0xFC58, symSize: 0xC }
+  - { offset: 0xB608B, size: 0x8, addend: 0x0, symName: '+[AFPropertyListResponseSerializer serializerWithFormat:readOptions:]', symObjAddr: 0x167C, symBinAddr: 0xFC64, symSize: 0x48 }
+  - { offset: 0xB60F6, size: 0x8, addend: 0x0, symName: '-[AFPropertyListResponseSerializer init]', symObjAddr: 0x16C4, symBinAddr: 0xFCAC, symSize: 0x8C }
+  - { offset: 0xB612E, size: 0x8, addend: 0x0, symName: '-[AFPropertyListResponseSerializer responseObjectForResponse:data:error:]', symObjAddr: 0x1750, symBinAddr: 0xFD38, symSize: 0x110 }
+  - { offset: 0xB61DF, size: 0x8, addend: 0x0, symName: '+[AFPropertyListResponseSerializer supportsSecureCoding]', symObjAddr: 0x1860, symBinAddr: 0xFE48, symSize: 0x8 }
+  - { offset: 0xB6213, size: 0x8, addend: 0x0, symName: '-[AFPropertyListResponseSerializer initWithCoder:]', symObjAddr: 0x1868, symBinAddr: 0xFE50, symSize: 0x148 }
+  - { offset: 0xB6278, size: 0x8, addend: 0x0, symName: '-[AFPropertyListResponseSerializer encodeWithCoder:]', symObjAddr: 0x19B0, symBinAddr: 0xFF98, symSize: 0x128 }
+  - { offset: 0xB62D9, size: 0x8, addend: 0x0, symName: '-[AFPropertyListResponseSerializer copyWithZone:]', symObjAddr: 0x1AD8, symBinAddr: 0x100C0, symSize: 0x70 }
+  - { offset: 0xB6333, size: 0x8, addend: 0x0, symName: '-[AFPropertyListResponseSerializer format]', symObjAddr: 0x1B48, symBinAddr: 0x10130, symSize: 0x10 }
+  - { offset: 0xB636A, size: 0x8, addend: 0x0, symName: '-[AFPropertyListResponseSerializer setFormat:]', symObjAddr: 0x1B58, symBinAddr: 0x10140, symSize: 0x10 }
+  - { offset: 0xB63A7, size: 0x8, addend: 0x0, symName: '-[AFPropertyListResponseSerializer readOptions]', symObjAddr: 0x1B68, symBinAddr: 0x10150, symSize: 0x10 }
+  - { offset: 0xB63DE, size: 0x8, addend: 0x0, symName: '-[AFPropertyListResponseSerializer setReadOptions:]', symObjAddr: 0x1B78, symBinAddr: 0x10160, symSize: 0x10 }
+  - { offset: 0xB644F, size: 0x8, addend: 0x0, symName: '+[UIImage(AFNetworkingSafeImageLoading) af_safeImageWithData:].cold.1', symObjAddr: 0x2978, symBinAddr: 0x1943C, symSize: 0x14 }
+  - { offset: 0xB646B, size: 0x8, addend: 0x0, symName: '+[UIImage(AFNetworkingSafeImageLoading) af_safeImageWithData:].cold.1', symObjAddr: 0x2978, symBinAddr: 0x1943C, symSize: 0x14 }
+  - { offset: 0xB647E, size: 0x8, addend: 0x0, symName: '___62+[UIImage(AFNetworkingSafeImageLoading) af_safeImageWithData:]_block_invoke', symObjAddr: 0x1C08, symBinAddr: 0x101F0, symSize: 0x2C }
+  - { offset: 0xB64A7, size: 0x8, addend: 0x0, symName: '-[AFImageResponseSerializer init]', symObjAddr: 0x1C34, symBinAddr: 0x1021C, symSize: 0x11C }
+  - { offset: 0xB65FC, size: 0x8, addend: 0x0, symName: '-[AFImageResponseSerializer responseObjectForResponse:data:error:]', symObjAddr: 0x1D50, symBinAddr: 0x10338, symSize: 0x3A4 }
+  - { offset: 0xB69D3, size: 0x8, addend: 0x0, symName: _AFImageWithDataAtScale, symObjAddr: 0x20F4, symBinAddr: 0x106DC, symSize: 0xB4 }
+  - { offset: 0xB6B69, size: 0x8, addend: 0x0, symName: '+[AFImageResponseSerializer supportsSecureCoding]', symObjAddr: 0x21A8, symBinAddr: 0x10790, symSize: 0x8 }
+  - { offset: 0xB6B9D, size: 0x8, addend: 0x0, symName: '-[AFImageResponseSerializer initWithCoder:]', symObjAddr: 0x21B0, symBinAddr: 0x10798, symSize: 0x118 }
+  - { offset: 0xB6C13, size: 0x8, addend: 0x0, symName: '-[AFImageResponseSerializer encodeWithCoder:]', symObjAddr: 0x22C8, symBinAddr: 0x108B0, symSize: 0xFC }
+  - { offset: 0xB6C74, size: 0x8, addend: 0x0, symName: '-[AFImageResponseSerializer copyWithZone:]', symObjAddr: 0x23C4, symBinAddr: 0x109AC, symSize: 0x6C }
+  - { offset: 0xB6CCE, size: 0x8, addend: 0x0, symName: '-[AFImageResponseSerializer imageScale]', symObjAddr: 0x2430, symBinAddr: 0x10A18, symSize: 0x10 }
+  - { offset: 0xB6D03, size: 0x8, addend: 0x0, symName: '-[AFImageResponseSerializer setImageScale:]', symObjAddr: 0x2440, symBinAddr: 0x10A28, symSize: 0x10 }
+  - { offset: 0xB6D41, size: 0x8, addend: 0x0, symName: '-[AFImageResponseSerializer automaticallyInflatesResponseImage]', symObjAddr: 0x2450, symBinAddr: 0x10A38, symSize: 0x10 }
+  - { offset: 0xB6D78, size: 0x8, addend: 0x0, symName: '-[AFImageResponseSerializer setAutomaticallyInflatesResponseImage:]', symObjAddr: 0x2460, symBinAddr: 0x10A48, symSize: 0x10 }
+  - { offset: 0xB6DB3, size: 0x8, addend: 0x0, symName: '+[AFCompoundResponseSerializer compoundSerializerWithResponseSerializers:]', symObjAddr: 0x2470, symBinAddr: 0x10A58, symSize: 0x48 }
+  - { offset: 0xB6E0D, size: 0x8, addend: 0x0, symName: '-[AFCompoundResponseSerializer responseObjectForResponse:data:error:]', symObjAddr: 0x24B8, symBinAddr: 0x10AA0, symSize: 0x1FC }
+  - { offset: 0xB6ECF, size: 0x8, addend: 0x0, symName: '+[AFCompoundResponseSerializer supportsSecureCoding]', symObjAddr: 0x26B4, symBinAddr: 0x10C9C, symSize: 0x8 }
+  - { offset: 0xB6F03, size: 0x8, addend: 0x0, symName: '-[AFCompoundResponseSerializer initWithCoder:]', symObjAddr: 0x26BC, symBinAddr: 0x10CA4, symSize: 0x16C }
+  - { offset: 0xB6F6B, size: 0x8, addend: 0x0, symName: '-[AFCompoundResponseSerializer encodeWithCoder:]', symObjAddr: 0x2828, symBinAddr: 0x10E10, symSize: 0xB0 }
+  - { offset: 0xB6FBE, size: 0x8, addend: 0x0, symName: '-[AFCompoundResponseSerializer copyWithZone:]', symObjAddr: 0x28D8, symBinAddr: 0x10EC0, symSize: 0x70 }
+  - { offset: 0xB7018, size: 0x8, addend: 0x0, symName: '-[AFCompoundResponseSerializer responseSerializers]', symObjAddr: 0x2948, symBinAddr: 0x10F30, symSize: 0x10 }
+  - { offset: 0xB7050, size: 0x8, addend: 0x0, symName: '-[AFCompoundResponseSerializer setResponseSerializers:]', symObjAddr: 0x2958, symBinAddr: 0x10F40, symSize: 0xC }
+  - { offset: 0xB7090, size: 0x8, addend: 0x0, symName: '-[AFCompoundResponseSerializer .cxx_destruct]', symObjAddr: 0x2964, symBinAddr: 0x10F4C, symSize: 0x14 }
+  - { offset: 0xB7230, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate initWithTask:]', symObjAddr: 0x0, symBinAddr: 0x10F60, symSize: 0x3CC }
+  - { offset: 0xB724A, size: 0x8, addend: 0x0, symName: _AFNetworkingTaskDidResumeNotification, symObjAddr: 0x5DE0, symBinAddr: 0x2C908, symSize: 0x0 }
+  - { offset: 0xB726A, size: 0x8, addend: 0x0, symName: _AFNetworkingTaskDidCompleteNotification, symObjAddr: 0x5DE8, symBinAddr: 0x2C910, symSize: 0x0 }
+  - { offset: 0xB7280, size: 0x8, addend: 0x0, symName: _AFNetworkingTaskDidSuspendNotification, symObjAddr: 0x5DF0, symBinAddr: 0x2C918, symSize: 0x0 }
+  - { offset: 0xB7296, size: 0x8, addend: 0x0, symName: _AFURLSessionDidInvalidateNotification, symObjAddr: 0x5DF8, symBinAddr: 0x2C920, symSize: 0x0 }
+  - { offset: 0xB72AC, size: 0x8, addend: 0x0, symName: _AFURLSessionDownloadTaskDidMoveFileSuccessfullyNotification, symObjAddr: 0x5E00, symBinAddr: 0x2C928, symSize: 0x0 }
+  - { offset: 0xB72C2, size: 0x8, addend: 0x0, symName: _AFURLSessionDownloadTaskDidFailToMoveFileNotification, symObjAddr: 0x5E08, symBinAddr: 0x2C930, symSize: 0x0 }
+  - { offset: 0xB72D8, size: 0x8, addend: 0x0, symName: _AFNetworkingTaskDidCompleteSerializedResponseKey, symObjAddr: 0x5E10, symBinAddr: 0x2C938, symSize: 0x0 }
+  - { offset: 0xB72EE, size: 0x8, addend: 0x0, symName: _AFNetworkingTaskDidCompleteResponseSerializerKey, symObjAddr: 0x5E18, symBinAddr: 0x2C940, symSize: 0x0 }
+  - { offset: 0xB7304, size: 0x8, addend: 0x0, symName: _AFNetworkingTaskDidCompleteResponseDataKey, symObjAddr: 0x5E20, symBinAddr: 0x2C948, symSize: 0x0 }
+  - { offset: 0xB731A, size: 0x8, addend: 0x0, symName: _AFNetworkingTaskDidCompleteErrorKey, symObjAddr: 0x5E28, symBinAddr: 0x2C950, symSize: 0x0 }
+  - { offset: 0xB7330, size: 0x8, addend: 0x0, symName: _AFNetworkingTaskDidCompleteAssetPathKey, symObjAddr: 0x5E30, symBinAddr: 0x2C958, symSize: 0x0 }
+  - { offset: 0xB7346, size: 0x8, addend: 0x0, symName: _AFNetworkingTaskDidCompleteSessionTaskMetrics, symObjAddr: 0x5E38, symBinAddr: 0x2C960, symSize: 0x0 }
+  - { offset: 0xB735C, size: 0x8, addend: 0x0, symName: _AuthenticationChallengeErrorKey, symObjAddr: 0x5E70, symBinAddr: 0x2C998, symSize: 0x0 }
+  - { offset: 0xB7371, size: 0x8, addend: 0x0, symName: _url_session_manager_completion_group, symObjAddr: 0x5378, symBinAddr: 0x16198, symSize: 0x30 }
+  - { offset: 0xB7397, size: 0x8, addend: 0x0, symName: _url_session_manager_completion_group.af_url_session_manager_completion_group, symObjAddr: 0x24600, symBinAddr: 0x360E0, symSize: 0x0 }
+  - { offset: 0xB73AD, size: 0x8, addend: 0x0, symName: _url_session_manager_completion_group.onceToken, symObjAddr: 0x24608, symBinAddr: 0x360E8, symSize: 0x0 }
+  - { offset: 0xB8104, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate initWithTask:]', symObjAddr: 0x0, symBinAddr: 0x10F60, symSize: 0x3CC }
+  - { offset: 0xB81AE, size: 0x8, addend: 0x0, symName: '___48-[AFURLSessionManagerTaskDelegate initWithTask:]_block_invoke', symObjAddr: 0x3CC, symBinAddr: 0x1132C, symSize: 0x2C }
+  - { offset: 0xB81E9, size: 0x8, addend: 0x0, symName: '___48-[AFURLSessionManagerTaskDelegate initWithTask:]_block_invoke.28', symObjAddr: 0x40C, symBinAddr: 0x11358, symSize: 0x2C }
+  - { offset: 0xB8224, size: 0x8, addend: 0x0, symName: '___48-[AFURLSessionManagerTaskDelegate initWithTask:]_block_invoke_2', symObjAddr: 0x438, symBinAddr: 0x11384, symSize: 0x2C }
+  - { offset: 0xB825F, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate dealloc]', symObjAddr: 0x464, symBinAddr: 0x113B0, symSize: 0xDC }
+  - { offset: 0xB82BE, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate observeValueForKeyPath:ofObject:change:context:]', symObjAddr: 0x540, symBinAddr: 0x1148C, symSize: 0x104 }
+  - { offset: 0xB8381, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:]', symObjAddr: 0x644, symBinAddr: 0x11590, symSize: 0x468 }
+  - { offset: 0xB8510, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:].cold.1', symObjAddr: 0x5400, symBinAddr: 0x19450, symSize: 0x24 }
+  - { offset: 0xB8554, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0xAAC, symBinAddr: 0x119F8, symSize: 0x10 }
+  - { offset: 0xB8579, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0xABC, symBinAddr: 0x11A08, symSize: 0x8 }
+  - { offset: 0xB8598, size: 0x8, addend: 0x0, symName: '___72-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:]_block_invoke', symObjAddr: 0xAC4, symBinAddr: 0x11A10, symSize: 0x104 }
+  - { offset: 0xB8648, size: 0x8, addend: 0x0, symName: '___72-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:]_block_invoke_2', symObjAddr: 0xBC8, symBinAddr: 0x11B14, symSize: 0x48 }
+  - { offset: 0xB8693, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64r, symObjAddr: 0xC60, symBinAddr: 0x11B5C, symSize: 0x4C }
+  - { offset: 0xB86BC, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64r, symObjAddr: 0xCAC, symBinAddr: 0x11BA8, symSize: 0x44 }
+  - { offset: 0xB86DB, size: 0x8, addend: 0x0, symName: '___72-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:]_block_invoke.35', symObjAddr: 0xCF0, symBinAddr: 0x11BEC, symSize: 0x244 }
+  - { offset: 0xB87D0, size: 0x8, addend: 0x0, symName: '___72-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:]_block_invoke_2.36', symObjAddr: 0xF34, symBinAddr: 0x11E30, symSize: 0x104 }
+  - { offset: 0xB8880, size: 0x8, addend: 0x0, symName: '___72-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:]_block_invoke_3', symObjAddr: 0x1038, symBinAddr: 0x11F34, symSize: 0x48 }
+  - { offset: 0xB88CB, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64s72r, symObjAddr: 0x1080, symBinAddr: 0x11F7C, symSize: 0x54 }
+  - { offset: 0xB88F4, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate URLSession:task:didFinishCollectingMetrics:]', symObjAddr: 0x1120, symBinAddr: 0x11FD0, symSize: 0x8 }
+  - { offset: 0xB894D, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate URLSession:dataTask:didReceiveData:]', symObjAddr: 0x1128, symBinAddr: 0x11FD8, symSize: 0xD4 }
+  - { offset: 0xB89B0, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate URLSession:task:didSendBodyData:totalBytesSent:totalBytesExpectedToSend:]', symObjAddr: 0x11FC, symBinAddr: 0x120AC, symSize: 0x90 }
+  - { offset: 0xB8A29, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate URLSession:downloadTask:didWriteData:totalBytesWritten:totalBytesExpectedToWrite:]', symObjAddr: 0x128C, symBinAddr: 0x1213C, symSize: 0x6C }
+  - { offset: 0xB8AA6, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate URLSession:downloadTask:didResumeAtOffset:expectedTotalBytes:]', symObjAddr: 0x12F8, symBinAddr: 0x121A8, symSize: 0x6C }
+  - { offset: 0xB8B16, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate URLSession:downloadTask:didFinishDownloadingToURL:]', symObjAddr: 0x1364, symBinAddr: 0x12214, symSize: 0x1F4 }
+  - { offset: 0xB8BBF, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate manager]', symObjAddr: 0x1558, symBinAddr: 0x12408, symSize: 0x18 }
+  - { offset: 0xB8BF6, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate setManager:]', symObjAddr: 0x1570, symBinAddr: 0x12420, symSize: 0xC }
+  - { offset: 0xB8C37, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate mutableData]', symObjAddr: 0x157C, symBinAddr: 0x1242C, symSize: 0x8 }
+  - { offset: 0xB8C6E, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate setMutableData:]', symObjAddr: 0x1584, symBinAddr: 0x12434, symSize: 0xC }
+  - { offset: 0xB8CAF, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate uploadProgress]', symObjAddr: 0x1590, symBinAddr: 0x12440, symSize: 0x8 }
+  - { offset: 0xB8CE6, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate setUploadProgress:]', symObjAddr: 0x1598, symBinAddr: 0x12448, symSize: 0xC }
+  - { offset: 0xB8D27, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate downloadProgress]', symObjAddr: 0x15A4, symBinAddr: 0x12454, symSize: 0x8 }
+  - { offset: 0xB8D5E, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate setDownloadProgress:]', symObjAddr: 0x15AC, symBinAddr: 0x1245C, symSize: 0xC }
+  - { offset: 0xB8D9F, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate downloadFileURL]', symObjAddr: 0x15B8, symBinAddr: 0x12468, symSize: 0x8 }
+  - { offset: 0xB8DD6, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate setDownloadFileURL:]', symObjAddr: 0x15C0, symBinAddr: 0x12470, symSize: 0x8 }
+  - { offset: 0xB8E15, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate sessionTaskMetrics]', symObjAddr: 0x15C8, symBinAddr: 0x12478, symSize: 0x8 }
+  - { offset: 0xB8E4C, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate setSessionTaskMetrics:]', symObjAddr: 0x15D0, symBinAddr: 0x12480, symSize: 0xC }
+  - { offset: 0xB8E8D, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate downloadTaskDidFinishDownloading]', symObjAddr: 0x15DC, symBinAddr: 0x1248C, symSize: 0x8 }
+  - { offset: 0xB8EC4, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate setDownloadTaskDidFinishDownloading:]', symObjAddr: 0x15E4, symBinAddr: 0x12494, symSize: 0x8 }
+  - { offset: 0xB8F03, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate uploadProgressBlock]', symObjAddr: 0x15EC, symBinAddr: 0x1249C, symSize: 0x8 }
+  - { offset: 0xB8F3A, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate setUploadProgressBlock:]', symObjAddr: 0x15F4, symBinAddr: 0x124A4, symSize: 0x8 }
+  - { offset: 0xB8F79, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate downloadProgressBlock]', symObjAddr: 0x15FC, symBinAddr: 0x124AC, symSize: 0x8 }
+  - { offset: 0xB8FB0, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate setDownloadProgressBlock:]', symObjAddr: 0x1604, symBinAddr: 0x124B4, symSize: 0x8 }
+  - { offset: 0xB8FEF, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate completionHandler]', symObjAddr: 0x160C, symBinAddr: 0x124BC, symSize: 0x8 }
+  - { offset: 0xB9026, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate setCompletionHandler:]', symObjAddr: 0x1614, symBinAddr: 0x124C4, symSize: 0x8 }
+  - { offset: 0xB9065, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManagerTaskDelegate .cxx_destruct]', symObjAddr: 0x161C, symBinAddr: 0x124CC, symSize: 0x8C }
+  - { offset: 0xB9098, size: 0x8, addend: 0x0, symName: '+[_AFURLSessionTaskSwizzling load]', symObjAddr: 0x16A8, symBinAddr: 0x12558, symSize: 0x16C }
+  - { offset: 0xB92D1, size: 0x8, addend: 0x0, symName: '+[_AFURLSessionTaskSwizzling swizzleResumeAndSuspendMethodForClass:]', symObjAddr: 0x1814, symBinAddr: 0x126C4, symSize: 0x11C }
+  - { offset: 0xB95DC, size: 0x8, addend: 0x0, symName: '-[_AFURLSessionTaskSwizzling state]', symObjAddr: 0x1930, symBinAddr: 0x127E0, symSize: 0x8 }
+  - { offset: 0xB9610, size: 0x8, addend: 0x0, symName: '-[_AFURLSessionTaskSwizzling af_resume]', symObjAddr: 0x1938, symBinAddr: 0x127E8, symSize: 0x68 }
+  - { offset: 0xB9655, size: 0x8, addend: 0x0, symName: '-[_AFURLSessionTaskSwizzling af_suspend]', symObjAddr: 0x19A0, symBinAddr: 0x12850, symSize: 0x6C }
+  - { offset: 0xB969A, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager init]', symObjAddr: 0x1A0C, symBinAddr: 0x128BC, symSize: 0x8 }
+  - { offset: 0xB96D0, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager initWithSessionConfiguration:]', symObjAddr: 0x1A14, symBinAddr: 0x128C4, symSize: 0x248 }
+  - { offset: 0xB9719, size: 0x8, addend: 0x0, symName: '___52-[AFURLSessionManager initWithSessionConfiguration:]_block_invoke', symObjAddr: 0x1C5C, symBinAddr: 0x12B0C, symSize: 0x278 }
+  - { offset: 0xB97EE, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager dealloc]', symObjAddr: 0x1EE4, symBinAddr: 0x12D84, symSize: 0x68 }
+  - { offset: 0xB9822, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager session]', symObjAddr: 0x1F4C, symBinAddr: 0x12DEC, symSize: 0xC8 }
+  - { offset: 0xB985A, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager taskDescriptionForSessionTasks]', symObjAddr: 0x2014, symBinAddr: 0x12EB4, symSize: 0x34 }
+  - { offset: 0xB9892, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager taskDidResume:]', symObjAddr: 0x2048, symBinAddr: 0x12EE8, symSize: 0xF4 }
+  - { offset: 0xB98FE, size: 0x8, addend: 0x0, symName: '___37-[AFURLSessionManager taskDidResume:]_block_invoke', symObjAddr: 0x213C, symBinAddr: 0x12FDC, symSize: 0x48 }
+  - { offset: 0xB993C, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager taskDidSuspend:]', symObjAddr: 0x2184, symBinAddr: 0x13024, symSize: 0xF4 }
+  - { offset: 0xB99A8, size: 0x8, addend: 0x0, symName: '___38-[AFURLSessionManager taskDidSuspend:]_block_invoke', symObjAddr: 0x2278, symBinAddr: 0x13118, symSize: 0x48 }
+  - { offset: 0xB99E6, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager delegateForTask:]', symObjAddr: 0x22C0, symBinAddr: 0x13160, symSize: 0xEC }
+  - { offset: 0xB9A40, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDelegate:forTask:]', symObjAddr: 0x23AC, symBinAddr: 0x1324C, symSize: 0xFC }
+  - { offset: 0xB9A96, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager addDelegateForDataTask:uploadProgress:downloadProgress:completionHandler:]', symObjAddr: 0x24A8, symBinAddr: 0x13348, symSize: 0x10C }
+  - { offset: 0xB9B1F, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager addDelegateForUploadTask:progress:completionHandler:]', symObjAddr: 0x25B4, symBinAddr: 0x13454, symSize: 0xE8 }
+  - { offset: 0xB9B97, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager addDelegateForDownloadTask:progress:destination:completionHandler:]', symObjAddr: 0x269C, symBinAddr: 0x1353C, symSize: 0x164 }
+  - { offset: 0xB9C20, size: 0x8, addend: 0x0, symName: '___89-[AFURLSessionManager addDelegateForDownloadTask:progress:destination:completionHandler:]_block_invoke', symObjAddr: 0x2800, symBinAddr: 0x136A0, symSize: 0x7C }
+  - { offset: 0xB9CB3, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager removeDelegateForTask:]', symObjAddr: 0x288C, symBinAddr: 0x1371C, symSize: 0xE4 }
+  - { offset: 0xB9CF8, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager tasksForKeyPath:]', symObjAddr: 0x2970, symBinAddr: 0x13800, symSize: 0x154 }
+  - { offset: 0xB9DC3, size: 0x8, addend: 0x0, symName: '___39-[AFURLSessionManager tasksForKeyPath:]_block_invoke', symObjAddr: 0x2AC4, symBinAddr: 0x13954, symSize: 0x23C }
+  - { offset: 0xB9EAE, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager tasks]', symObjAddr: 0x2D70, symBinAddr: 0x13B90, symSize: 0x54 }
+  - { offset: 0xB9F01, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager dataTasks]', symObjAddr: 0x2DC4, symBinAddr: 0x13BE4, symSize: 0x54 }
+  - { offset: 0xB9F54, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager uploadTasks]', symObjAddr: 0x2E18, symBinAddr: 0x13C38, symSize: 0x54 }
+  - { offset: 0xB9FA7, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager downloadTasks]', symObjAddr: 0x2E6C, symBinAddr: 0x13C8C, symSize: 0x54 }
+  - { offset: 0xB9FFA, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager invalidateSessionCancelingTasks:resetSession:]', symObjAddr: 0x2EC0, symBinAddr: 0x13CE0, symSize: 0x70 }
+  - { offset: 0xBA050, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setResponseSerializer:]', symObjAddr: 0x2F30, symBinAddr: 0x13D50, symSize: 0xC }
+  - { offset: 0xBA095, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager addNotificationObserverForTask:]', symObjAddr: 0x2F3C, symBinAddr: 0x13D5C, symSize: 0xAC }
+  - { offset: 0xBA0DA, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager removeNotificationObserverForTask:]', symObjAddr: 0x2FE8, symBinAddr: 0x13E08, symSize: 0x9C }
+  - { offset: 0xBA11F, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager dataTaskWithRequest:uploadProgress:downloadProgress:completionHandler:]', symObjAddr: 0x3084, symBinAddr: 0x13EA4, symSize: 0xDC }
+  - { offset: 0xBA1AC, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager uploadTaskWithRequest:fromFile:progress:completionHandler:]', symObjAddr: 0x3160, symBinAddr: 0x13F80, symSize: 0xE0 }
+  - { offset: 0xBA239, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager uploadTaskWithRequest:fromData:progress:completionHandler:]', symObjAddr: 0x3240, symBinAddr: 0x14060, symSize: 0xDC }
+  - { offset: 0xBA2C6, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager uploadTaskWithStreamedRequest:progress:completionHandler:]', symObjAddr: 0x331C, symBinAddr: 0x1413C, symSize: 0xB8 }
+  - { offset: 0xBA342, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager downloadTaskWithRequest:progress:destination:completionHandler:]', symObjAddr: 0x33D4, symBinAddr: 0x141F4, symSize: 0xDC }
+  - { offset: 0xBA3CF, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager downloadTaskWithResumeData:progress:destination:completionHandler:]', symObjAddr: 0x34B0, symBinAddr: 0x142D0, symSize: 0xDC }
+  - { offset: 0xBA45C, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager uploadProgressForTask:]', symObjAddr: 0x358C, symBinAddr: 0x143AC, symSize: 0x44 }
+  - { offset: 0xBA4A5, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager downloadProgressForTask:]', symObjAddr: 0x35D0, symBinAddr: 0x143F0, symSize: 0x44 }
+  - { offset: 0xBA4EE, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setSessionDidBecomeInvalidBlock:]', symObjAddr: 0x3614, symBinAddr: 0x14434, symSize: 0x4 }
+  - { offset: 0xBA52F, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setSessionDidReceiveAuthenticationChallengeBlock:]', symObjAddr: 0x3618, symBinAddr: 0x14438, symSize: 0x4 }
+  - { offset: 0xBA570, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDidFinishEventsForBackgroundURLSessionBlock:]', symObjAddr: 0x361C, symBinAddr: 0x1443C, symSize: 0x4 }
+  - { offset: 0xBA5B1, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setTaskNeedNewBodyStreamBlock:]', symObjAddr: 0x3620, symBinAddr: 0x14440, symSize: 0x4 }
+  - { offset: 0xBA5F2, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setTaskWillPerformHTTPRedirectionBlock:]', symObjAddr: 0x3624, symBinAddr: 0x14444, symSize: 0x4 }
+  - { offset: 0xBA633, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setTaskDidSendBodyDataBlock:]', symObjAddr: 0x3628, symBinAddr: 0x14448, symSize: 0x4 }
+  - { offset: 0xBA674, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setTaskDidCompleteBlock:]', symObjAddr: 0x362C, symBinAddr: 0x1444C, symSize: 0x4 }
+  - { offset: 0xBA6B5, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setTaskDidFinishCollectingMetricsBlock:]', symObjAddr: 0x3630, symBinAddr: 0x14450, symSize: 0x4 }
+  - { offset: 0xBA6F6, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDataTaskDidReceiveResponseBlock:]', symObjAddr: 0x3634, symBinAddr: 0x14454, symSize: 0x4 }
+  - { offset: 0xBA737, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDataTaskDidBecomeDownloadTaskBlock:]', symObjAddr: 0x3638, symBinAddr: 0x14458, symSize: 0x4 }
+  - { offset: 0xBA778, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDataTaskDidReceiveDataBlock:]', symObjAddr: 0x363C, symBinAddr: 0x1445C, symSize: 0x4 }
+  - { offset: 0xBA7B9, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDataTaskWillCacheResponseBlock:]', symObjAddr: 0x3640, symBinAddr: 0x14460, symSize: 0x4 }
+  - { offset: 0xBA7FA, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDownloadTaskDidFinishDownloadingBlock:]', symObjAddr: 0x3644, symBinAddr: 0x14464, symSize: 0x4 }
+  - { offset: 0xBA83B, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDownloadTaskDidWriteDataBlock:]', symObjAddr: 0x3648, symBinAddr: 0x14468, symSize: 0x4 }
+  - { offset: 0xBA87C, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDownloadTaskDidResumeBlock:]', symObjAddr: 0x364C, symBinAddr: 0x1446C, symSize: 0x4 }
+  - { offset: 0xBA8BD, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager description]', symObjAddr: 0x3650, symBinAddr: 0x14470, symSize: 0xB8 }
+  - { offset: 0xBA916, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager respondsToSelector:]', symObjAddr: 0x3708, symBinAddr: 0x14528, symSize: 0xDC }
+  - { offset: 0xBA95F, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:didBecomeInvalidWithError:]', symObjAddr: 0x37E4, symBinAddr: 0x14604, symSize: 0xC4 }
+  - { offset: 0xBA9D0, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:didReceiveChallenge:completionHandler:]', symObjAddr: 0x38A8, symBinAddr: 0x146C8, symSize: 0xDC }
+  - { offset: 0xBAA9D, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:task:willPerformHTTPRedirection:newRequest:completionHandler:]', symObjAddr: 0x3984, symBinAddr: 0x147A4, symSize: 0x134 }
+  - { offset: 0xBAB7B, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:task:didReceiveChallenge:completionHandler:]', symObjAddr: 0x3AB8, symBinAddr: 0x148D8, symSize: 0x3FC }
+  - { offset: 0xBACF1, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager serverTrustErrorForServerTrust:url:]', symObjAddr: 0x3EB4, symBinAddr: 0x14CD4, symSize: 0x278 }
+  - { offset: 0xBAD9C, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:task:needNewBodyStream:]', symObjAddr: 0x412C, symBinAddr: 0x14F4C, symSize: 0x1A8 }
+  - { offset: 0xBAE4A, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:task:didSendBodyData:totalBytesSent:totalBytesExpectedToSend:]', symObjAddr: 0x42D4, symBinAddr: 0x150F4, symSize: 0x164 }
+  - { offset: 0xBAF45, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:task:didCompleteWithError:]', symObjAddr: 0x4438, symBinAddr: 0x15258, symSize: 0xFC }
+  - { offset: 0xBAFDF, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:task:didFinishCollectingMetrics:]', symObjAddr: 0x4534, symBinAddr: 0x15354, symSize: 0xF0 }
+  - { offset: 0xBB079, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:dataTask:didReceiveResponse:completionHandler:]', symObjAddr: 0x4624, symBinAddr: 0x15444, symSize: 0xF4 }
+  - { offset: 0xBB13F, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:dataTask:didBecomeDownloadTask:]', symObjAddr: 0x4718, symBinAddr: 0x15538, symSize: 0xF8 }
+  - { offset: 0xBB1D9, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:dataTask:didReceiveData:]', symObjAddr: 0x4810, symBinAddr: 0x15630, symSize: 0xE8 }
+  - { offset: 0xBB273, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:dataTask:willCacheResponse:completionHandler:]', symObjAddr: 0x48F8, symBinAddr: 0x15718, symSize: 0x118 }
+  - { offset: 0xBB339, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSessionDidFinishEventsForBackgroundURLSession:]', symObjAddr: 0x4A10, symBinAddr: 0x15830, symSize: 0xB0 }
+  - { offset: 0xBB394, size: 0x8, addend: 0x0, symName: '___72-[AFURLSessionManager URLSessionDidFinishEventsForBackgroundURLSession:]_block_invoke', symObjAddr: 0x4AC0, symBinAddr: 0x158E0, symSize: 0x40 }
+  - { offset: 0xBB3F3, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:downloadTask:didFinishDownloadingToURL:]', symObjAddr: 0x4B00, symBinAddr: 0x15920, symSize: 0x1EC }
+  - { offset: 0xBB4BD, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:downloadTask:didWriteData:totalBytesWritten:totalBytesExpectedToWrite:]', symObjAddr: 0x4CEC, symBinAddr: 0x15B0C, symSize: 0xFC }
+  - { offset: 0xBB587, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager URLSession:downloadTask:didResumeAtOffset:expectedTotalBytes:]', symObjAddr: 0x4DE8, symBinAddr: 0x15C08, symSize: 0xF0 }
+  - { offset: 0xBB639, size: 0x8, addend: 0x0, symName: '+[AFURLSessionManager supportsSecureCoding]', symObjAddr: 0x4ED8, symBinAddr: 0x15CF8, symSize: 0x8 }
+  - { offset: 0xBB66D, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager initWithCoder:]', symObjAddr: 0x4EE0, symBinAddr: 0x15D00, symSize: 0x98 }
+  - { offset: 0xBB6C7, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager encodeWithCoder:]', symObjAddr: 0x4F78, symBinAddr: 0x15D98, symSize: 0x7C }
+  - { offset: 0xBB70C, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager copyWithZone:]', symObjAddr: 0x4FF4, symBinAddr: 0x15E14, symSize: 0x80 }
+  - { offset: 0xBB755, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setSession:]', symObjAddr: 0x5074, symBinAddr: 0x15E94, symSize: 0xC }
+  - { offset: 0xBB797, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager operationQueue]', symObjAddr: 0x5080, symBinAddr: 0x15EA0, symSize: 0x8 }
+  - { offset: 0xBB7CE, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setOperationQueue:]', symObjAddr: 0x5088, symBinAddr: 0x15EA8, symSize: 0xC }
+  - { offset: 0xBB810, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager responseSerializer]', symObjAddr: 0x5094, symBinAddr: 0x15EB4, symSize: 0x8 }
+  - { offset: 0xBB847, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager securityPolicy]', symObjAddr: 0x509C, symBinAddr: 0x15EBC, symSize: 0x8 }
+  - { offset: 0xBB87E, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setSecurityPolicy:]', symObjAddr: 0x50A4, symBinAddr: 0x15EC4, symSize: 0xC }
+  - { offset: 0xBB8BF, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager reachabilityManager]', symObjAddr: 0x50B0, symBinAddr: 0x15ED0, symSize: 0x8 }
+  - { offset: 0xBB8F6, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setReachabilityManager:]', symObjAddr: 0x50B8, symBinAddr: 0x15ED8, symSize: 0xC }
+  - { offset: 0xBB937, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager completionQueue]', symObjAddr: 0x50C4, symBinAddr: 0x15EE4, symSize: 0x8 }
+  - { offset: 0xBB96E, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setCompletionQueue:]', symObjAddr: 0x50CC, symBinAddr: 0x15EEC, symSize: 0xC }
+  - { offset: 0xBB9AF, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager completionGroup]', symObjAddr: 0x50D8, symBinAddr: 0x15EF8, symSize: 0x8 }
+  - { offset: 0xBB9E6, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setCompletionGroup:]', symObjAddr: 0x50E0, symBinAddr: 0x15F00, symSize: 0xC }
+  - { offset: 0xBBA27, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager sessionConfiguration]', symObjAddr: 0x50EC, symBinAddr: 0x15F0C, symSize: 0x8 }
+  - { offset: 0xBBA5F, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setSessionConfiguration:]', symObjAddr: 0x50F4, symBinAddr: 0x15F14, symSize: 0xC }
+  - { offset: 0xBBAA1, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager mutableTaskDelegatesKeyedByTaskIdentifier]', symObjAddr: 0x5100, symBinAddr: 0x15F20, symSize: 0x8 }
+  - { offset: 0xBBAD9, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setMutableTaskDelegatesKeyedByTaskIdentifier:]', symObjAddr: 0x5108, symBinAddr: 0x15F28, symSize: 0xC }
+  - { offset: 0xBBB1B, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager lock]', symObjAddr: 0x5114, symBinAddr: 0x15F34, symSize: 0x8 }
+  - { offset: 0xBBB53, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setLock:]', symObjAddr: 0x511C, symBinAddr: 0x15F3C, symSize: 0xC }
+  - { offset: 0xBBB95, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager sessionDidBecomeInvalid]', symObjAddr: 0x5128, symBinAddr: 0x15F48, symSize: 0x8 }
+  - { offset: 0xBBBCD, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setSessionDidBecomeInvalid:]', symObjAddr: 0x5130, symBinAddr: 0x15F50, symSize: 0x8 }
+  - { offset: 0xBBC0D, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager sessionDidReceiveAuthenticationChallenge]', symObjAddr: 0x5138, symBinAddr: 0x15F58, symSize: 0x8 }
+  - { offset: 0xBBC45, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setSessionDidReceiveAuthenticationChallenge:]', symObjAddr: 0x5140, symBinAddr: 0x15F60, symSize: 0x8 }
+  - { offset: 0xBBC85, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager didFinishEventsForBackgroundURLSession]', symObjAddr: 0x5148, symBinAddr: 0x15F68, symSize: 0x8 }
+  - { offset: 0xBBCBD, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDidFinishEventsForBackgroundURLSession:]', symObjAddr: 0x5150, symBinAddr: 0x15F70, symSize: 0x8 }
+  - { offset: 0xBBCFD, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager taskWillPerformHTTPRedirection]', symObjAddr: 0x5158, symBinAddr: 0x15F78, symSize: 0x8 }
+  - { offset: 0xBBD35, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setTaskWillPerformHTTPRedirection:]', symObjAddr: 0x5160, symBinAddr: 0x15F80, symSize: 0x8 }
+  - { offset: 0xBBD75, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager authenticationChallengeHandler]', symObjAddr: 0x5168, symBinAddr: 0x15F88, symSize: 0x8 }
+  - { offset: 0xBBDAD, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setAuthenticationChallengeHandler:]', symObjAddr: 0x5170, symBinAddr: 0x15F90, symSize: 0x8 }
+  - { offset: 0xBBDF0, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager taskNeedNewBodyStream]', symObjAddr: 0x5178, symBinAddr: 0x15F98, symSize: 0x8 }
+  - { offset: 0xBBE28, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setTaskNeedNewBodyStream:]', symObjAddr: 0x5180, symBinAddr: 0x15FA0, symSize: 0x8 }
+  - { offset: 0xBBE68, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager taskDidSendBodyData]', symObjAddr: 0x5188, symBinAddr: 0x15FA8, symSize: 0x8 }
+  - { offset: 0xBBEA0, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setTaskDidSendBodyData:]', symObjAddr: 0x5190, symBinAddr: 0x15FB0, symSize: 0x8 }
+  - { offset: 0xBBEE0, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager taskDidComplete]', symObjAddr: 0x5198, symBinAddr: 0x15FB8, symSize: 0x8 }
+  - { offset: 0xBBF18, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setTaskDidComplete:]', symObjAddr: 0x51A0, symBinAddr: 0x15FC0, symSize: 0x8 }
+  - { offset: 0xBBF58, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager taskDidFinishCollectingMetrics]', symObjAddr: 0x51A8, symBinAddr: 0x15FC8, symSize: 0x8 }
+  - { offset: 0xBBF90, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setTaskDidFinishCollectingMetrics:]', symObjAddr: 0x51B0, symBinAddr: 0x15FD0, symSize: 0x8 }
+  - { offset: 0xBBFD0, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager dataTaskDidReceiveResponse]', symObjAddr: 0x51B8, symBinAddr: 0x15FD8, symSize: 0x8 }
+  - { offset: 0xBC008, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDataTaskDidReceiveResponse:]', symObjAddr: 0x51C0, symBinAddr: 0x15FE0, symSize: 0x8 }
+  - { offset: 0xBC048, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager dataTaskDidBecomeDownloadTask]', symObjAddr: 0x51C8, symBinAddr: 0x15FE8, symSize: 0x8 }
+  - { offset: 0xBC080, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDataTaskDidBecomeDownloadTask:]', symObjAddr: 0x51D0, symBinAddr: 0x15FF0, symSize: 0x8 }
+  - { offset: 0xBC0C0, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager dataTaskDidReceiveData]', symObjAddr: 0x51D8, symBinAddr: 0x15FF8, symSize: 0x8 }
+  - { offset: 0xBC0F8, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDataTaskDidReceiveData:]', symObjAddr: 0x51E0, symBinAddr: 0x16000, symSize: 0x8 }
+  - { offset: 0xBC138, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager dataTaskWillCacheResponse]', symObjAddr: 0x51E8, symBinAddr: 0x16008, symSize: 0x8 }
+  - { offset: 0xBC170, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDataTaskWillCacheResponse:]', symObjAddr: 0x51F0, symBinAddr: 0x16010, symSize: 0x8 }
+  - { offset: 0xBC1B0, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager downloadTaskDidFinishDownloading]', symObjAddr: 0x51F8, symBinAddr: 0x16018, symSize: 0x8 }
+  - { offset: 0xBC1E8, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDownloadTaskDidFinishDownloading:]', symObjAddr: 0x5200, symBinAddr: 0x16020, symSize: 0x8 }
+  - { offset: 0xBC228, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager downloadTaskDidWriteData]', symObjAddr: 0x5208, symBinAddr: 0x16028, symSize: 0x8 }
+  - { offset: 0xBC260, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDownloadTaskDidWriteData:]', symObjAddr: 0x5210, symBinAddr: 0x16030, symSize: 0x8 }
+  - { offset: 0xBC2A0, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager downloadTaskDidResume]', symObjAddr: 0x5218, symBinAddr: 0x16038, symSize: 0x8 }
+  - { offset: 0xBC2D8, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager setDownloadTaskDidResume:]', symObjAddr: 0x5220, symBinAddr: 0x16040, symSize: 0x8 }
+  - { offset: 0xBC318, size: 0x8, addend: 0x0, symName: '-[AFURLSessionManager .cxx_destruct]', symObjAddr: 0x5228, symBinAddr: 0x16048, symSize: 0x150 }
+  - { offset: 0xBC34C, size: 0x8, addend: 0x0, symName: _url_session_manager_completion_group.cold.1, symObjAddr: 0x5424, symBinAddr: 0x19474, symSize: 0x14 }
+  - { offset: 0xBC368, size: 0x8, addend: 0x0, symName: _url_session_manager_completion_group.cold.1, symObjAddr: 0x5424, symBinAddr: 0x19474, symSize: 0x14 }
+  - { offset: 0xBC37A, size: 0x8, addend: 0x0, symName: ___url_session_manager_completion_group_block_invoke, symObjAddr: 0x53A8, symBinAddr: 0x161C8, symSize: 0x24 }
+  - { offset: 0xBC3BB, size: 0x8, addend: 0x0, symName: ___url_session_manager_processing_queue_block_invoke, symObjAddr: 0x53CC, symBinAddr: 0x161EC, symSize: 0x34 }
+  - { offset: 0xBCF39, size: 0x8, addend: 0x0, symName: '-[UIActivityIndicatorView(AFNetworking) af_notificationObserver]', symObjAddr: 0x0, symBinAddr: 0x16220, symSize: 0x74 }
+  - { offset: 0xBCF78, size: 0x8, addend: 0x0, symName: '-[UIActivityIndicatorView(AFNetworking) af_notificationObserver]', symObjAddr: 0x0, symBinAddr: 0x16220, symSize: 0x74 }
+  - { offset: 0xBD06C, size: 0x8, addend: 0x0, symName: '-[UIActivityIndicatorView(AFNetworking) setAnimatingWithStateOfTask:]', symObjAddr: 0x74, symBinAddr: 0x16294, symSize: 0x50 }
+  - { offset: 0xBD0AF, size: 0x8, addend: 0x0, symName: '-[AFActivityIndicatorViewNotificationObserver initWithActivityIndicatorView:]', symObjAddr: 0xC4, symBinAddr: 0x162E4, symSize: 0x6C }
+  - { offset: 0xBD0F6, size: 0x8, addend: 0x0, symName: '-[AFActivityIndicatorViewNotificationObserver setAnimatingWithStateOfTask:]', symObjAddr: 0x130, symBinAddr: 0x16350, symSize: 0x164 }
+  - { offset: 0xBD168, size: 0x8, addend: 0x0, symName: '-[AFActivityIndicatorViewNotificationObserver af_startAnimating]', symObjAddr: 0x294, symBinAddr: 0x164B4, symSize: 0x58 }
+  - { offset: 0xBD1D8, size: 0x8, addend: 0x0, symName: '___64-[AFActivityIndicatorViewNotificationObserver af_startAnimating]_block_invoke', symObjAddr: 0x2EC, symBinAddr: 0x1650C, symSize: 0x34 }
+  - { offset: 0xBD217, size: 0x8, addend: 0x0, symName: '-[AFActivityIndicatorViewNotificationObserver af_stopAnimating]', symObjAddr: 0x330, symBinAddr: 0x16540, symSize: 0x58 }
+  - { offset: 0xBD260, size: 0x8, addend: 0x0, symName: '___63-[AFActivityIndicatorViewNotificationObserver af_stopAnimating]_block_invoke', symObjAddr: 0x388, symBinAddr: 0x16598, symSize: 0x34 }
+  - { offset: 0xBD29F, size: 0x8, addend: 0x0, symName: '-[AFActivityIndicatorViewNotificationObserver dealloc]', symObjAddr: 0x3BC, symBinAddr: 0x165CC, symSize: 0xB0 }
+  - { offset: 0xBD2E2, size: 0x8, addend: 0x0, symName: '-[AFActivityIndicatorViewNotificationObserver activityIndicatorView]', symObjAddr: 0x46C, symBinAddr: 0x1667C, symSize: 0x18 }
+  - { offset: 0xBD319, size: 0x8, addend: 0x0, symName: '-[AFActivityIndicatorViewNotificationObserver .cxx_destruct]', symObjAddr: 0x484, symBinAddr: 0x16694, symSize: 0x8 }
+  - { offset: 0xBD4FB, size: 0x8, addend: 0x0, symName: '-[UIButton(_AFNetworking) af_imageDownloadReceiptForState:]', symObjAddr: 0x0, symBinAddr: 0x1669C, symSize: 0x28 }
+  - { offset: 0xBD515, size: 0x8, addend: 0x0, symName: _AFImageDownloadReceiptHighlighted, symObjAddr: 0x8344, symBinAddr: 0x36100, symSize: 0x0 }
+  - { offset: 0xBD532, size: 0x8, addend: 0x0, symName: _AFImageDownloadReceiptSelected, symObjAddr: 0x8345, symBinAddr: 0x36101, symSize: 0x0 }
+  - { offset: 0xBD548, size: 0x8, addend: 0x0, symName: _AFImageDownloadReceiptDisabled, symObjAddr: 0x8346, symBinAddr: 0x36102, symSize: 0x0 }
+  - { offset: 0xBD55E, size: 0x8, addend: 0x0, symName: _AFImageDownloadReceiptNormal, symObjAddr: 0x8347, symBinAddr: 0x36103, symSize: 0x0 }
+  - { offset: 0xBD574, size: 0x8, addend: 0x0, symName: _AFBackgroundImageDownloadReceiptHighlighted, symObjAddr: 0x8348, symBinAddr: 0x36104, symSize: 0x0 }
+  - { offset: 0xBD58A, size: 0x8, addend: 0x0, symName: _AFBackgroundImageDownloadReceiptSelected, symObjAddr: 0x8349, symBinAddr: 0x36105, symSize: 0x0 }
+  - { offset: 0xBD5A0, size: 0x8, addend: 0x0, symName: _AFBackgroundImageDownloadReceiptDisabled, symObjAddr: 0x834A, symBinAddr: 0x36106, symSize: 0x0 }
+  - { offset: 0xBD5B6, size: 0x8, addend: 0x0, symName: _AFBackgroundImageDownloadReceiptNormal, symObjAddr: 0x834B, symBinAddr: 0x36107, symSize: 0x0 }
+  - { offset: 0xBD653, size: 0x8, addend: 0x0, symName: '-[UIButton(_AFNetworking) af_imageDownloadReceiptForState:]', symObjAddr: 0x0, symBinAddr: 0x1669C, symSize: 0x28 }
+  - { offset: 0xBD699, size: 0x8, addend: 0x0, symName: '-[UIButton(_AFNetworking) af_imageDownloadReceiptForState:]', symObjAddr: 0x0, symBinAddr: 0x1669C, symSize: 0x28 }
+  - { offset: 0xBD717, size: 0x8, addend: 0x0, symName: '-[UIButton(_AFNetworking) af_setImageDownloadReceipt:forState:]', symObjAddr: 0x28, symBinAddr: 0x166C4, symSize: 0x2C }
+  - { offset: 0xBD769, size: 0x8, addend: 0x0, symName: '-[UIButton(_AFNetworking) af_setImageDownloadReceipt:forState:]', symObjAddr: 0x28, symBinAddr: 0x166C4, symSize: 0x2C }
+  - { offset: 0xBD7D1, size: 0x8, addend: 0x0, symName: '-[UIButton(_AFNetworking) af_backgroundImageDownloadReceiptForState:]', symObjAddr: 0x54, symBinAddr: 0x166F0, symSize: 0x28 }
+  - { offset: 0xBD817, size: 0x8, addend: 0x0, symName: '-[UIButton(_AFNetworking) af_backgroundImageDownloadReceiptForState:]', symObjAddr: 0x54, symBinAddr: 0x166F0, symSize: 0x28 }
+  - { offset: 0xBD84E, size: 0x8, addend: 0x0, symName: '-[UIButton(_AFNetworking) af_setBackgroundImageDownloadReceipt:forState:]', symObjAddr: 0x7C, symBinAddr: 0x16718, symSize: 0x2C }
+  - { offset: 0xBD8A0, size: 0x8, addend: 0x0, symName: '-[UIButton(_AFNetworking) af_setBackgroundImageDownloadReceipt:forState:]', symObjAddr: 0x7C, symBinAddr: 0x16718, symSize: 0x2C }
+  - { offset: 0xBD8D0, size: 0x8, addend: 0x0, symName: '+[UIButton(AFNetworking) sharedImageDownloader]', symObjAddr: 0xA8, symBinAddr: 0x16744, symSize: 0x70 }
+  - { offset: 0xBD911, size: 0x8, addend: 0x0, symName: '+[UIButton(AFNetworking) setSharedImageDownloader:]', symObjAddr: 0x118, symBinAddr: 0x167B4, symSize: 0x4C }
+  - { offset: 0xBD96C, size: 0x8, addend: 0x0, symName: '-[UIButton(AFNetworking) setImageForState:withURL:]', symObjAddr: 0x164, symBinAddr: 0x16800, symSize: 0x8 }
+  - { offset: 0xBD9B9, size: 0x8, addend: 0x0, symName: '-[UIButton(AFNetworking) setImageForState:withURL:placeholderImage:]', symObjAddr: 0x16C, symBinAddr: 0x16808, symSize: 0x9C }
+  - { offset: 0xBDA2C, size: 0x8, addend: 0x0, symName: '-[UIButton(AFNetworking) setImageForState:withURLRequest:placeholderImage:success:failure:]', symObjAddr: 0x208, symBinAddr: 0x168A4, symSize: 0x310 }
+  - { offset: 0xBDB3E, size: 0x8, addend: 0x0, symName: '___91-[UIButton(AFNetworking) setImageForState:withURLRequest:placeholderImage:success:failure:]_block_invoke', symObjAddr: 0x518, symBinAddr: 0x16BB4, symSize: 0x110 }
+  - { offset: 0xBDC1A, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b48w, symObjAddr: 0x628, symBinAddr: 0x16CC4, symSize: 0x40 }
+  - { offset: 0xBDC43, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48w, symObjAddr: 0x668, symBinAddr: 0x16D04, symSize: 0x30 }
+  - { offset: 0xBDC62, size: 0x8, addend: 0x0, symName: '___91-[UIButton(AFNetworking) setImageForState:withURLRequest:placeholderImage:success:failure:]_block_invoke.12', symObjAddr: 0x698, symBinAddr: 0x16D34, symSize: 0xF8 }
+  - { offset: 0xBDD3E, size: 0x8, addend: 0x0, symName: '-[UIButton(AFNetworking) setBackgroundImageForState:withURL:]', symObjAddr: 0x790, symBinAddr: 0x16E2C, symSize: 0x8 }
+  - { offset: 0xBDD8B, size: 0x8, addend: 0x0, symName: '-[UIButton(AFNetworking) setBackgroundImageForState:withURL:placeholderImage:]', symObjAddr: 0x798, symBinAddr: 0x16E34, symSize: 0x9C }
+  - { offset: 0xBDDFE, size: 0x8, addend: 0x0, symName: '-[UIButton(AFNetworking) setBackgroundImageForState:withURLRequest:placeholderImage:success:failure:]', symObjAddr: 0x834, symBinAddr: 0x16ED0, symSize: 0x310 }
+  - { offset: 0xBDF10, size: 0x8, addend: 0x0, symName: '___101-[UIButton(AFNetworking) setBackgroundImageForState:withURLRequest:placeholderImage:success:failure:]_block_invoke', symObjAddr: 0xB44, symBinAddr: 0x171E0, symSize: 0x110 }
+  - { offset: 0xBDFEC, size: 0x8, addend: 0x0, symName: '___101-[UIButton(AFNetworking) setBackgroundImageForState:withURLRequest:placeholderImage:success:failure:]_block_invoke_2', symObjAddr: 0xC54, symBinAddr: 0x172F0, symSize: 0xF8 }
+  - { offset: 0xBE0CE, size: 0x8, addend: 0x0, symName: '-[UIButton(AFNetworking) cancelImageDownloadTaskForState:]', symObjAddr: 0xD4C, symBinAddr: 0x173E8, symSize: 0x78 }
+  - { offset: 0xBE124, size: 0x8, addend: 0x0, symName: '-[UIButton(AFNetworking) cancelBackgroundImageDownloadTaskForState:]', symObjAddr: 0xDC4, symBinAddr: 0x17460, symSize: 0x78 }
+  - { offset: 0xBE17A, size: 0x8, addend: 0x0, symName: '-[UIButton(AFNetworking) isActiveTaskURLEqualToURLRequest:forState:]', symObjAddr: 0xE3C, symBinAddr: 0x174D8, symSize: 0x118 }
+  - { offset: 0xBE1E5, size: 0x8, addend: 0x0, symName: '-[UIButton(AFNetworking) isActiveBackgroundTaskURLEqualToURLRequest:forState:]', symObjAddr: 0xF54, symBinAddr: 0x175F0, symSize: 0x118 }
+  - { offset: 0xBE954, size: 0x8, addend: 0x0, symName: '-[UIImageView(_AFNetworking) af_activeImageDownloadReceipt]', symObjAddr: 0x0, symBinAddr: 0x17708, symSize: 0xC }
+  - { offset: 0xBE9D1, size: 0x8, addend: 0x0, symName: '-[UIImageView(_AFNetworking) af_activeImageDownloadReceipt]', symObjAddr: 0x0, symBinAddr: 0x17708, symSize: 0xC }
+  - { offset: 0xBEA64, size: 0x8, addend: 0x0, symName: '-[UIImageView(_AFNetworking) af_setActiveImageDownloadReceipt:]', symObjAddr: 0xC, symBinAddr: 0x17714, symSize: 0x10 }
+  - { offset: 0xBEAE6, size: 0x8, addend: 0x0, symName: '+[UIImageView(AFNetworking) sharedImageDownloader]', symObjAddr: 0x1C, symBinAddr: 0x17724, symSize: 0x70 }
+  - { offset: 0xBEB27, size: 0x8, addend: 0x0, symName: '+[UIImageView(AFNetworking) setSharedImageDownloader:]', symObjAddr: 0x8C, symBinAddr: 0x17794, symSize: 0x4C }
+  - { offset: 0xBEB82, size: 0x8, addend: 0x0, symName: '-[UIImageView(AFNetworking) setImageWithURL:]', symObjAddr: 0xD8, symBinAddr: 0x177E0, symSize: 0x8 }
+  - { offset: 0xBEBC1, size: 0x8, addend: 0x0, symName: '-[UIImageView(AFNetworking) setImageWithURL:placeholderImage:]', symObjAddr: 0xE0, symBinAddr: 0x177E8, symSize: 0x8C }
+  - { offset: 0xBEC24, size: 0x8, addend: 0x0, symName: '-[UIImageView(AFNetworking) setImageWithURLRequest:placeholderImage:success:failure:]', symObjAddr: 0x16C, symBinAddr: 0x17874, symSize: 0x354 }
+  - { offset: 0xBED6D, size: 0x8, addend: 0x0, symName: '___85-[UIImageView(AFNetworking) setImageWithURLRequest:placeholderImage:success:failure:]_block_invoke', symObjAddr: 0x4C0, symBinAddr: 0x17BC8, symSize: 0x100 }
+  - { offset: 0xBEE39, size: 0x8, addend: 0x0, symName: '___85-[UIImageView(AFNetworking) setImageWithURLRequest:placeholderImage:success:failure:]_block_invoke.13', symObjAddr: 0x630, symBinAddr: 0x17CC8, symSize: 0xEC }
+  - { offset: 0xBEF05, size: 0x8, addend: 0x0, symName: '-[UIImageView(AFNetworking) cancelImageDownloadTask]', symObjAddr: 0x71C, symBinAddr: 0x17DB4, symSize: 0x98 }
+  - { offset: 0xBEF38, size: 0x8, addend: 0x0, symName: '-[UIImageView(AFNetworking) clearActiveDownloadInformation]', symObjAddr: 0x7B4, symBinAddr: 0x17E4C, symSize: 0x8 }
+  - { offset: 0xBEF69, size: 0x8, addend: 0x0, symName: '-[UIImageView(AFNetworking) isActiveTaskURLEqualToURLRequest:]', symObjAddr: 0x7BC, symBinAddr: 0x17E54, symSize: 0x110 }
+  - { offset: 0xBF57E, size: 0x8, addend: 0x0, symName: '-[UIProgressView(AFNetworking) af_uploadProgressAnimated]', symObjAddr: 0x0, symBinAddr: 0x17F64, symSize: 0x44 }
+  - { offset: 0xBF598, size: 0x8, addend: 0x0, symName: _AFTaskCountOfBytesSentContext, symObjAddr: 0x860, symBinAddr: 0x36080, symSize: 0x0 }
+  - { offset: 0xBF5AF, size: 0x8, addend: 0x0, symName: _AFTaskCountOfBytesReceivedContext, symObjAddr: 0x868, symBinAddr: 0x36088, symSize: 0x0 }
+  - { offset: 0xBF5B9, size: 0x8, addend: 0x0, symName: '-[UIProgressView(AFNetworking) af_uploadProgressAnimated]', symObjAddr: 0x0, symBinAddr: 0x17F64, symSize: 0x44 }
+  - { offset: 0xBF64E, size: 0x8, addend: 0x0, symName: '-[UIProgressView(AFNetworking) af_setUploadProgressAnimated:]', symObjAddr: 0x44, symBinAddr: 0x17FA8, symSize: 0x5C }
+  - { offset: 0xBF6D9, size: 0x8, addend: 0x0, symName: '-[UIProgressView(AFNetworking) af_downloadProgressAnimated]', symObjAddr: 0xA0, symBinAddr: 0x18004, symSize: 0x44 }
+  - { offset: 0xBF727, size: 0x8, addend: 0x0, symName: '-[UIProgressView(AFNetworking) af_setDownloadProgressAnimated:]', symObjAddr: 0xE4, symBinAddr: 0x18048, symSize: 0x5C }
+  - { offset: 0xBF794, size: 0x8, addend: 0x0, symName: '-[UIProgressView(AFNetworking) setProgressWithUploadProgressOfTask:animated:]', symObjAddr: 0x140, symBinAddr: 0x180A4, symSize: 0x8C }
+  - { offset: 0xBF7E7, size: 0x8, addend: 0x0, symName: '-[UIProgressView(AFNetworking) setProgressWithDownloadProgressOfTask:animated:]', symObjAddr: 0x1CC, symBinAddr: 0x18130, symSize: 0x8C }
+  - { offset: 0xBF83A, size: 0x8, addend: 0x0, symName: '-[UIProgressView(AFNetworking) observeValueForKeyPath:ofObject:change:context:]', symObjAddr: 0x258, symBinAddr: 0x181BC, symSize: 0x2D8 }
+  - { offset: 0xBF9CA, size: 0x8, addend: 0x0, symName: '___79-[UIProgressView(AFNetworking) observeValueForKeyPath:ofObject:change:context:]_block_invoke', symObjAddr: 0x530, symBinAddr: 0x18494, symSize: 0x54 }
+  - { offset: 0xBFA19, size: 0x8, addend: 0x0, symName: '___79-[UIProgressView(AFNetworking) observeValueForKeyPath:ofObject:change:context:]_block_invoke.12', symObjAddr: 0x5D4, symBinAddr: 0x184E8, symSize: 0x54 }
+  - { offset: 0xBFC2A, size: 0x8, addend: 0x0, symName: '-[UIRefreshControl(AFNetworking) af_notificationObserver]', symObjAddr: 0x0, symBinAddr: 0x1853C, symSize: 0x74 }
+  - { offset: 0xBFC69, size: 0x8, addend: 0x0, symName: '-[UIRefreshControl(AFNetworking) af_notificationObserver]', symObjAddr: 0x0, symBinAddr: 0x1853C, symSize: 0x74 }
+  - { offset: 0xBFD5D, size: 0x8, addend: 0x0, symName: '-[UIRefreshControl(AFNetworking) setRefreshingWithStateOfTask:]', symObjAddr: 0x74, symBinAddr: 0x185B0, symSize: 0x50 }
+  - { offset: 0xBFDA0, size: 0x8, addend: 0x0, symName: '-[AFRefreshControlNotificationObserver initWithActivityRefreshControl:]', symObjAddr: 0xC4, symBinAddr: 0x18600, symSize: 0x6C }
+  - { offset: 0xBFDE7, size: 0x8, addend: 0x0, symName: '-[AFRefreshControlNotificationObserver setRefreshingWithStateOfTask:]', symObjAddr: 0x130, symBinAddr: 0x1866C, symSize: 0x154 }
+  - { offset: 0xBFE59, size: 0x8, addend: 0x0, symName: '-[AFRefreshControlNotificationObserver af_beginRefreshing]', symObjAddr: 0x284, symBinAddr: 0x187C0, symSize: 0x58 }
+  - { offset: 0xBFEC9, size: 0x8, addend: 0x0, symName: '___58-[AFRefreshControlNotificationObserver af_beginRefreshing]_block_invoke', symObjAddr: 0x2DC, symBinAddr: 0x18818, symSize: 0x34 }
+  - { offset: 0xBFF08, size: 0x8, addend: 0x0, symName: '-[AFRefreshControlNotificationObserver af_endRefreshing]', symObjAddr: 0x320, symBinAddr: 0x1884C, symSize: 0x58 }
+  - { offset: 0xBFF51, size: 0x8, addend: 0x0, symName: '___56-[AFRefreshControlNotificationObserver af_endRefreshing]_block_invoke', symObjAddr: 0x378, symBinAddr: 0x188A4, symSize: 0x34 }
+  - { offset: 0xBFF90, size: 0x8, addend: 0x0, symName: '-[AFRefreshControlNotificationObserver dealloc]', symObjAddr: 0x3AC, symBinAddr: 0x188D8, symSize: 0xB0 }
+  - { offset: 0xBFFD3, size: 0x8, addend: 0x0, symName: '-[AFRefreshControlNotificationObserver refreshControl]', symObjAddr: 0x45C, symBinAddr: 0x18988, symSize: 0x18 }
+  - { offset: 0xC000A, size: 0x8, addend: 0x0, symName: '-[AFRefreshControlNotificationObserver .cxx_destruct]', symObjAddr: 0x474, symBinAddr: 0x189A0, symSize: 0x8 }
+  - { offset: 0xC01EC, size: 0x8, addend: 0x0, symName: '-[WKWebView(_AFNetworking) af_URLSessionTask]', symObjAddr: 0x0, symBinAddr: 0x189A8, symSize: 0xC }
+  - { offset: 0xC01FA, size: 0x8, addend: 0x0, symName: '-[WKWebView(AFNetworking) sessionManager]', symObjAddr: 0x1C, symBinAddr: 0x189C4, symSize: 0x74 }
+  - { offset: 0xC0224, size: 0x8, addend: 0x0, symName: _sessionManager._af_defaultHTTPSessionManager, symObjAddr: 0x6AE0, symBinAddr: 0x36108, symSize: 0x0 }
+  - { offset: 0xC023A, size: 0x8, addend: 0x0, symName: _sessionManager.onceToken, symObjAddr: 0x6AE8, symBinAddr: 0x36110, symSize: 0x0 }
+  - { offset: 0xC0592, size: 0x8, addend: 0x0, symName: '-[WKWebView(AFNetworking) responseSerializer]', symObjAddr: 0x164, symBinAddr: 0x18B0C, symSize: 0x74 }
+  - { offset: 0xC05BC, size: 0x8, addend: 0x0, symName: _responseSerializer._af_defaultResponseSerializer, symObjAddr: 0x6AF0, symBinAddr: 0x36118, symSize: 0x0 }
+  - { offset: 0xC05D2, size: 0x8, addend: 0x0, symName: _responseSerializer.onceToken, symObjAddr: 0x6AF8, symBinAddr: 0x36120, symSize: 0x0 }
+  - { offset: 0xC062C, size: 0x8, addend: 0x0, symName: '-[WKWebView(_AFNetworking) af_URLSessionTask]', symObjAddr: 0x0, symBinAddr: 0x189A8, symSize: 0xC }
+  - { offset: 0xC0696, size: 0x8, addend: 0x0, symName: '-[WKWebView(_AFNetworking) af_setURLSessionTask:]', symObjAddr: 0xC, symBinAddr: 0x189B4, symSize: 0x10 }
+  - { offset: 0xC074C, size: 0x8, addend: 0x0, symName: '-[WKWebView(AFNetworking) sessionManager].cold.1', symObjAddr: 0x9DC, symBinAddr: 0x19488, symSize: 0x14 }
+  - { offset: 0xC0768, size: 0x8, addend: 0x0, symName: '-[WKWebView(AFNetworking) sessionManager].cold.1', symObjAddr: 0x9DC, symBinAddr: 0x19488, symSize: 0x14 }
+  - { offset: 0xC077A, size: 0x8, addend: 0x0, symName: '___41-[WKWebView(AFNetworking) sessionManager]_block_invoke', symObjAddr: 0x90, symBinAddr: 0x18A38, symSize: 0xC4 }
+  - { offset: 0xC07A1, size: 0x8, addend: 0x0, symName: '-[WKWebView(AFNetworking) setSessionManager:]', symObjAddr: 0x154, symBinAddr: 0x18AFC, symSize: 0x10 }
+  - { offset: 0xC0805, size: 0x8, addend: 0x0, symName: '-[WKWebView(AFNetworking) responseSerializer].cold.1', symObjAddr: 0x9F0, symBinAddr: 0x1949C, symSize: 0x14 }
+  - { offset: 0xC0821, size: 0x8, addend: 0x0, symName: '-[WKWebView(AFNetworking) responseSerializer].cold.1', symObjAddr: 0x9F0, symBinAddr: 0x1949C, symSize: 0x14 }
+  - { offset: 0xC0833, size: 0x8, addend: 0x0, symName: '___45-[WKWebView(AFNetworking) responseSerializer]_block_invoke', symObjAddr: 0x1D8, symBinAddr: 0x18B80, symSize: 0x34 }
+  - { offset: 0xC085A, size: 0x8, addend: 0x0, symName: '-[WKWebView(AFNetworking) setResponseSerializer:]', symObjAddr: 0x20C, symBinAddr: 0x18BB4, symSize: 0x10 }
+  - { offset: 0xC08BE, size: 0x8, addend: 0x0, symName: '-[WKWebView(AFNetworking) loadRequest:navigation:progress:success:failure:]', symObjAddr: 0x21C, symBinAddr: 0x18BC4, symSize: 0xB8 }
+  - { offset: 0xC0941, size: 0x8, addend: 0x0, symName: '___75-[WKWebView(AFNetworking) loadRequest:navigation:progress:success:failure:]_block_invoke', symObjAddr: 0x2D4, symBinAddr: 0x18C7C, symSize: 0x124 }
+  - { offset: 0xC0A5A, size: 0x8, addend: 0x0, symName: '-[WKWebView(AFNetworking) loadRequest:navigation:MIMEType:textEncodingName:progress:success:failure:]', symObjAddr: 0x410, symBinAddr: 0x18DA0, symSize: 0x3A8 }
+  - { offset: 0xC0B42, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0x7B8, symBinAddr: 0x19148, symSize: 0x10 }
+  - { offset: 0xC0B67, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0x7C8, symBinAddr: 0x19158, symSize: 0x8 }
+  - { offset: 0xC0B86, size: 0x8, addend: 0x0, symName: '___101-[WKWebView(AFNetworking) loadRequest:navigation:MIMEType:textEncodingName:progress:success:failure:]_block_invoke', symObjAddr: 0x7D0, symBinAddr: 0x19160, symSize: 0x13C }
+  - { offset: 0xC0C90, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64s72b80b88r, symObjAddr: 0x90C, symBinAddr: 0x1929C, symSize: 0x74 }
+  - { offset: 0xC0CB9, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64s72s80s88r, symObjAddr: 0x980, symBinAddr: 0x19310, symSize: 0x5C }
+...

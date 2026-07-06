@@ -1,0 +1,48 @@
+{
+  "name": "UTPWTicketSDK",
+  "version": "0.1.0",
+  "summary": "配网蓝牙SDK",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/lupeihan/UTPWTicketSDK",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "lupeihan": "lupeihan@ut.cn"
+  },
+  "source": {
+    "path": "./UTPWTicketSDK"
+  },
+  "platforms": {
+    "ios": "15.6"
+  },
+  "source_files": [
+    "UTPWTicketSDK/Classes/**/*",
+    "UTPWTicketSDK/BLESDK/**/*.{h,m}",
+    "UTPWTicketSDK/BLESDK/**/*.{h,m}"
+  ],
+  "public_header_files": "UTPWTicketSDK/**/*.{h}",
+  "frameworks": [
+    "UIKit",
+    "Foundation",
+    "CoreBluetooth"
+  ],
+  "dependencies": {
+    "JSONModel": [
+      "~> 1.0.2"
+    ],
+    "Masonry": [],
+    "FMDB": [
+      "~> 2.5"
+    ],
+    "AFNetworking": []
+  },
+  "requires_arc": true,
+  "resource_bundles": {
+    "UTPWTicketSDK": [
+      "UTPWTicketSDK/Picture/*",
+      "UTPWTicketSDK/BLESDK/**/*.xib"
+    ]
+  }
+}

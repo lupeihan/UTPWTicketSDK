@@ -1,0 +1,291 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/lupeihan/Desktop/UTPWTicketSDK/Output/sim/Release-iphonesimulator/JSONModel/JSONModel.framework/JSONModel'
+relocations:
+  - { offset: 0x876EA, size: 0x8, addend: 0x0, symName: _JSONModelVersionString, symObjAddr: 0x0, symBinAddr: 0xCA90, symSize: 0x0 }
+  - { offset: 0x8771F, size: 0x8, addend: 0x0, symName: _JSONModelVersionNumber, symObjAddr: 0x28, symBinAddr: 0xCAB8, symSize: 0x0 }
+  - { offset: 0x8775C, size: 0x8, addend: 0x0, symName: '+[JSONAPI initialize]', symObjAddr: 0x0, symBinAddr: 0xE18, symSize: 0x28 }
+  - { offset: 0x87776, size: 0x8, addend: 0x0, symName: _sharedInstance, symObjAddr: 0x5290, symBinAddr: 0x15BB0, symSize: 0x0 }
+  - { offset: 0x877B5, size: 0x8, addend: 0x0, symName: '+[JSONAPI initialize]', symObjAddr: 0x0, symBinAddr: 0xE18, symSize: 0x28 }
+  - { offset: 0x877DB, size: 0x8, addend: 0x0, symName: _initialize.once, symObjAddr: 0x5298, symBinAddr: 0x15BB8, symSize: 0x0 }
+  - { offset: 0x87828, size: 0x8, addend: 0x0, symName: _jsonRpcId, symObjAddr: 0x52A0, symBinAddr: 0x15BC0, symSize: 0x0 }
+  - { offset: 0x87907, size: 0x8, addend: 0x0, symName: '+[JSONAPI initialize].cold.1', symObjAddr: 0x9A0, symBinAddr: 0xA298, symSize: 0x14 }
+  - { offset: 0x87923, size: 0x8, addend: 0x0, symName: '+[JSONAPI initialize].cold.1', symObjAddr: 0x9A0, symBinAddr: 0xA298, symSize: 0x14 }
+  - { offset: 0x87935, size: 0x8, addend: 0x0, symName: '___21+[JSONAPI initialize]_block_invoke', symObjAddr: 0x28, symBinAddr: 0xE40, symSize: 0x2C }
+  - { offset: 0x8795C, size: 0x8, addend: 0x0, symName: '+[JSONAPI setAPIBaseURLWithString:]', symObjAddr: 0x54, symBinAddr: 0xE6C, symSize: 0xC }
+  - { offset: 0x87999, size: 0x8, addend: 0x0, symName: '+[JSONAPI setContentType:]', symObjAddr: 0x60, symBinAddr: 0xE78, symSize: 0xC }
+  - { offset: 0x879D6, size: 0x8, addend: 0x0, symName: '+[JSONAPI getWithPath:andParams:completion:]', symObjAddr: 0x6C, symBinAddr: 0xE84, symSize: 0x128 }
+  - { offset: 0x87A45, size: 0x8, addend: 0x0, symName: '___44+[JSONAPI getWithPath:andParams:completion:]_block_invoke', symObjAddr: 0x194, symBinAddr: 0xFAC, symSize: 0xC }
+  - { offset: 0x87AB9, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b, symObjAddr: 0x1A0, symBinAddr: 0xFB8, symSize: 0x10 }
+  - { offset: 0x87AE2, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x1B0, symBinAddr: 0xFC8, symSize: 0x8 }
+  - { offset: 0x87B01, size: 0x8, addend: 0x0, symName: '+[JSONAPI postWithPath:andParams:completion:]', symObjAddr: 0x1B8, symBinAddr: 0xFD0, symSize: 0x128 }
+  - { offset: 0x87B70, size: 0x8, addend: 0x0, symName: '___45+[JSONAPI postWithPath:andParams:completion:]_block_invoke', symObjAddr: 0x2E0, symBinAddr: 0x10F8, symSize: 0xC }
+  - { offset: 0x87BE4, size: 0x8, addend: 0x0, symName: '+[JSONAPI __rpcRequestWithObject:completion:]', symObjAddr: 0x2EC, symBinAddr: 0x1104, symSize: 0x118 }
+  - { offset: 0x87C53, size: 0x8, addend: 0x0, symName: '___45+[JSONAPI __rpcRequestWithObject:completion:]_block_invoke', symObjAddr: 0x404, symBinAddr: 0x121C, symSize: 0x228 }
+  - { offset: 0x87D07, size: 0x8, addend: 0x0, symName: '+[JSONAPI rpcWithMethodName:andArguments:completion:]', symObjAddr: 0x62C, symBinAddr: 0x1444, symSize: 0x14C }
+  - { offset: 0x87D6A, size: 0x8, addend: 0x0, symName: '+[JSONAPI rpc2WithMethodName:andParams:completion:]', symObjAddr: 0x778, symBinAddr: 0x1590, symSize: 0x160 }
+  - { offset: 0x87DCD, size: 0x8, addend: 0x0, symName: '-[JSONAPI baseURLString]', symObjAddr: 0x8D8, symBinAddr: 0x16F0, symSize: 0x8 }
+  - { offset: 0x87E04, size: 0x8, addend: 0x0, symName: '-[JSONAPI setBaseURLString:]', symObjAddr: 0x8E0, symBinAddr: 0x16F8, symSize: 0xC }
+  - { offset: 0x87E45, size: 0x8, addend: 0x0, symName: '-[JSONAPI .cxx_destruct]', symObjAddr: 0x8EC, symBinAddr: 0x1704, symSize: 0xC }
+  - { offset: 0x87E78, size: 0x8, addend: 0x0, symName: '-[JSONAPIRPCErrorModel code]', symObjAddr: 0x8F8, symBinAddr: 0x1710, symSize: 0x10 }
+  - { offset: 0x87EAF, size: 0x8, addend: 0x0, symName: '-[JSONAPIRPCErrorModel setCode:]', symObjAddr: 0x908, symBinAddr: 0x1720, symSize: 0x10 }
+  - { offset: 0x87EEC, size: 0x8, addend: 0x0, symName: '-[JSONAPIRPCErrorModel message]', symObjAddr: 0x918, symBinAddr: 0x1730, symSize: 0x10 }
+  - { offset: 0x87F23, size: 0x8, addend: 0x0, symName: '-[JSONAPIRPCErrorModel setMessage:]', symObjAddr: 0x928, symBinAddr: 0x1740, symSize: 0x14 }
+  - { offset: 0x87F64, size: 0x8, addend: 0x0, symName: '-[JSONAPIRPCErrorModel data]', symObjAddr: 0x93C, symBinAddr: 0x1754, symSize: 0x10 }
+  - { offset: 0x87F9B, size: 0x8, addend: 0x0, symName: '-[JSONAPIRPCErrorModel setData:]', symObjAddr: 0x94C, symBinAddr: 0x1764, symSize: 0x14 }
+  - { offset: 0x87FDC, size: 0x8, addend: 0x0, symName: '-[JSONAPIRPCErrorModel .cxx_destruct]', symObjAddr: 0x960, symBinAddr: 0x1778, symSize: 0x40 }
+  - { offset: 0x8835E, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient initialize]', symObjAddr: 0x0, symBinAddr: 0x17B8, symSize: 0x28 }
+  - { offset: 0x88378, size: 0x8, addend: 0x0, symName: _kHTTPMethodGET, symObjAddr: 0x1AD0, symBinAddr: 0x10250, symSize: 0x0 }
+  - { offset: 0x88398, size: 0x8, addend: 0x0, symName: _kHTTPMethodPOST, symObjAddr: 0x1AD8, symBinAddr: 0x10258, symSize: 0x0 }
+  - { offset: 0x883AE, size: 0x8, addend: 0x0, symName: _kContentTypeAutomatic, symObjAddr: 0x1AE0, symBinAddr: 0x10260, symSize: 0x0 }
+  - { offset: 0x883C4, size: 0x8, addend: 0x0, symName: _kContentTypeJSON, symObjAddr: 0x1AE8, symBinAddr: 0x10268, symSize: 0x0 }
+  - { offset: 0x883DA, size: 0x8, addend: 0x0, symName: _kContentTypeWWWEncoded, symObjAddr: 0x1AF0, symBinAddr: 0x10270, symSize: 0x0 }
+  - { offset: 0x883F0, size: 0x8, addend: 0x0, symName: _requestHeaders, symObjAddr: 0x98C8, symBinAddr: 0x15BC8, symSize: 0x0 }
+  - { offset: 0x8840B, size: 0x8, addend: 0x0, symName: _requestContentType, symObjAddr: 0x98D0, symBinAddr: 0x15BD0, symSize: 0x0 }
+  - { offset: 0x88415, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient initialize]', symObjAddr: 0x0, symBinAddr: 0x17B8, symSize: 0x28 }
+  - { offset: 0x8843B, size: 0x8, addend: 0x0, symName: _initialize.once, symObjAddr: 0x98D8, symBinAddr: 0x15BD8, symSize: 0x0 }
+  - { offset: 0x88488, size: 0x8, addend: 0x0, symName: _defaultTextEncoding, symObjAddr: 0x1C38, symBinAddr: 0x159B8, symSize: 0x0 }
+  - { offset: 0x884A5, size: 0x8, addend: 0x0, symName: _defaultCachePolicy, symObjAddr: 0x1C40, symBinAddr: 0x159C0, symSize: 0x0 }
+  - { offset: 0x884BB, size: 0x8, addend: 0x0, symName: _defaultTimeoutInSeconds, symObjAddr: 0x1C48, symBinAddr: 0x159C8, symSize: 0x0 }
+  - { offset: 0x884D8, size: 0x8, addend: 0x0, symName: _doesControlIndicator, symObjAddr: 0x1C4C, symBinAddr: 0x159CC, symSize: 0x0 }
+  - { offset: 0x88540, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient initialize].cold.1', symObjAddr: 0x173C, symBinAddr: 0xA2AC, symSize: 0x14 }
+  - { offset: 0x8855C, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient initialize].cold.1', symObjAddr: 0x173C, symBinAddr: 0xA2AC, symSize: 0x14 }
+  - { offset: 0x8856E, size: 0x8, addend: 0x0, symName: '___28+[JSONHTTPClient initialize]_block_invoke', symObjAddr: 0x28, symBinAddr: 0x17E0, symSize: 0x4C }
+  - { offset: 0x88595, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient requestHeaders]', symObjAddr: 0x74, symBinAddr: 0x182C, symSize: 0xC }
+  - { offset: 0x885C8, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient setDefaultTextEncoding:]', symObjAddr: 0x80, symBinAddr: 0x1838, symSize: 0xC }
+  - { offset: 0x88605, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient setCachingPolicy:]', symObjAddr: 0x8C, symBinAddr: 0x1844, symSize: 0xC }
+  - { offset: 0x88642, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient setTimeoutInSeconds:]', symObjAddr: 0x98, symBinAddr: 0x1850, symSize: 0xC }
+  - { offset: 0x8867F, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient setControlsNetworkIndicator:]', symObjAddr: 0xA4, symBinAddr: 0x185C, symSize: 0xC }
+  - { offset: 0x886BA, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient setRequestContentType:]', symObjAddr: 0xB0, symBinAddr: 0x1868, symSize: 0x10 }
+  - { offset: 0x886F9, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient contentTypeForRequestString:]', symObjAddr: 0xC0, symBinAddr: 0x1878, symSize: 0x180 }
+  - { offset: 0x887CB, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient urlEncode:]', symObjAddr: 0x240, symBinAddr: 0x19F8, symSize: 0x90 }
+  - { offset: 0x88857, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient syncRequestDataFromURL:method:requestBody:headers:etag:error:]', symObjAddr: 0x2D0, symBinAddr: 0x1A88, symSize: 0x5A4 }
+  - { offset: 0x889BE, size: 0x8, addend: 0x0, symName: '___79+[JSONHTTPClient syncRequestDataFromURL:method:requestBody:headers:etag:error:]_block_invoke', symObjAddr: 0x874, symBinAddr: 0x202C, symSize: 0xC }
+  - { offset: 0x889FD, size: 0x8, addend: 0x0, symName: '___79+[JSONHTTPClient syncRequestDataFromURL:method:requestBody:headers:etag:error:]_block_invoke_2', symObjAddr: 0x880, symBinAddr: 0x2038, symSize: 0xC }
+  - { offset: 0x88A3C, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient syncRequestDataFromURL:method:params:headers:etag:error:]', symObjAddr: 0x88C, symBinAddr: 0x2044, symSize: 0x418 }
+  - { offset: 0x88AFA, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient JSONFromURLWithString:method:params:orBodyString:completion:]', symObjAddr: 0xCA4, symBinAddr: 0x245C, symSize: 0xC }
+  - { offset: 0x88B73, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient JSONFromURLWithString:method:params:orBodyString:headers:completion:]', symObjAddr: 0xCB0, symBinAddr: 0x2468, symSize: 0xE8 }
+  - { offset: 0x88C0D, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient JSONFromURLWithString:method:params:orBodyData:headers:completion:]', symObjAddr: 0xD98, symBinAddr: 0x2550, symSize: 0x1A0 }
+  - { offset: 0x88D04, size: 0x8, addend: 0x0, symName: '___84+[JSONHTTPClient JSONFromURLWithString:method:params:orBodyData:headers:completion:]_block_invoke', symObjAddr: 0xF38, symBinAddr: 0x26F0, symSize: 0x290 }
+  - { offset: 0x88E21, size: 0x8, addend: 0x0, symName: '___84+[JSONHTTPClient JSONFromURLWithString:method:params:orBodyData:headers:completion:]_block_invoke_2', symObjAddr: 0x11C8, symBinAddr: 0x2980, symSize: 0x1C }
+  - { offset: 0x88E8D, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48b, symObjAddr: 0x11E4, symBinAddr: 0x299C, symSize: 0x3C }
+  - { offset: 0x88EB6, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s, symObjAddr: 0x1220, symBinAddr: 0x29D8, symSize: 0x30 }
+  - { offset: 0x88ED5, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64s72b, symObjAddr: 0x1250, symBinAddr: 0x2A08, symSize: 0x54 }
+  - { offset: 0x88EFE, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64s72s, symObjAddr: 0x12A4, symBinAddr: 0x2A5C, symSize: 0x48 }
+  - { offset: 0x88F1D, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient getJSONFromURLWithString:completion:]', symObjAddr: 0x12EC, symBinAddr: 0x2AA4, symSize: 0xA0 }
+  - { offset: 0x88F73, size: 0x8, addend: 0x0, symName: '___54+[JSONHTTPClient getJSONFromURLWithString:completion:]_block_invoke', symObjAddr: 0x138C, symBinAddr: 0x2B44, symSize: 0x14 }
+  - { offset: 0x88FDB, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient getJSONFromURLWithString:params:completion:]', symObjAddr: 0x13B8, symBinAddr: 0x2B58, symSize: 0xA4 }
+  - { offset: 0x89042, size: 0x8, addend: 0x0, symName: '___61+[JSONHTTPClient getJSONFromURLWithString:params:completion:]_block_invoke', symObjAddr: 0x145C, symBinAddr: 0x2BFC, symSize: 0x14 }
+  - { offset: 0x890AA, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient postJSONFromURLWithString:params:completion:]', symObjAddr: 0x1470, symBinAddr: 0x2C10, symSize: 0xA4 }
+  - { offset: 0x89111, size: 0x8, addend: 0x0, symName: '___62+[JSONHTTPClient postJSONFromURLWithString:params:completion:]_block_invoke', symObjAddr: 0x1514, symBinAddr: 0x2CB4, symSize: 0x14 }
+  - { offset: 0x89179, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient postJSONFromURLWithString:bodyString:completion:]', symObjAddr: 0x1528, symBinAddr: 0x2CC8, symSize: 0xA4 }
+  - { offset: 0x891E0, size: 0x8, addend: 0x0, symName: '___66+[JSONHTTPClient postJSONFromURLWithString:bodyString:completion:]_block_invoke', symObjAddr: 0x15CC, symBinAddr: 0x2D6C, symSize: 0x14 }
+  - { offset: 0x89248, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient postJSONFromURLWithString:bodyData:completion:]', symObjAddr: 0x15E0, symBinAddr: 0x2D80, symSize: 0x108 }
+  - { offset: 0x892AF, size: 0x8, addend: 0x0, symName: '___64+[JSONHTTPClient postJSONFromURLWithString:bodyData:completion:]_block_invoke', symObjAddr: 0x16E8, symBinAddr: 0x2E88, symSize: 0x14 }
+  - { offset: 0x89317, size: 0x8, addend: 0x0, symName: '+[JSONHTTPClient setNetworkIndicatorVisible:]', symObjAddr: 0x16FC, symBinAddr: 0x2E9C, symSize: 0x40 }
+  - { offset: 0x89969, size: 0x8, addend: 0x0, symName: '-[JSONKeyMapper init]', symObjAddr: 0x0, symBinAddr: 0x2EDC, symSize: 0xA4 }
+  - { offset: 0x89AB9, size: 0x8, addend: 0x0, symName: '-[JSONKeyMapper init]', symObjAddr: 0x0, symBinAddr: 0x2EDC, symSize: 0xA4 }
+  - { offset: 0x89AF0, size: 0x8, addend: 0x0, symName: '-[JSONKeyMapper initWithJSONToModelBlock:modelToJSONBlock:]', symObjAddr: 0xA4, symBinAddr: 0x2F80, symSize: 0x158 }
+  - { offset: 0x89B5E, size: 0x8, addend: 0x0, symName: '___59-[JSONKeyMapper initWithJSONToModelBlock:modelToJSONBlock:]_block_invoke', symObjAddr: 0x1FC, symBinAddr: 0x30D8, symSize: 0x114 }
+  - { offset: 0x89BF0, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b40w, symObjAddr: 0x310, symBinAddr: 0x31EC, symSize: 0x38 }
+  - { offset: 0x89C19, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40w, symObjAddr: 0x348, symBinAddr: 0x3224, symSize: 0x28 }
+  - { offset: 0x89C38, size: 0x8, addend: 0x0, symName: '___59-[JSONKeyMapper initWithJSONToModelBlock:modelToJSONBlock:]_block_invoke.1', symObjAddr: 0x370, symBinAddr: 0x324C, symSize: 0x114 }
+  - { offset: 0x89CCA, size: 0x8, addend: 0x0, symName: '-[JSONKeyMapper initWithDictionary:]', symObjAddr: 0x484, symBinAddr: 0x3360, symSize: 0x19C }
+  - { offset: 0x89D40, size: 0x8, addend: 0x0, symName: '___36-[JSONKeyMapper initWithDictionary:]_block_invoke', symObjAddr: 0x620, symBinAddr: 0x34FC, symSize: 0x6C }
+  - { offset: 0x89DAE, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x68C, symBinAddr: 0x3568, symSize: 0x8 }
+  - { offset: 0x89DD5, size: 0x8, addend: 0x0, symName: '___36-[JSONKeyMapper initWithDictionary:]_block_invoke.2', symObjAddr: 0x69C, symBinAddr: 0x3570, symSize: 0x6C }
+  - { offset: 0x89E43, size: 0x8, addend: 0x0, symName: '-[JSONKeyMapper convertValue:isImportingToModel:]', symObjAddr: 0x708, symBinAddr: 0x35DC, symSize: 0x38 }
+  - { offset: 0x89EAF, size: 0x8, addend: 0x0, symName: '+[JSONKeyMapper mapperFromUnderscoreCaseToCamelCase]', symObjAddr: 0x740, symBinAddr: 0x3614, symSize: 0x28 }
+  - { offset: 0x89F06, size: 0x8, addend: 0x0, symName: '___52+[JSONKeyMapper mapperFromUnderscoreCaseToCamelCase]_block_invoke', symObjAddr: 0x768, symBinAddr: 0x363C, symSize: 0x104 }
+  - { offset: 0x89F60, size: 0x8, addend: 0x0, symName: '___52+[JSONKeyMapper mapperFromUnderscoreCaseToCamelCase]_block_invoke_2', symObjAddr: 0x86C, symBinAddr: 0x3740, symSize: 0x280 }
+  - { offset: 0x8A030, size: 0x8, addend: 0x0, symName: '+[JSONKeyMapper mapperFromUpperCaseToLowerCase]', symObjAddr: 0xAEC, symBinAddr: 0x39C0, symSize: 0x28 }
+  - { offset: 0x8A087, size: 0x8, addend: 0x0, symName: '___47+[JSONKeyMapper mapperFromUpperCaseToLowerCase]_block_invoke', symObjAddr: 0xB14, symBinAddr: 0x39E8, symSize: 0x8 }
+  - { offset: 0x8A0DD, size: 0x8, addend: 0x0, symName: '___47+[JSONKeyMapper mapperFromUpperCaseToLowerCase]_block_invoke_2', symObjAddr: 0xB1C, symBinAddr: 0x39F0, symSize: 0x8 }
+  - { offset: 0x8A133, size: 0x8, addend: 0x0, symName: '-[JSONKeyMapper JSONToModelKeyBlock]', symObjAddr: 0xB24, symBinAddr: 0x39F8, symSize: 0x8 }
+  - { offset: 0x8A16A, size: 0x8, addend: 0x0, symName: '-[JSONKeyMapper modelToJSONKeyBlock]', symObjAddr: 0xB2C, symBinAddr: 0x3A00, symSize: 0x8 }
+  - { offset: 0x8A1A1, size: 0x8, addend: 0x0, symName: '-[JSONKeyMapper toModelMap]', symObjAddr: 0xB34, symBinAddr: 0x3A08, symSize: 0x8 }
+  - { offset: 0x8A1D8, size: 0x8, addend: 0x0, symName: '-[JSONKeyMapper setToModelMap:]', symObjAddr: 0xB3C, symBinAddr: 0x3A10, symSize: 0xC }
+  - { offset: 0x8A219, size: 0x8, addend: 0x0, symName: '-[JSONKeyMapper toJSONMap]', symObjAddr: 0xB48, symBinAddr: 0x3A1C, symSize: 0x8 }
+  - { offset: 0x8A250, size: 0x8, addend: 0x0, symName: '-[JSONKeyMapper setToJSONMap:]', symObjAddr: 0xB50, symBinAddr: 0x3A24, symSize: 0xC }
+  - { offset: 0x8A291, size: 0x8, addend: 0x0, symName: '-[JSONKeyMapper .cxx_destruct]', symObjAddr: 0xB5C, symBinAddr: 0x3A30, symSize: 0x48 }
+  - { offset: 0x8A66A, size: 0x8, addend: 0x0, symName: '+[JSONModel load]', symObjAddr: 0x0, symBinAddr: 0x3A78, symSize: 0x6C }
+  - { offset: 0x8A684, size: 0x8, addend: 0x0, symName: _allowedJSONTypes, symObjAddr: 0x11B88, symBinAddr: 0x15BE0, symSize: 0x0 }
+  - { offset: 0x8A6CD, size: 0x8, addend: 0x0, symName: _allowedPrimitiveTypes, symObjAddr: 0x11B90, symBinAddr: 0x15BE8, symSize: 0x0 }
+  - { offset: 0x8A6E3, size: 0x8, addend: 0x0, symName: _valueTransformer, symObjAddr: 0x11B98, symBinAddr: 0x15BF0, symSize: 0x0 }
+  - { offset: 0x8A720, size: 0x8, addend: 0x0, symName: _globalKeyMapper, symObjAddr: 0x11BA0, symBinAddr: 0x15BF8, symSize: 0x0 }
+  - { offset: 0x8A7E3, size: 0x8, addend: 0x0, symName: '+[JSONModel load]', symObjAddr: 0x0, symBinAddr: 0x3A78, symSize: 0x6C }
+  - { offset: 0x8A809, size: 0x8, addend: 0x0, symName: _load.once, symObjAddr: 0x11BA8, symBinAddr: 0x15C00, symSize: 0x0 }
+  - { offset: 0x8A880, size: 0x8, addend: 0x0, symName: _kMapperObjectKey, symObjAddr: 0x11BC0, symBinAddr: 0x15C18, symSize: 0x0 }
+  - { offset: 0x8A8A0, size: 0x8, addend: 0x0, symName: _kClassPropertiesKey, symObjAddr: 0x11BB8, symBinAddr: 0x15C10, symSize: 0x0 }
+  - { offset: 0x8A8B6, size: 0x8, addend: 0x0, symName: _kClassRequiredPropertyNamesKey, symObjAddr: 0x11BC8, symBinAddr: 0x15C20, symSize: 0x0 }
+  - { offset: 0x8A8CC, size: 0x8, addend: 0x0, symName: _kIndexPropertyNameKey, symObjAddr: 0x11BD0, symBinAddr: 0x15C28, symSize: 0x0 }
+  - { offset: 0x8A8E2, size: 0x8, addend: 0x0, symName: _JSONModelClass, symObjAddr: 0x11BB0, symBinAddr: 0x15C08, symSize: 0x0 }
+  - { offset: 0x8A9BA, size: 0x8, addend: 0x0, symName: '___17+[JSONModel load]_block_invoke', symObjAddr: 0x6C, symBinAddr: 0x3AE4, symSize: 0x184 }
+  - { offset: 0x8AA3B, size: 0x8, addend: 0x0, symName: '-[JSONModel __setup__]', symObjAddr: 0x1F0, symBinAddr: 0x3C68, symSize: 0xB4 }
+  - { offset: 0x8AAF4, size: 0x8, addend: 0x0, symName: '-[JSONModel init]', symObjAddr: 0x2A4, symBinAddr: 0x3D1C, symSize: 0x50 }
+  - { offset: 0x8AB2B, size: 0x8, addend: 0x0, symName: '-[JSONModel initWithData:error:]', symObjAddr: 0x2F4, symBinAddr: 0x3D6C, symSize: 0x150 }
+  - { offset: 0x8ABB2, size: 0x8, addend: 0x0, symName: '-[JSONModel initWithString:error:]', symObjAddr: 0x444, symBinAddr: 0x3EBC, symSize: 0x80 }
+  - { offset: 0x8AC29, size: 0x8, addend: 0x0, symName: '-[JSONModel initWithString:usingEncoding:error:]', symObjAddr: 0x4C4, symBinAddr: 0x3F3C, symSize: 0x100 }
+  - { offset: 0x8ACB0, size: 0x8, addend: 0x0, symName: '-[JSONModel initWithDictionary:error:]', symObjAddr: 0x5C4, symBinAddr: 0x403C, symSize: 0x18C }
+  - { offset: 0x8AD07, size: 0x8, addend: 0x0, symName: '-[JSONModel __keyMapper]', symObjAddr: 0x750, symBinAddr: 0x41C8, symSize: 0x1C }
+  - { offset: 0x8AD4C, size: 0x8, addend: 0x0, symName: '-[JSONModel __doesDictionary:matchModelWithKeyMapper:error:]', symObjAddr: 0x76C, symBinAddr: 0x41E4, symSize: 0x408 }
+  - { offset: 0x8AE69, size: 0x8, addend: 0x0, symName: '-[JSONModel __mapString:withKeyMapper:importing:]', symObjAddr: 0xB74, symBinAddr: 0x45EC, symSize: 0xEC }
+  - { offset: 0x8AEF0, size: 0x8, addend: 0x0, symName: '-[JSONModel __importDictionary:withKeyMapper:validation:error:]', symObjAddr: 0xC60, symBinAddr: 0x46D8, symSize: 0xC44 }
+  - { offset: 0x8B1D6, size: 0x8, addend: 0x0, symName: '-[JSONModel __isJSONModelSubClass:]', symObjAddr: 0x18A4, symBinAddr: 0x531C, symSize: 0x10 }
+  - { offset: 0x8B21B, size: 0x8, addend: 0x0, symName: '-[JSONModel __requiredPropertyNames]', symObjAddr: 0x18B4, symBinAddr: 0x532C, symSize: 0xF0 }
+  - { offset: 0x8B290, size: 0x8, addend: 0x0, symName: '___36-[JSONModel __requiredPropertyNames]_block_invoke', symObjAddr: 0x19A4, symBinAddr: 0x541C, symSize: 0x68 }
+  - { offset: 0x8B2F9, size: 0x8, addend: 0x0, symName: '-[JSONModel __properties__]', symObjAddr: 0x1A1C, symBinAddr: 0x5484, symSize: 0x7C }
+  - { offset: 0x8B35E, size: 0x8, addend: 0x0, symName: '-[JSONModel __inspectProperties]', symObjAddr: 0x1A98, symBinAddr: 0x5500, symSize: 0x7C4 }
+  - { offset: 0x8B5C6, size: 0x8, addend: 0x0, symName: '-[JSONModel __transform:forProperty:error:]', symObjAddr: 0x225C, symBinAddr: 0x5CC4, symSize: 0x674 }
+  - { offset: 0x8B72B, size: 0x8, addend: 0x0, symName: '-[JSONModel __reverseTransform:forProperty:]', symObjAddr: 0x28D0, symBinAddr: 0x6338, symSize: 0x384 }
+  - { offset: 0x8B834, size: 0x8, addend: 0x0, symName: '-[JSONModel __customSetValue:forProperty:]', symObjAddr: 0x2C54, symBinAddr: 0x66BC, symSize: 0x1D4 }
+  - { offset: 0x8B8D6, size: 0x8, addend: 0x0, symName: '-[JSONModel __customGetValue:forProperty:]', symObjAddr: 0x2E28, symBinAddr: 0x6890, symSize: 0x1AC }
+  - { offset: 0x8B978, size: 0x8, addend: 0x0, symName: '-[JSONModel __createDictionariesForKeyPath:inDictionary:]', symObjAddr: 0x2FD4, symBinAddr: 0x6A3C, symSize: 0x11C }
+  - { offset: 0x8BA01, size: 0x8, addend: 0x0, symName: '-[JSONModel toDictionary]', symObjAddr: 0x30F0, symBinAddr: 0x6B58, symSize: 0x8 }
+  - { offset: 0x8BA37, size: 0x8, addend: 0x0, symName: '-[JSONModel toJSONString]', symObjAddr: 0x30F8, symBinAddr: 0x6B60, symSize: 0x8 }
+  - { offset: 0x8BA6D, size: 0x8, addend: 0x0, symName: '-[JSONModel toDictionaryWithKeys:]', symObjAddr: 0x3100, symBinAddr: 0x6B68, symSize: 0x614 }
+  - { offset: 0x8BB95, size: 0x8, addend: 0x0, symName: '-[JSONModel toJSONStringWithKeys:]', symObjAddr: 0x3714, symBinAddr: 0x717C, symSize: 0x1B0 }
+  - { offset: 0x8BC42, size: 0x8, addend: 0x0, symName: '+[JSONModel arrayOfModelsFromDictionaries:]', symObjAddr: 0x38C4, symBinAddr: 0x732C, symSize: 0x8 }
+  - { offset: 0x8BC87, size: 0x8, addend: 0x0, symName: '+[JSONModel arrayOfModelsFromData:error:]', symObjAddr: 0x38CC, symBinAddr: 0x7334, symSize: 0x98 }
+  - { offset: 0x8BCF2, size: 0x8, addend: 0x0, symName: '+[JSONModel arrayOfModelsFromDictionaries:error:]', symObjAddr: 0x3964, symBinAddr: 0x73CC, symSize: 0x294 }
+  - { offset: 0x8BDCC, size: 0x8, addend: 0x0, symName: '+[JSONModel arrayOfDictionariesFromModels:]', symObjAddr: 0x3BF8, symBinAddr: 0x7660, symSize: 0x18C }
+  - { offset: 0x8BE60, size: 0x8, addend: 0x0, symName: '+[JSONModel arrayOfDictionariesFromModels:propertyNamesToExport:]', symObjAddr: 0x3D84, symBinAddr: 0x77EC, symSize: 0x1B4 }
+  - { offset: 0x8BF0D, size: 0x8, addend: 0x0, symName: '-[JSONModel indexPropertyName]', symObjAddr: 0x3F38, symBinAddr: 0x79A0, symSize: 0x1C }
+  - { offset: 0x8BF53, size: 0x8, addend: 0x0, symName: '-[JSONModel isEqual:]', symObjAddr: 0x3F54, symBinAddr: 0x79BC, symSize: 0x134 }
+  - { offset: 0x8BFBC, size: 0x8, addend: 0x0, symName: '-[JSONModel compare:]', symObjAddr: 0x4088, symBinAddr: 0x7AF0, symSize: 0x108 }
+  - { offset: 0x8C025, size: 0x8, addend: 0x0, symName: '-[JSONModel hash]', symObjAddr: 0x4190, symBinAddr: 0x7BF8, symSize: 0x84 }
+  - { offset: 0x8C05D, size: 0x8, addend: 0x0, symName: '-[JSONModel validate:]', symObjAddr: 0x4214, symBinAddr: 0x7C7C, symSize: 0x8 }
+  - { offset: 0x8C09E, size: 0x8, addend: 0x0, symName: '-[JSONModel description]', symObjAddr: 0x421C, symBinAddr: 0x7C84, symSize: 0x2F0 }
+  - { offset: 0x8C128, size: 0x8, addend: 0x0, symName: '+[JSONModel keyMapper]', symObjAddr: 0x450C, symBinAddr: 0x7F74, symSize: 0x8 }
+  - { offset: 0x8C15C, size: 0x8, addend: 0x0, symName: '+[JSONModel setGlobalKeyMapper:]', symObjAddr: 0x4514, symBinAddr: 0x7F7C, symSize: 0x10 }
+  - { offset: 0x8C19D, size: 0x8, addend: 0x0, symName: '+[JSONModel propertyIsOptional:]', symObjAddr: 0x4524, symBinAddr: 0x7F8C, symSize: 0x8 }
+  - { offset: 0x8C1DE, size: 0x8, addend: 0x0, symName: '+[JSONModel propertyIsIgnored:]', symObjAddr: 0x452C, symBinAddr: 0x7F94, symSize: 0x8 }
+  - { offset: 0x8C21F, size: 0x8, addend: 0x0, symName: '-[JSONModel mergeFromDictionary:useKeyMapping:]', symObjAddr: 0x4534, symBinAddr: 0x7F9C, symSize: 0x90 }
+  - { offset: 0x8C275, size: 0x8, addend: 0x0, symName: '-[JSONModel copyWithZone:]', symObjAddr: 0x45C4, symBinAddr: 0x802C, symSize: 0x60 }
+  - { offset: 0x8C2BA, size: 0x8, addend: 0x0, symName: '-[JSONModel initWithCoder:]', symObjAddr: 0x4624, symBinAddr: 0x808C, symSize: 0x5C }
+  - { offset: 0x8C314, size: 0x8, addend: 0x0, symName: '-[JSONModel encodeWithCoder:]', symObjAddr: 0x4680, symBinAddr: 0x80E8, symSize: 0x5C }
+  - { offset: 0x8C359, size: 0x8, addend: 0x0, symName: '+[JSONModel supportsSecureCoding]', symObjAddr: 0x46DC, symBinAddr: 0x8144, symSize: 0x8 }
+  - { offset: 0x8C38D, size: 0x8, addend: 0x0, symName: '-[JSONModel .cxx_destruct]', symObjAddr: 0x46E4, symBinAddr: 0x814C, symSize: 0xC }
+  - { offset: 0x8C6D8, size: 0x8, addend: 0x0, symName: '-[JSONModel(Networking) isLoading]', symObjAddr: 0x0, symBinAddr: 0x8158, symSize: 0xC }
+  - { offset: 0x8C6F2, size: 0x8, addend: 0x0, symName: __isLoading, symObjAddr: 0x4A3C, symBinAddr: 0x15C48, symSize: 0x0 }
+  - { offset: 0x8C704, size: 0x8, addend: 0x0, symName: '-[JSONModel(Networking) isLoading]', symObjAddr: 0x0, symBinAddr: 0x8158, symSize: 0xC }
+  - { offset: 0x8C737, size: 0x8, addend: 0x0, symName: '-[JSONModel(Networking) setIsLoading:]', symObjAddr: 0xC, symBinAddr: 0x8164, symSize: 0xC }
+  - { offset: 0x8C772, size: 0x8, addend: 0x0, symName: '-[JSONModel(Networking) initFromURLWithString:completion:]', symObjAddr: 0x18, symBinAddr: 0x8170, symSize: 0x180 }
+  - { offset: 0x8C7EE, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0x198, symBinAddr: 0x82F0, symSize: 0x10 }
+  - { offset: 0x8C813, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0x1A8, symBinAddr: 0x8300, symSize: 0x8 }
+  - { offset: 0x8C832, size: 0x8, addend: 0x0, symName: '___58-[JSONModel(Networking) initFromURLWithString:completion:]_block_invoke', symObjAddr: 0x1B0, symBinAddr: 0x8308, symSize: 0x130 }
+  - { offset: 0x8C954, size: 0x8, addend: 0x0, symName: '___58-[JSONModel(Networking) initFromURLWithString:completion:]_block_invoke_2', symObjAddr: 0x2E0, symBinAddr: 0x8438, symSize: 0x28 }
+  - { offset: 0x8C9CB, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48b56r, symObjAddr: 0x308, symBinAddr: 0x8460, symSize: 0x4C }
+  - { offset: 0x8C9F4, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56r, symObjAddr: 0x354, symBinAddr: 0x84AC, symSize: 0x3C }
+  - { offset: 0x8CA13, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b48r, symObjAddr: 0x390, symBinAddr: 0x84E8, symSize: 0x44 }
+  - { offset: 0x8CA3C, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48r, symObjAddr: 0x3D4, symBinAddr: 0x852C, symSize: 0x34 }
+  - { offset: 0x8CA5B, size: 0x8, addend: 0x0, symName: '+[JSONModel(Networking) getModelFromURLWithString:completion:]', symObjAddr: 0x408, symBinAddr: 0x8560, symSize: 0x98 }
+  - { offset: 0x8CAAE, size: 0x8, addend: 0x0, symName: '___62+[JSONModel(Networking) getModelFromURLWithString:completion:]_block_invoke', symObjAddr: 0x4A0, symBinAddr: 0x85F8, symSize: 0x110 }
+  - { offset: 0x8CB65, size: 0x8, addend: 0x0, symName: '___62+[JSONModel(Networking) getModelFromURLWithString:completion:]_block_invoke_2', symObjAddr: 0x5B0, symBinAddr: 0x8708, symSize: 0x14 }
+  - { offset: 0x8CBCC, size: 0x8, addend: 0x0, symName: '+[JSONModel(Networking) postModel:toURLWithString:completion:]', symObjAddr: 0x648, symBinAddr: 0x871C, symSize: 0xE0 }
+  - { offset: 0x8CC2F, size: 0x8, addend: 0x0, symName: '___62+[JSONModel(Networking) postModel:toURLWithString:completion:]_block_invoke', symObjAddr: 0x728, symBinAddr: 0x87FC, symSize: 0x110 }
+  - { offset: 0x8CCD3, size: 0x8, addend: 0x0, symName: '___62+[JSONModel(Networking) postModel:toURLWithString:completion:]_block_invoke_2', symObjAddr: 0x838, symBinAddr: 0x890C, symSize: 0x14 }
+  - { offset: 0x8D200, size: 0x8, addend: 0x0, symName: '-[JSONModelArray initWithArray:modelClass:]', symObjAddr: 0x0, symBinAddr: 0x8920, symSize: 0x98 }
+  - { offset: 0x8D20E, size: 0x8, addend: 0x0, symName: '-[JSONModelArray forwardingTargetForSelector:]', symObjAddr: 0x190, symBinAddr: 0x8AB0, symSize: 0x84 }
+  - { offset: 0x8D238, size: 0x8, addend: 0x0, symName: '_forwardingTargetForSelector:.overridenMethods', symObjAddr: 0x33D0, symBinAddr: 0x15C30, symSize: 0x0 }
+  - { offset: 0x8D2C9, size: 0x8, addend: 0x0, symName: '-[JSONModelArray initWithArray:modelClass:]', symObjAddr: 0x0, symBinAddr: 0x8920, symSize: 0x98 }
+  - { offset: 0x8D320, size: 0x8, addend: 0x0, symName: '-[JSONModelArray firstObject]', symObjAddr: 0x98, symBinAddr: 0x89B8, symSize: 0x8 }
+  - { offset: 0x8D355, size: 0x8, addend: 0x0, symName: '-[JSONModelArray lastObject]', symObjAddr: 0xA0, symBinAddr: 0x89C0, symSize: 0x2C }
+  - { offset: 0x8D38C, size: 0x8, addend: 0x0, symName: '-[JSONModelArray objectAtIndex:]', symObjAddr: 0xCC, symBinAddr: 0x89EC, symSize: 0x4 }
+  - { offset: 0x8D3CF, size: 0x8, addend: 0x0, symName: '-[JSONModelArray objectAtIndexedSubscript:]', symObjAddr: 0xD0, symBinAddr: 0x89F0, symSize: 0xB0 }
+  - { offset: 0x8D445, size: 0x8, addend: 0x0, symName: '-[JSONModelArray forwardInvocation:]', symObjAddr: 0x180, symBinAddr: 0x8AA0, symSize: 0x10 }
+  - { offset: 0x8D4B3, size: 0x8, addend: 0x0, symName: '-[JSONModelArray count]', symObjAddr: 0x214, symBinAddr: 0x8B34, symSize: 0x8 }
+  - { offset: 0x8D4EA, size: 0x8, addend: 0x0, symName: '-[JSONModelArray modelWithIndexValue:]', symObjAddr: 0x21C, symBinAddr: 0x8B3C, symSize: 0x1BC }
+  - { offset: 0x8D548, size: 0x8, addend: 0x0, symName: '-[JSONModelArray mutableCopy]', symObjAddr: 0x3D8, symBinAddr: 0x8CF8, symSize: 0x4 }
+  - { offset: 0x8D57D, size: 0x8, addend: 0x0, symName: '-[JSONModelArray description]', symObjAddr: 0x3DC, symBinAddr: 0x8CFC, symSize: 0x184 }
+  - { offset: 0x8D5E3, size: 0x8, addend: 0x0, symName: '-[JSONModelArray countByEnumeratingWithState:objects:count:]', symObjAddr: 0x560, symBinAddr: 0x8E80, symSize: 0xBC }
+  - { offset: 0x8D66A, size: 0x8, addend: 0x0, symName: '-[JSONModelArray .cxx_destruct]', symObjAddr: 0x61C, symBinAddr: 0x8F3C, symSize: 0xC }
+  - { offset: 0x8D74F, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty description]', symObjAddr: 0x0, symBinAddr: 0x8F48, symSize: 0x398 }
+  - { offset: 0x8D933, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty description]', symObjAddr: 0x0, symBinAddr: 0x8F48, symSize: 0x398 }
+  - { offset: 0x8D9B9, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty name]', symObjAddr: 0x398, symBinAddr: 0x92E0, symSize: 0x8 }
+  - { offset: 0x8D9F0, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setName:]', symObjAddr: 0x3A0, symBinAddr: 0x92E8, symSize: 0x8 }
+  - { offset: 0x8DA2F, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty type]', symObjAddr: 0x3A8, symBinAddr: 0x92F0, symSize: 0x8 }
+  - { offset: 0x8DA66, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setType:]', symObjAddr: 0x3B0, symBinAddr: 0x92F8, symSize: 0x8 }
+  - { offset: 0x8DAA3, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty structName]', symObjAddr: 0x3B8, symBinAddr: 0x9300, symSize: 0x8 }
+  - { offset: 0x8DADA, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setStructName:]', symObjAddr: 0x3C0, symBinAddr: 0x9308, symSize: 0xC }
+  - { offset: 0x8DB1B, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty protocol]', symObjAddr: 0x3CC, symBinAddr: 0x9314, symSize: 0x8 }
+  - { offset: 0x8DB52, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setProtocol:]', symObjAddr: 0x3D4, symBinAddr: 0x931C, symSize: 0x8 }
+  - { offset: 0x8DB91, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty isOptional]', symObjAddr: 0x3DC, symBinAddr: 0x9324, symSize: 0x8 }
+  - { offset: 0x8DBC8, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setIsOptional:]', symObjAddr: 0x3E4, symBinAddr: 0x932C, symSize: 0x8 }
+  - { offset: 0x8DC03, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty isStandardJSONType]', symObjAddr: 0x3EC, symBinAddr: 0x9334, symSize: 0x8 }
+  - { offset: 0x8DC3A, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setIsStandardJSONType:]', symObjAddr: 0x3F4, symBinAddr: 0x933C, symSize: 0x8 }
+  - { offset: 0x8DC75, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty isMutable]', symObjAddr: 0x3FC, symBinAddr: 0x9344, symSize: 0x8 }
+  - { offset: 0x8DCAC, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setIsMutable:]', symObjAddr: 0x404, symBinAddr: 0x934C, symSize: 0x8 }
+  - { offset: 0x8DCE7, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty convertsOnDemand]', symObjAddr: 0x40C, symBinAddr: 0x9354, symSize: 0x8 }
+  - { offset: 0x8DD1E, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setConvertsOnDemand:]', symObjAddr: 0x414, symBinAddr: 0x935C, symSize: 0x8 }
+  - { offset: 0x8DD59, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty isIndex]', symObjAddr: 0x41C, symBinAddr: 0x9364, symSize: 0x8 }
+  - { offset: 0x8DD90, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setIsIndex:]', symObjAddr: 0x424, symBinAddr: 0x936C, symSize: 0x8 }
+  - { offset: 0x8DDCB, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty getterType]', symObjAddr: 0x42C, symBinAddr: 0x9374, symSize: 0x8 }
+  - { offset: 0x8DE02, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setGetterType:]', symObjAddr: 0x434, symBinAddr: 0x937C, symSize: 0x8 }
+  - { offset: 0x8DE3F, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty customGetter]', symObjAddr: 0x43C, symBinAddr: 0x9384, symSize: 0x8 }
+  - { offset: 0x8DE76, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setCustomGetter:]', symObjAddr: 0x444, symBinAddr: 0x938C, symSize: 0x8 }
+  - { offset: 0x8DEB3, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setterType]', symObjAddr: 0x44C, symBinAddr: 0x9394, symSize: 0x8 }
+  - { offset: 0x8DEEA, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setSetterType:]', symObjAddr: 0x454, symBinAddr: 0x939C, symSize: 0x8 }
+  - { offset: 0x8DF27, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty customSetter]', symObjAddr: 0x45C, symBinAddr: 0x93A4, symSize: 0x8 }
+  - { offset: 0x8DF5E, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty setCustomSetter:]', symObjAddr: 0x464, symBinAddr: 0x93AC, symSize: 0x8 }
+  - { offset: 0x8DF9B, size: 0x8, addend: 0x0, symName: '-[JSONModelClassProperty .cxx_destruct]', symObjAddr: 0x46C, symBinAddr: 0x93B4, symSize: 0x3C }
+  - { offset: 0x8E012, size: 0x8, addend: 0x0, symName: '+[JSONModelError errorInvalidDataWithMessage:]', symObjAddr: 0x0, symBinAddr: 0x93F0, symSize: 0xEC }
+  - { offset: 0x8E02C, size: 0x8, addend: 0x0, symName: _JSONModelErrorDomain, symObjAddr: 0xB88, symBinAddr: 0x10508, symSize: 0x0 }
+  - { offset: 0x8E04C, size: 0x8, addend: 0x0, symName: _kJSONModelMissingKeys, symObjAddr: 0xB90, symBinAddr: 0x10510, symSize: 0x0 }
+  - { offset: 0x8E062, size: 0x8, addend: 0x0, symName: _kJSONModelTypeMismatch, symObjAddr: 0xB98, symBinAddr: 0x10518, symSize: 0x0 }
+  - { offset: 0x8E078, size: 0x8, addend: 0x0, symName: _kJSONModelKeyPath, symObjAddr: 0xBA0, symBinAddr: 0x10520, symSize: 0x0 }
+  - { offset: 0x8E0B9, size: 0x8, addend: 0x0, symName: '+[JSONModelError errorInvalidDataWithMessage:]', symObjAddr: 0x0, symBinAddr: 0x93F0, symSize: 0xEC }
+  - { offset: 0x8E0FC, size: 0x8, addend: 0x0, symName: '+[JSONModelError errorInvalidDataWithMissingKeys:]', symObjAddr: 0xEC, symBinAddr: 0x94DC, symSize: 0xF4 }
+  - { offset: 0x8E13F, size: 0x8, addend: 0x0, symName: '+[JSONModelError errorInvalidDataWithTypeMismatch:]', symObjAddr: 0x1E0, symBinAddr: 0x95D0, symSize: 0xEC }
+  - { offset: 0x8E182, size: 0x8, addend: 0x0, symName: '+[JSONModelError errorBadResponse]', symObjAddr: 0x2CC, symBinAddr: 0x96BC, symSize: 0xC0 }
+  - { offset: 0x8E1B5, size: 0x8, addend: 0x0, symName: '+[JSONModelError errorBadJSON]', symObjAddr: 0x38C, symBinAddr: 0x977C, symSize: 0xC0 }
+  - { offset: 0x8E1E8, size: 0x8, addend: 0x0, symName: '+[JSONModelError errorModelIsInvalid]', symObjAddr: 0x44C, symBinAddr: 0x983C, symSize: 0xC0 }
+  - { offset: 0x8E21B, size: 0x8, addend: 0x0, symName: '+[JSONModelError errorInputIsNil]', symObjAddr: 0x50C, symBinAddr: 0x98FC, symSize: 0xC0 }
+  - { offset: 0x8E24E, size: 0x8, addend: 0x0, symName: '-[JSONModelError errorByPrependingKeyPathComponent:]', symObjAddr: 0x5CC, symBinAddr: 0x99BC, symSize: 0x188 }
+  - { offset: 0x8E2D5, size: 0x8, addend: 0x0, symName: '-[JSONModelError httpResponse]', symObjAddr: 0x754, symBinAddr: 0x9B44, symSize: 0x10 }
+  - { offset: 0x8E30C, size: 0x8, addend: 0x0, symName: '-[JSONModelError setHttpResponse:]', symObjAddr: 0x764, symBinAddr: 0x9B54, symSize: 0x14 }
+  - { offset: 0x8E34D, size: 0x8, addend: 0x0, symName: '-[JSONModelError .cxx_destruct]', symObjAddr: 0x778, symBinAddr: 0x9B68, symSize: 0x14 }
+  - { offset: 0x8E413, size: 0x8, addend: 0x0, symName: _isNull, symObjAddr: 0x0, symBinAddr: 0x9B7C, symSize: 0x58 }
+  - { offset: 0x8E421, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer importDateFormatter]', symObjAddr: 0x410, symBinAddr: 0x9F8C, symSize: 0x30 }
+  - { offset: 0x8E44B, size: 0x8, addend: 0x0, symName: _importDateFormatter.once, symObjAddr: 0x55F8, symBinAddr: 0x15C38, symSize: 0x0 }
+  - { offset: 0x8E461, size: 0x8, addend: 0x0, symName: _importDateFormatter.dateFormatter, symObjAddr: 0x5600, symBinAddr: 0x15C40, symSize: 0x0 }
+  - { offset: 0x8E4E5, size: 0x8, addend: 0x0, symName: _isNull, symObjAddr: 0x0, symBinAddr: 0x9B7C, symSize: 0x58 }
+  - { offset: 0x8E510, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer init]', symObjAddr: 0x58, symBinAddr: 0x9BD4, symSize: 0x5C }
+  - { offset: 0x8E547, size: 0x8, addend: 0x0, symName: '+[JSONValueTransformer classByResolvingClusterClasses:]', symObjAddr: 0xB4, symBinAddr: 0x9C30, symSize: 0xE4 }
+  - { offset: 0x8E58A, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSMutableStringFromNSString:]', symObjAddr: 0x198, symBinAddr: 0x9D14, symSize: 0xC }
+  - { offset: 0x8E5CB, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSMutableArrayFromNSArray:]', symObjAddr: 0x1A4, symBinAddr: 0x9D20, symSize: 0x74 }
+  - { offset: 0x8E60E, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSArrayFromJSONModelArray:]', symObjAddr: 0x218, symBinAddr: 0x9D94, symSize: 0x8 }
+  - { offset: 0x8E628, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSMutableArrayFromJSONModelArray:]', symObjAddr: 0x220, symBinAddr: 0x9D9C, symSize: 0x8 }
+  - { offset: 0x8E642, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSMutableDictionaryFromNSDictionary:]', symObjAddr: 0x228, symBinAddr: 0x9DA4, symSize: 0xC }
+  - { offset: 0x8E683, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSSetFromNSArray:]', symObjAddr: 0x234, symBinAddr: 0x9DB0, symSize: 0xC }
+  - { offset: 0x8E6C4, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSMutableSetFromNSArray:]', symObjAddr: 0x240, symBinAddr: 0x9DBC, symSize: 0xC }
+  - { offset: 0x8E705, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer JSONObjectFromNSSet:]', symObjAddr: 0x24C, symBinAddr: 0x9DC8, symSize: 0x8 }
+  - { offset: 0x8E748, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer JSONObjectFromNSMutableSet:]', symObjAddr: 0x254, symBinAddr: 0x9DD0, symSize: 0x8 }
+  - { offset: 0x8E78B, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer BOOLFromNSNumber:]', symObjAddr: 0x25C, symBinAddr: 0x9DD8, symSize: 0x6C }
+  - { offset: 0x8E7DC, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer BOOLFromNSString:]', symObjAddr: 0x2C8, symBinAddr: 0x9E44, symSize: 0x98 }
+  - { offset: 0x8E81F, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer JSONObjectFromBOOL:]', symObjAddr: 0x360, symBinAddr: 0x9EDC, symSize: 0x34 }
+  - { offset: 0x8E862, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer floatFromObject:]', symObjAddr: 0x394, symBinAddr: 0x9F10, symSize: 0x8 }
+  - { offset: 0x8E8A5, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer floatFromNSString:]', symObjAddr: 0x39C, symBinAddr: 0x9F18, symSize: 0x4 }
+  - { offset: 0x8E8E8, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer floatFromNSNumber:]', symObjAddr: 0x3A0, symBinAddr: 0x9F1C, symSize: 0x4 }
+  - { offset: 0x8E92B, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSNumberFromfloat:]', symObjAddr: 0x3A4, symBinAddr: 0x9F20, symSize: 0xC }
+  - { offset: 0x8E96D, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSNumberFromNSString:]', symObjAddr: 0x3B0, symBinAddr: 0x9F2C, symSize: 0x30 }
+  - { offset: 0x8E9B0, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSStringFromNSNumber:]', symObjAddr: 0x3E0, symBinAddr: 0x9F5C, symSize: 0x8 }
+  - { offset: 0x8E9F3, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSDecimalNumberFromNSString:]', symObjAddr: 0x3E8, symBinAddr: 0x9F64, symSize: 0xC }
+  - { offset: 0x8EA34, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSStringFromNSDecimalNumber:]', symObjAddr: 0x3F4, symBinAddr: 0x9F70, symSize: 0x8 }
+  - { offset: 0x8EA77, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSURLFromNSString:]', symObjAddr: 0x3FC, symBinAddr: 0x9F78, symSize: 0xC }
+  - { offset: 0x8EAB8, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer JSONObjectFromNSURL:]', symObjAddr: 0x408, symBinAddr: 0x9F84, symSize: 0x8 }
+  - { offset: 0x8EB36, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer importDateFormatter].cold.1', symObjAddr: 0x714, symBinAddr: 0xA2C0, symSize: 0x14 }
+  - { offset: 0x8EB52, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer importDateFormatter].cold.1', symObjAddr: 0x714, symBinAddr: 0xA2C0, symSize: 0x14 }
+  - { offset: 0x8EB64, size: 0x8, addend: 0x0, symName: '___43-[JSONValueTransformer importDateFormatter]_block_invoke', symObjAddr: 0x440, symBinAddr: 0x9FBC, symSize: 0x80 }
+  - { offset: 0x8EB8B, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer __NSDateFromNSString:]', symObjAddr: 0x4C0, symBinAddr: 0xA03C, symSize: 0x88 }
+  - { offset: 0x8EBD2, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer __JSONObjectFromNSDate:]', symObjAddr: 0x548, symBinAddr: 0xA0C4, symSize: 0xAC }
+  - { offset: 0x8EC25, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSDateFromNSNumber:]', symObjAddr: 0x5F4, symBinAddr: 0xA170, symSize: 0x2C }
+  - { offset: 0x8EC68, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer NSTimeZoneFromNSString:]', symObjAddr: 0x620, symBinAddr: 0xA19C, symSize: 0xC }
+  - { offset: 0x8ECA9, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer JSONObjectFromNSTimeZone:]', symObjAddr: 0x62C, symBinAddr: 0xA1A8, symSize: 0x8 }
+  - { offset: 0x8ECEC, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer __NSDictionaryFromNSArray:]', symObjAddr: 0x634, symBinAddr: 0xA1B0, symSize: 0x50 }
+  - { offset: 0x8ED31, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer __NSMutableDictionaryFromNSArray:]', symObjAddr: 0x684, symBinAddr: 0xA200, symSize: 0x7C }
+  - { offset: 0x8ED7A, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer primitivesNames]', symObjAddr: 0x700, symBinAddr: 0xA27C, symSize: 0x8 }
+  - { offset: 0x8EDB1, size: 0x8, addend: 0x0, symName: '-[JSONValueTransformer .cxx_destruct]', symObjAddr: 0x708, symBinAddr: 0xA284, symSize: 0xC }
+  - { offset: 0x8EF31, size: 0x8, addend: 0x0, symName: '-[NSArray(JSONModel) modelWithIndexValue:]', symObjAddr: 0x0, symBinAddr: 0xA290, symSize: 0x8 }
+  - { offset: 0x8EF3F, size: 0x8, addend: 0x0, symName: '-[NSArray(JSONModel) modelWithIndexValue:]', symObjAddr: 0x0, symBinAddr: 0xA290, symSize: 0x8 }
+...

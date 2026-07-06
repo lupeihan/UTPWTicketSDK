@@ -1,0 +1,6 @@
+framework module Pods_UTPWTicketSDK_Example {
+  umbrella header "Pods-UTPWTicketSDK_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}

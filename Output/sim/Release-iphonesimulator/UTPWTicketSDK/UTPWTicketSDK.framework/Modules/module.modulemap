@@ -1,0 +1,6 @@
+framework module UTPWTicketSDK {
+  umbrella header "UTPWTicketSDK-umbrella.h"
+
+  export *
+  module * { export * }
+}
